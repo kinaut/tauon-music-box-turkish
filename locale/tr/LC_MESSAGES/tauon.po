@@ -1,0 +1,7648 @@
+# Tauon Music Box v15.2.0 — %100 Türkçe Dil Paketi
+# Doğal müzik uygulaması terminolojisi ile hazırlanmıştır.
+
+msgid ""
+msgstr ""
+"Project-Id-Version: Tauon 15.2.0\n"
+"POT-Creation-Date: 2026-12-23 21:35+0300\n"
+"PO-Revision-Date: 2026-12-23 21:40+0300\n"
+"Last-Translator: Turkish Localization Pack\n"
+"Language-Team: Turkish\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Generated-By: Tauon TR Pack Builder\n"
+
+msgid " For details, see {link}"
+msgstr " Ayrıntılar için bkz. {link}"
+
+msgid " of "
+msgstr " / "
+
+msgid "#"
+msgstr "#"
+
+msgid "%s is already there"
+msgstr "%s zaten orada"
+
+msgid "(Include multi-tag results)"
+msgstr "(Çoklu etiket sonuçlarını dahil et)"
+
+msgid "(Specifically the Lyrics metadata field)"
+msgstr "(Özellikle Şarkı Sözleri üst veri alanı)"
+
+msgid "(We still saved to the internal database)"
+msgstr "(Yine de dahili veritabanına kaydedildi)"
+
+msgid "+ Add station"
+msgstr "+ İstasyon ekle"
+
+msgid "+ Add step"
+msgstr "+ Adım ekle"
+
+msgid "+ Filter, sort or limit"
+msgstr "+ Filtrele, sırala veya sınırla"
+
+msgid "1 Star"
+msgstr "1 Yıldız"
+
+msgid "1 album remaining"
+msgstr "1 albüm kaldı"
+
+msgid "1 file will be skipped"
+msgstr "1 dosya atlanacak"
+
+msgid "1 match"
+msgstr "1 eşleşme"
+
+msgid "1 scrobble waiting"
+msgstr "1 scrobble bekliyor"
+
+msgid "2 Stars"
+msgstr "2 Yıldız"
+
+msgid "3 Stars"
+msgstr "3 Yıldız"
+
+msgid "4 Stars"
+msgstr "4 Yıldız"
+
+msgid "401 Authentication failed"
+msgstr "401 Kimlik doğrulama başarısız"
+
+msgid "5 Stars"
+msgstr "5 Yıldız"
+
+msgid "<tn> track number, <artist>, <albumartist>, <title>, <album>, <date>, <genre>, <ext>"
+msgstr "<tn> parça numarası, <artist>, <albumartist>, <title>, <album>, <date>, <genre>, <ext>"
+
+msgid "=/="
+msgstr "=/="
+
+msgid "?"
+msgstr "?"
+
+msgid "A file's metadata can only store ONE type of lyrics data, synced or static, at a time."
+msgstr "Bir dosyanın üst verisi aynı anda yalnızca BİR tür şarkı sözü verisi (eşzamanlı veya sabit) depolayabilir."
+
+msgid "A folder with that name already exists"
+msgstr "Bu ada sahip bir klasör zaten var"
+
+msgid "A mounted music folder was found!"
+msgstr "Bağlı bir müzik klasörü bulundu!"
+
+msgid "A mysterious error occurred"
+msgstr "Gizemli bir hata oluştu"
+
+msgid "A process is already running. Wait for it to finish."
+msgstr "Zaten bir işlem çalışıyor. Tamamlanmasını bekleyin."
+
+msgid "A regen is already in progress…"
+msgstr "Yeniden oluşturma zaten sürüyor…"
+
+msgid "A selected CUE track shares its file with unselected tracks"
+msgstr "Seçili bir CUE parçası, dosyasını seçilmemiş parçalarla paylaşıyor"
+
+msgid "A step runs before any tracks are taken, so it does nothing."
+msgstr "Bir adım herhangi bir parça alınmadan önce çalışır, bu yüzden bir şey yapmaz."
+
+msgid "A theme with that title already exists"
+msgstr "Bu başlığa sahip bir tema zaten var"
+
+msgid "A-Z"
+msgstr "A-Z"
+
+msgid "A/B Repeat"
+msgstr "A/B Tekrarla"
+
+msgid "ALBUM"
+msgstr "ALBÜM"
+
+msgid "ALBUM SHUFFLE"
+msgstr "ALBÜM KARIŞTIRMA"
+
+msgid "ALTERED"
+msgstr "DEĞİŞTİRİLDİ"
+
+msgid "API key"
+msgstr "API anahtarı"
+
+msgid "API source"
+msgstr "API kaynağı"
+
+msgid "ARTISTS tags are used when present. Changes apply after Rescan Tags."
+msgstr "Mevcut olduğunda ARTISTS etiketleri kullanılır. Değişiklikler Etiketleri Yeniden Tara işleminden sonra uygulanır."
+
+msgid "Aborting Sync"
+msgstr "Eşitleme İptal Ediliyor"
+
+msgid "About"
+msgstr "Hakkında"
+
+msgid "About Maloja"
+msgstr "Maloja Hakkında"
+
+msgid "Above"
+msgstr "Üstünde"
+
+msgid "Accessing JELLYFIN library…"
+msgstr "JELLYFIN kitaplığına erişiliyor…"
+
+msgid "Accessing PLEX library…"
+msgstr "PLEX kitaplığına erişiliyor…"
+
+msgid "Accessing Subsonic library…"
+msgstr "Subsonic kitaplığına erişiliyor…"
+
+msgid "Accessing TIDAL library…"
+msgstr "TIDAL kitaplığına erişiliyor…"
+
+msgid "Account"
+msgstr "Hesap"
+
+msgid "Account not connected."
+msgstr "Hesap bağlı değil."
+
+msgid "Actions"
+msgstr "Eylemler"
+
+msgid "Active"
+msgstr "Etkin"
+
+msgid "Activity"
+msgstr "Etkinlik"
+
+msgid "Add"
+msgstr "Ekle"
+
+msgid "Add Album to Queue"
+msgstr "Albümü Sıraya Ekle"
+
+msgid "Add Folder…"
+msgstr "Klasör Ekle…"
+
+msgid "Add Music Folder"
+msgstr "Müzik Klasörü Ekle"
+
+msgid "Add Station"
+msgstr "İstasyon Ekle"
+
+msgid "Add Tab"
+msgstr "Sekme Ekle"
+
+msgid "Add a folder to import contents to current playlist"
+msgstr "İçeriği geçerli çalma listesine içe aktarmak için bir klasör ekle"
+
+msgid "Add duplicates"
+msgstr "Yinelenenleri ekle"
+
+msgid "Add files…"
+msgstr "Dosya ekle…"
+
+msgid "Add key"
+msgstr "Anahtar ekle"
+
+msgid "Add line"
+msgstr "Satır ekle"
+
+msgid "Add music"
+msgstr "Müzik ekle"
+
+msgid "Add music from this server, or check the connection."
+msgstr "Bu sunucudan müzik ekleyin veya bağlantıyı kontrol edin."
+
+msgid "Add music…"
+msgstr "Müzik ekle…"
+
+msgid "Add to Playlist"
+msgstr "Çalma Listesine Ekle"
+
+msgid "Add to Queue"
+msgstr "Sıraya Ekle"
+
+msgid "Add to current playlist:"
+msgstr "Geçerli çalma listesine ekle:"
+
+msgid "Add to queue"
+msgstr "Sıraya ekle"
+
+msgid "Add to queue:"
+msgstr "Sıraya ekle:"
+
+msgid "Added 1 track to playlist: {name}"
+msgstr "Çalma listesine 1 parça eklendi: {name}"
+
+msgid "Added station to: "
+msgstr "İstasyon şuraya eklendi: "
+
+msgid "Added to {name}"
+msgstr "{name} içine eklendi"
+
+msgid "Added {N} tracks from TIDAL"
+msgstr "TIDAL'dan {N} parça eklendi"
+
+msgid "Added {N} tracks to playlist: {name}"
+msgstr "Çalma listesine {N} parça eklendi: {name}"
+
+msgid "Add…"
+msgstr "Ekle…"
+
+msgid "Advanced"
+msgstr "Gelişmiş"
+
+msgid "After"
+msgstr "Sonra"
+
+msgid "Album"
+msgstr "Albüm"
+
+msgid "Album Art"
+msgstr "Albüm Kapağı"
+
+msgid "Album Artist"
+msgstr "Albüm Sanatçısı"
+
+msgid "Album Sorted"
+msgstr "Albüme Göre Sıralı"
+
+msgid "Album artist"
+msgstr "Albüm sanatçısı"
+
+msgid "Album artist | Album"
+msgstr "Albüm sanatçısı | Albüm"
+
+msgid "Album chart"
+msgstr "Albüm listesi"
+
+msgid "Album gain"
+msgstr "Albüm ses kazancı"
+
+msgid "Album gain would be measured across all {N} files in the tag editor."
+msgstr "Albüm ses kazancı, etiket düzenleyicideki tüm {N} dosya üzerinden ölçülür."
+
+msgid "Album length"
+msgstr "Albüm uzunluğu"
+
+msgid "Album length…"
+msgstr "Albüm uzunluğu…"
+
+msgid "Album play time"
+msgstr "Albüm çalma süresi"
+
+msgid "Album rating"
+msgstr "Albüm puanı"
+
+msgid "Album rating, highest first"
+msgstr "Albüm puanı, en yüksek önce"
+
+msgid "Album ratings"
+msgstr "Albüm puanları"
+
+msgid "Album ratings cleared"
+msgstr "Albüm puanları temizlendi"
+
+msgid "Album rating…"
+msgstr "Albüm puanı…"
+
+msgid "Album roulette"
+msgstr "Albüm ruleti"
+
+msgid "Album title style"
+msgstr "Albüm başlığı stili"
+
+msgid "Album titles"
+msgstr "Albüm başlıkları"
+
+msgid "Albumflow"
+msgstr "Albüm Akışı"
+
+msgid "Albums"
+msgstr "Albümler"
+
+msgid "Albums per row"
+msgstr "Satır başına albüm"
+
+msgid "All images"
+msgstr "Tüm görseller"
+
+msgid "All playlists"
+msgstr "Tüm çalma listeleri"
+
+msgid "All selected files"
+msgstr "Tüm seçili dosyalar"
+
+msgid "All tracks"
+msgstr "Tüm parçalar"
+
+msgid "Allow compression"
+msgstr "Sıkıştırmaya izin ver"
+
+msgid "Allow local scrobbling"
+msgstr "Yerel scrobble kaydına izin ver"
+
+msgid "Already connected to {service}"
+msgstr "{service} hizmetine zaten bağlı"
+
+msgid "Already scanning!"
+msgstr "Zaten taranıyor!"
+
+msgid "Also removed from tags"
+msgstr "Etiketlerden de kaldırıldı"
+
+msgid "Also save lyrics to files on disk"
+msgstr "Şarkı sözlerini diskteki dosyalara da kaydet"
+
+msgid "Also write ratings into your music file tags on disk?"
+msgstr "Puanlar diskteki müzik dosyası etiketlerinize de yazılsın mı?"
+
+msgid "Alternatively, save again while holding Alt to override."
+msgstr "Alternatif olarak, üzerine yazmak için Alt tuşunu basılı tutarak yeniden kaydedin."
+
+msgid "Always extract to Music folder"
+msgstr "Her zaman Müzik klasörüne çıkar"
+
+msgid "Always stop after album"
+msgstr "Her zaman albümden sonra durdur"
+
+msgid "Always stop after track"
+msgstr "Her zaman parçadan sonra durdur"
+
+msgid "Always-on-top feature not yet implemented for Wayland mode"
+msgstr "Her zaman üstte özelliği Wayland modu için henüz eklenmedi"
+
+msgid "Ambient motion"
+msgstr "Ortam hareketi"
+
+msgid "An error was encountered."
+msgstr "Bir hata oluştu."
+
+msgid "Analyse ReplayGain"
+msgstr "ReplayGain Analiz Et"
+
+msgid "Analyse as one album"
+msgstr "Tek albüm olarak analiz et"
+
+msgid "Analysing ReplayGain… {N}/{T}"
+msgstr "ReplayGain analiz ediliyor… {N}/{T}"
+
+msgid "Any country"
+msgstr "Herhangi bir ülke"
+
+msgid "Appearance"
+msgstr "Görünüm"
+
+msgid "Append Playing"
+msgstr "Çalınanı Ekle"
+
+msgid "Applied to this track"
+msgstr "Bu parçaya uygulandı"
+
+msgid "Apply edits to the full selection"
+msgstr "Düzenlemeleri tüm seçime uygula"
+
+msgid "Are you offline?"
+msgstr "Çevrimdışı mısınız?"
+
+msgid "Are you sure you want to delete playlist: {name}?"
+msgstr "{name} çalma listesini silmek istediğinizden emin misiniz?"
+
+msgid "Art"
+msgstr "Kapak"
+
+msgid "Art + Lyrics"
+msgstr "Kapak + Şarkı Sözleri"
+
+msgid "Art Box"
+msgstr "Kapak Kutusu"
+
+msgid "Artist"
+msgstr "Sanatçı"
+
+msgid "Artist A"
+msgstr "Sanatçı A"
+
+msgid "Artist B"
+msgstr "Sanatçı B"
+
+msgid "Artist Info"
+msgstr "Sanatçı Bilgisi"
+
+msgid "Artist List"
+msgstr "Sanatçı Listesi"
+
+msgid "Artist Sorted"
+msgstr "Sanatçıya Göre Sıralı"
+
+msgid "Artist bio: BG"
+msgstr "Sanatçı biyografisi: Arka plan"
+
+msgid "Artist bio: text"
+msgstr "Sanatçı biyografisi: Metin"
+
+msgid "Artist first"
+msgstr "Önce sanatçı"
+
+msgid "Artist images (automatic)"
+msgstr "Sanatçı görselleri (otomatik)"
+
+msgid "Artist info"
+msgstr "Sanatçı bilgisi"
+
+msgid "Artist threshold not met"
+msgstr "Sanatçı eşiği karşılanmadı"
+
+msgid "Artist | Album"
+msgstr "Sanatçı | Albüm"
+
+msgid "Artist: "
+msgstr "Sanatçı: "
+
+msgid "Artist…"
+msgstr "Sanatçı…"
+
+msgid "Artwork changed"
+msgstr "Kapak görseli değiştirildi"
+
+msgid "Artwork on"
+msgstr "Kapak görseli açık"
+
+msgid "Artwork sources for artist images and covers."
+msgstr "Sanatçı görselleri ve kapaklar için kapak görseli kaynakları."
+
+msgid "Ascending"
+msgstr "Artan"
+
+msgid "Audio"
+msgstr "Ses"
+
+msgid "Audio Info"
+msgstr "Ses Bilgisi"
+
+msgid "Audio controls are only available with the PHAzOR backend."
+msgstr "Ses denetimleri yalnızca PHAzOR arka ucuyla kullanılabilir."
+
+msgid "Audio stack"
+msgstr "Ses yığını"
+
+msgid "Authorisation"
+msgstr "Yetkilendirme"
+
+msgid "Authorise an account in settings"
+msgstr "Ayarlarda bir hesabı yetkilendirin"
+
+msgid "Auto"
+msgstr "Otomatik"
+
+msgid "Auto Cycle"
+msgstr "Otomatik Döngü"
+
+msgid "Auto Queue"
+msgstr "Otomatik Sıra"
+
+msgid "Auto Resize"
+msgstr "Otomatik Boyutlandır"
+
+msgid "Auto fetch artist data"
+msgstr "Sanatçı verilerini otomatik getir"
+
+msgid "Auto reload playlists"
+msgstr "Çalma listelerini otomatik yeniden yükle"
+
+msgid "Auto save lyrics to tags"
+msgstr "Şarkı sözlerini etiketlere otomatik kaydet"
+
+msgid "Auto scale"
+msgstr "Otomatik ölçekle"
+
+msgid "Auto scan for changes"
+msgstr "Değişiklikleri otomatik tara"
+
+msgid "Auto theme algorithm: "
+msgstr "Otomatik tema algoritması: "
+
+msgid "Auto theme from album art"
+msgstr "Albüm kapağından otomatik tema"
+
+msgid "Auto update"
+msgstr "Otomatik güncelle"
+
+msgid "Auto-Scroll"
+msgstr "Otomatik Kaydır"
+
+msgid "Auto-Stop"
+msgstr "Otomatik Durdur"
+
+msgid "Auto-Stop Here"
+msgstr "Burada Otomatik Durdur"
+
+msgid "Auto-export"
+msgstr "Otomatik dışa aktar"
+
+msgid "Auto-import"
+msgstr "Otomatik içe aktar"
+
+msgid "Auto-import playlists from this folder"
+msgstr "Bu klasörden çalma listelerini otomatik içe aktar"
+
+msgid "Auto-importing playlists…"
+msgstr "Çalma listeleri otomatik içe aktarılıyor…"
+
+msgid "Auto-search lyrics"
+msgstr "Şarkı sözlerini otomatik ara"
+
+msgid "Auto-sorting"
+msgstr "Otomatik sıralama"
+
+msgid "Autodetect failed"
+msgstr "Otomatik algılama başarısız"
+
+msgid "Automatic"
+msgstr "Otomatik"
+
+msgid "Automatically split slashes"
+msgstr "Eğik çizgileri otomatik böl"
+
+msgid "Avoid resampling"
+msgstr "Yeniden örneklemekten kaçın"
+
+msgid "BIT-PERFECT"
+msgstr "BİT-MÜKEMMEL"
+
+msgid "BPM"
+msgstr "BPM"
+
+msgid "Back"
+msgstr "Geri"
+
+msgid "Back cover"
+msgstr "Arka kapak"
+
+msgid "Back restarts to beginning"
+msgstr "Geri tuşu parçayı başa sarar"
+
+msgid "Back to Last.fm"
+msgstr "Last.fm'e dön"
+
+msgid "Back to the skipped track"
+msgstr "Atlanan parçaya dön"
+
+msgid "Back, Right-click: Toggle repeat, Middle-click: Revert"
+msgstr "Geri, Sağ tık: Tekrarlamayı aç/kapat, Orta tık: Geri al"
+
+msgid "Background"
+msgstr "Arka plan"
+
+msgid "Background style"
+msgstr "Arka plan stili"
+
+msgid "Backup and continue"
+msgstr "Yedekle ve devam et"
+
+msgid "Backup file does not exist"
+msgstr "Yedek dosyası mevcut değil"
+
+msgid "Backups…"
+msgstr "Yedekler…"
+
+msgid "Bad permissions"
+msgstr "Yetersiz izinler"
+
+msgid "Ban Folder"
+msgstr "Klasörü Engelle"
+
+msgid "Ban Track"
+msgstr "Parçayı Engelle"
+
+msgid "Ban Tracks"
+msgstr "Parçaları Engelle"
+
+msgid "Baseline"
+msgstr "Temel çizgi"
+
+msgid "Be careful!"
+msgstr "Dikkatli olun!"
+
+msgid "Be patient!"
+msgstr "Sabırlı olun!"
+
+msgid "Before"
+msgstr "Önce"
+
+msgid "Below"
+msgstr "Altında"
+
+msgid "Better not do anything to that folder!"
+msgstr "O klasöre hiçbir şey yapmasanız iyi olur!"
+
+msgid "Binary or structured tag: preserved without modification."
+msgstr "İkili veya yapılandırılmış etiket: değişiklik yapılmadan korunur."
+
+msgid "Bit depth"
+msgstr "Bit derinliği"
+
+msgid "Bitrate"
+msgstr "Bit hızı"
+
+msgid "Block suspend"
+msgstr "Askıya almayı engelle"
+
+msgid "Blue"
+msgstr "Mavi"
+
+msgid "Bluetooth codec"
+msgstr "Bluetooth kodeği"
+
+msgid "Blur Distant Lines"
+msgstr "Uzak Satırları Bulanıklaştır"
+
+msgid "Border"
+msgstr "Kenarlık"
+
+msgid "Bottom panel › Extras button"
+msgstr "Alt panel › Ekstralar düğmesi"
+
+msgid "Bottom panel: BG"
+msgstr "Alt panel: Arka plan"
+
+msgid "Bottom panel: text"
+msgstr "Alt panel: Metin"
+
+msgid "Boxes: background"
+msgstr "Kutular: arka plan"
+
+msgid "Boxes: body text"
+msgstr "Kutular: gövde metni"
+
+msgid "Boxes: input text"
+msgstr "Kutular: giriş metni"
+
+msgid "Boxes: sub text"
+msgstr "Kutular: alt metin"
+
+msgid "Boxes: title text"
+msgstr "Kutular: başlık metni"
+
+msgid "Browse"
+msgstr "Göz at"
+
+msgid "Buffered"
+msgstr "Arabelleğe alındı"
+
+msgid "Bundled themes are read-only"
+msgstr "Yerleşik temalar salt okunurdur"
+
+msgid "Busy…"
+msgstr "Meşgul…"
+
+msgid "Buttons: active"
+msgstr "Düğmeler: etkin"
+
+msgid "Buttons: hover"
+msgstr "Düğmeler: üzerine gelince"
+
+msgid "Buttons: normal"
+msgstr "Düğmeler: normal"
+
+msgid "By Line"
+msgstr "Satıra Göre"
+
+msgid "Bypass low bitrate"
+msgstr "Düşük bit hızını atla"
+
+msgid "Bypasses volume, EQ and ReplayGain."
+msgstr "Ses düzeyi, EQ ve ReplayGain'i atlar."
+
+msgid "CD"
+msgstr "CD"
+
+msgid "CHECKING"
+msgstr "KONTROL EDİLİYOR"
+
+msgid "CONNECTING"
+msgstr "BAĞLANILIYOR"
+
+msgid "CUE"
+msgstr "CUE"
+
+msgid "CUE sheet tracks"
+msgstr "CUE sayfası parçaları"
+
+msgid "CUE tracks"
+msgstr "CUE parçaları"
+
+msgid "Cache"
+msgstr "Önbellek"
+
+msgid "Cache local files"
+msgstr "Yerel dosyaları önbelleğe al"
+
+msgid "Cache size"
+msgstr "Önbellek boyutu"
+
+msgid "Can't enable this if there's no token."
+msgstr "Belirteç yoksa bu etkinleştirilemez."
+
+msgid "Can't import that"
+msgstr "Bu içe aktarılamıyor"
+
+msgid "Can't lock: nothing divides the layout in that direction"
+msgstr "Kilitlenemiyor: düzeni bu yönde bölen bir şey yok"
+
+msgid "Can't open folder of a network track."
+msgstr "Bir ağ parçasının klasörü açılamaz."
+
+msgid "Can't reach {servers}. Will try again later."
+msgstr "{servers} sunucularına ulaşılamıyor. Daha sonra tekrar denenecek."
+
+msgid "Can't watch"
+msgstr "İzlenemiyor"
+
+msgid "Cancel"
+msgstr "İptal"
+
+msgid "Cancel Auto-Stop"
+msgstr "Otomatik Durdurmayı İptal Et"
+
+msgid "Cancelling…"
+msgstr "İptal ediliyor…"
+
+msgid "Candy Factory"
+msgstr "Candy Factory"
+
+msgid "Cannot add tag value"
+msgstr "Etiket değeri eklenemiyor"
+
+msgid "Cannot clean"
+msgstr "Temizlenemiyor"
+
+msgid "Cannot delete a network track"
+msgstr "Ağ parçası silinemiyor"
+
+msgid "Cannot download art for network tracks."
+msgstr "Ağ parçaları için kapak görseli indirilemez."
+
+msgid "Cannot move"
+msgstr "Taşınamıyor"
+
+msgid "Cannot open tag editor"
+msgstr "Etiket düzenleyici açılamıyor"
+
+msgid "Cannot physically delete"
+msgstr "Fiziksel olarak silinemiyor"
+
+msgid "Cannot reload while a transcode is in progress!"
+msgstr "Dönüştürme sürerken yeniden yüklenemez!"
+
+msgid "Cannot remove tag"
+msgstr "Etiket kaldırılamıyor"
+
+msgid "Cannot remove the only column."
+msgstr "Tek sütun kaldırılamaz."
+
+msgid "Cannot rename"
+msgstr "Yeniden adlandırılamıyor"
+
+msgid "Cannot safely upgrade these tags"
+msgstr "Bu etiketler güvenli biçimde yükseltilemez"
+
+msgid "Cannot sync when in transcode inplace mode"
+msgstr "Yerinde dönüştürme modundayken eşitleme yapılamaz"
+
+msgid "Cannot use relative paths"
+msgstr "Göreli yollar kullanılamaz"
+
+msgid "Cascade"
+msgstr "Basamakla"
+
+msgid "Cast to: %s"
+msgstr "Yayınla: %s"
+
+msgid "Center title text"
+msgstr "Başlık metnini ortala"
+
+msgid "Centre Lyrics"
+msgstr "Şarkı Sözlerini Ortala"
+
+msgid "Centred side panel and art zoom"
+msgstr "Ortalanmış yan panel ve kapak yakınlaştırma"
+
+msgid "Change the selected image or the first image of the selected type in each active file."
+msgstr "Her etkin dosyadaki seçili görseli veya seçili türdeki ilk görseli değiştirin."
+
+msgid "Change will be applied on restart."
+msgstr "Değişiklik yeniden başlatıldığında uygulanacak."
+
+msgid "Changes always save to Tauon's database."
+msgstr "Değişiklikler her zaman Tauon veritabanına kaydedilir."
+
+msgid "Changes pending"
+msgstr "Bekleyen değişiklikler"
+
+msgid "Channel status needs a newer build of PHAzOR"
+msgstr "Kanal durumu için PHAzOR'ın daha yeni bir sürümü gerekli"
+
+msgid "Channels mixed"
+msgstr "Kanallar karıştırıldı"
+
+msgid "Chart generated"
+msgstr "Grafik oluşturuldu"
+
+msgid "Chart size"
+msgstr "Grafik boyutu"
+
+msgid "Check server is running and URL is correct."
+msgstr "Sunucunun çalıştığını ve URL'nin doğru olduğunu kontrol edin."
+
+msgid "Check that the file and FFmpeg are available."
+msgstr "Dosyanın ve FFmpeg'in kullanılabilir olduğunu kontrol edin."
+
+msgid "Check that the source file is still available and try again."
+msgstr "Kaynak dosyanın hâlâ erişilebilir olduğunu kontrol edip yeniden deneyin."
+
+msgid "Check the IP, and that the other Tauon has its web server on."
+msgstr "IP adresini ve diğer Tauon'un web sunucusunun açık olduğunu kontrol edin."
+
+msgid "Check the address and your connection."
+msgstr "Adresi ve bağlantınızı kontrol edin."
+
+msgid "Check the server URL, username and password."
+msgstr "Sunucu URL'sini, kullanıcı adını ve parolayı kontrol edin."
+
+msgid "Check username and password."
+msgstr "Kullanıcı adını ve parolayı kontrol edin."
+
+msgid "Checking…"
+msgstr "Denetleniyor…"
+
+msgid "Choose Preset"
+msgstr "Hazır Ayar Seç"
+
+msgid "Choose a station to start listening"
+msgstr "Dinlemeye başlamak için bir istasyon seçin"
+
+msgid "Choose tracks"
+msgstr "Parça seç"
+
+msgid "Chosen folder"
+msgstr "Seçilen klasör"
+
+msgid "Chromecast Mode"
+msgstr "Chromecast Modu"
+
+msgid "Chromecast…"
+msgstr "Chromecast…"
+
+msgid "Clean Database!"
+msgstr "Veritabanını Temizle!"
+
+msgid "Clean title"
+msgstr "Başlığı temizle"
+
+msgid "Clean title (Removes .feat etc)"
+msgstr "Başlığı temizle (.feat vb. ifadeleri kaldırır)"
+
+msgid "Cleaning complete."
+msgstr "Temizleme tamamlandı."
+
+msgid "Cleaning database"
+msgstr "Veritabanı temizleniyor"
+
+msgid "Clear"
+msgstr "Temizle"
+
+msgid "Clear A/B"
+msgstr "A/B'yi Temizle"
+
+msgid "Clear All Lyrics"
+msgstr "Tüm Şarkı Sözlerini Temizle"
+
+msgid "Clear All Section Markers"
+msgstr "Tüm Bölüm İşaretlerini Temizle"
+
+msgid "Clear All Timestamps"
+msgstr "Tüm Zaman Damgalarını Temizle"
+
+msgid "Clear Artist Cache"
+msgstr "Sanatçı Önbelleğini Temizle"
+
+msgid "Clear Bio"
+msgstr "Biyografiyi Temizle"
+
+msgid "Clear Chord Lyrics"
+msgstr "Akorlu Şarkı Sözlerini Temizle"
+
+msgid "Clear Lyrics"
+msgstr "Şarkı Sözlerini Temizle"
+
+msgid "Clear Queue"
+msgstr "Sırayı Temizle"
+
+msgid "Clear Rating"
+msgstr "Puanı Temizle"
+
+msgid "Clear Synced Lyrics"
+msgstr "Eşzamanlı Şarkı Sözlerini Temizle"
+
+msgid "Clear album ratings"
+msgstr "Albüm puanlarını temizle"
+
+msgid "Clear all album ratings?"
+msgstr "Tüm albüm puanları temizlensin mi?"
+
+msgid "Clear all track ratings?"
+msgstr "Tüm parça puanları temizlensin mi?"
+
+msgid "Clear counts"
+msgstr "Sayaçları temizle"
+
+msgid "Clear friend loves"
+msgstr "Arkadaş beğenilerini temizle"
+
+msgid "Clear local loves"
+msgstr "Yerel beğenileri temizle"
+
+msgid "Clear the playing track's rating"
+msgstr "Çalınan parçanın puanını temizle"
+
+msgid "Clear the queue"
+msgstr "Sırayı temizle"
+
+msgid "Clear the selected track's rating"
+msgstr "Seçili parçanın puanını temizle"
+
+msgid "Clear track ratings"
+msgstr "Parça puanlarını temizle"
+
+msgid "Cleared all loves"
+msgstr "Tüm beğeniler temizlendi"
+
+msgid "Cleared all scrobble counts"
+msgstr "Tüm scrobble sayıları temizlendi"
+
+msgid "Cleared lyrics in Tauon only"
+msgstr "Şarkı sözleri yalnızca Tauon içinde temizlendi"
+
+msgid "Cleared synced lyrics"
+msgstr "Eşzamanlı şarkı sözleri temizlendi"
+
+msgid "Cleared synced lyrics in Tauon only"
+msgstr "Eşzamanlı şarkı sözleri yalnızca Tauon içinde temizlendi"
+
+msgid "Clear…"
+msgstr "Temizle…"
+
+msgid "Click \"Reload\" if you made any changes"
+msgstr "Değişiklik yaptıysanız \"Yeniden Yükle\"ye tıklayın"
+
+msgid "Click a step to edit it. Drag to reorder."
+msgstr "Düzenlemek için bir adıma tıklayın. Sıralamak için sürükleyin."
+
+msgid "Click again to reset"
+msgstr "Sıfırlamak için tekrar tıklayın"
+
+msgid "Clipboard has no text"
+msgstr "Panoda metin yok"
+
+msgid "Close"
+msgstr "Kapat"
+
+msgid "Close / go back"
+msgstr "Kapat / geri dön"
+
+msgid "Close Panel"
+msgstr "Paneli Kapat"
+
+msgid "Close the quotation mark…"
+msgstr "Tırnak işaretini kapat…"
+
+msgid "Close to tray"
+msgstr "Sistem tepsisine küçült"
+
+msgid "Codec"
+msgstr "Kodek"
+
+msgid "Codec: "
+msgstr "Kodek: "
+
+msgid "Collapse All"
+msgstr "Tümünü Daralt"
+
+msgid "Colourise"
+msgstr "Renklendir"
+
+msgid "Colour…"
+msgstr "Renk…"
+
+msgid "Columns"
+msgstr "Sütunlar"
+
+msgid "Columns view only"
+msgstr "Yalnızca sütun görünümü"
+
+msgid "Column…"
+msgstr "Sütun…"
+
+msgid "Combine multi-discs"
+msgstr "Çoklu diskleri birleştir"
+
+msgid "Comment"
+msgstr "Yorum"
+
+msgid "Comment contains…"
+msgstr "Yorum şunları içeriyor…"
+
+msgid "Comment has"
+msgstr "Yorum içeriği"
+
+msgid "Compact"
+msgstr "Kompakt"
+
+msgid "Component"
+msgstr "Bileşen"
+
+msgid "Components"
+msgstr "Bileşenler"
+
+msgid "Composer"
+msgstr "Besteci"
+
+msgid "Composer: "
+msgstr "Besteci: "
+
+msgid "Compressing"
+msgstr "Sıkıştırılıyor"
+
+msgid "Compression"
+msgstr "Sıkıştırma"
+
+msgid "Compressor ready"
+msgstr "Sıkıştırıcı hazır"
+
+msgid "Conductor"
+msgstr "Orkestra Şefi"
+
+msgid "Config file opened."
+msgstr "Yapılandırma dosyası açıldı."
+
+msgid "Configuration reloaded"
+msgstr "Yapılandırma yeniden yüklendi"
+
+msgid "Configured"
+msgstr "Yapılandırıldı"
+
+msgid "Connect"
+msgstr "Bağlan"
+
+msgid "Connect to a Jellyfin server."
+msgstr "Bir Jellyfin sunucusuna bağlanın."
+
+msgid "Connect to a Plex server."
+msgstr "Bir Plex sunucusuna bağlanın."
+
+msgid "Connect to a Subsonic-compatible server."
+msgstr "Subsonic uyumlu bir sunucuya bağlanın."
+
+msgid "Connected to the other Tauon"
+msgstr "Diğer Tauon'a bağlanıldı"
+
+msgid "Connecting…"
+msgstr "Bağlanıyor…"
+
+msgid "Connection and authorisation successful"
+msgstr "Bağlantı ve yetkilendirme başarılı"
+
+msgid "Connection error"
+msgstr "Bağlantı hatası"
+
+msgid "Connection looked successful but the API key was invalid."
+msgstr "Bağlantı başarılı göründü ancak API anahtarı geçersizdi."
+
+msgid "Connection to Maloja server was successful."
+msgstr "Maloja sunucusuna bağlantı başarılı."
+
+msgid "Connection to {service} was successful."
+msgstr "{service} bağlantısı başarılı."
+
+msgid "Connectivity and library import."
+msgstr "Bağlantı ve kitaplık içe aktarma."
+
+msgid "Console"
+msgstr "Konsol"
+
+msgid "Context menu: BG"
+msgstr "Bağlam menüsü: Arka plan"
+
+msgid "Context menu: highlight"
+msgstr "Bağlam menüsü: Vurgu"
+
+msgid "Context menu: invalid text"
+msgstr "Bağlam menüsü: Geçersiz metin"
+
+msgid "Context menu: text"
+msgstr "Bağlam menüsü: Metin"
+
+msgid "Continue"
+msgstr "Devam Et"
+
+msgid "Continue Play"
+msgstr "Çalmaya Devam Et"
+
+msgid "Contributors"
+msgstr "Katkıda Bulunanlar"
+
+msgid "Controls for import and playback display."
+msgstr "İçe aktarma ve çalma görünümü denetimleri."
+
+msgid "Convert to normal playlist"
+msgstr "Normal çalma listesine dönüştür"
+
+msgid "Cooldown…"
+msgstr "Bekleme süresi…"
+
+msgid "Copied"
+msgstr "Kopyalandı"
+
+msgid "Copied colour"
+msgstr "Renk kopyalandı"
+
+msgid "Copied link to clipboard"
+msgstr "Bağlantı panoya kopyalandı"
+
+msgid "Copied text to clipboard"
+msgstr "Metin panoya kopyalandı"
+
+msgid "Copy"
+msgstr "Kopyala"
+
+msgid "Copy \"Artist - Album\""
+msgstr "\"Sanatçı - Albüm\" Kopyala"
+
+msgid "Copy \"Artist - Track\""
+msgstr "\"Sanatçı - Parça\" Kopyala"
+
+msgid "Copy / paste"
+msgstr "Kopyala / yapıştır"
+
+msgid "Copy From Synced"
+msgstr "Eşzamanlıdan Kopyala"
+
+msgid "Copy From Unsynced"
+msgstr "Eşzamanlı Olmayandan Kopyala"
+
+msgid "Copy Lyrics"
+msgstr "Şarkı Sözlerini Kopyala"
+
+msgid "Copy TIDAL Album URL"
+msgstr "TIDAL Albüm URL'sini Kopyala"
+
+msgid "Copy Title to Clipboard"
+msgstr "Başlığı Panoya Kopyala"
+
+msgid "Copy album art"
+msgstr "Albüm kapağını kopyala"
+
+msgid "Copy login link"
+msgstr "Giriş bağlantısını kopyala"
+
+msgid "Copy the full URL of the resulting page, then paste it here."
+msgstr "Açılan sayfanın tam URL'sini kopyalayıp buraya yapıştırın."
+
+msgid "Copy the full address of the page TIDAL sends you to after login."
+msgstr "Giriş yaptıktan sonra TIDAL'ın yönlendirdiği sayfanın tam adresini kopyalayın."
+
+msgid "Copy version"
+msgstr "Sürümü kopyala"
+
+msgid "Copying files to device"
+msgstr "Dosyalar cihaza kopyalanıyor"
+
+msgid "Copyright"
+msgstr "Telif Hakkı"
+
+msgid "Corner radius"
+msgstr "Köşe yarıçapı"
+
+msgid "Could not access! Possible insufficient Flatpak permissions."
+msgstr "Erişilemedi! Flatpak izinleri yetersiz olabilir."
+
+msgid "Could not analyse ReplayGain"
+msgstr "ReplayGain analiz edilemedi"
+
+msgid "Could not apply this album"
+msgstr "Bu albüm uygulanamadı"
+
+msgid "Could not auto-detect mounted device path."
+msgstr "Bağlı cihaz yolu otomatik olarak algılanamadı."
+
+msgid "Could not change embedded artwork"
+msgstr "Gömülü kapak görseli değiştirilemedi"
+
+msgid "Could not communicate with the Maloja server."
+msgstr "Maloja sunucusuyla iletişim kurulamadı."
+
+msgid "Could not connect to the server"
+msgstr "Sunucuya bağlanılamadı"
+
+msgid "Could not delete folder. Try checking permissions."
+msgstr "Klasör silinemedi. İzinleri kontrol etmeyi deneyin."
+
+msgid "Could not delete lyrics file"
+msgstr "Şarkı sözleri dosyası silinemedi"
+
+msgid "Could not delete synced lyrics file"
+msgstr "Eşzamanlı şarkı sözleri dosyası silinemedi"
+
+msgid "Could not delete theme file"
+msgstr "Tema dosyası silinemedi"
+
+msgid "Could not delete {name}"
+msgstr "{name} silinemedi"
+
+msgid "Could not detect downloaded filetype."
+msgstr "İndirilen dosya türü algılanamadı."
+
+msgid "Could not establish connection to server."
+msgstr "Sunucuyla bağlantı kurulamadı."
+
+msgid "Could not find a folder with the artist's name to match level at."
+msgstr "Seviye eşleştirmek için sanatçı adını taşıyan bir klasör bulunamadı."
+
+msgid "Could not fix Mojibake"
+msgstr "Mojibake düzeltilemedi"
+
+msgid "Could not load album tracks"
+msgstr "Albüm parçaları yüklenemedi"
+
+msgid "Could not load tracks"
+msgstr "Parçalar yüklenemedi"
+
+msgid "Could not move 1 file to the trash"
+msgstr "1 dosya çöp kutusuna taşınamadı"
+
+msgid "Could not move archive to trash"
+msgstr "Arşiv çöp kutusuna taşınamadı"
+
+msgid "Could not move {N} files to the trash"
+msgstr "{N} dosya çöp kutusuna taşınamadı"
+
+msgid "Could not open a folder picker"
+msgstr "Klasör seçici açılamadı"
+
+msgid "Could not preview embedded artwork"
+msgstr "Gömülü kapak görseli önizlenemedi"
+
+msgid "Could not read that station image"
+msgstr "İstasyon görseli okunamadı"
+
+msgid "Could not read {file}"
+msgstr "{file} okunamadı"
+
+msgid "Could not save the station image"
+msgstr "İstasyon görseli kaydedilemedi"
+
+msgid "Could not save theme file"
+msgstr "Tema dosyası kaydedilemedi"
+
+msgid "Could not stage ReplayGain tags"
+msgstr "ReplayGain etiketleri hazırlanamadı"
+
+msgid "Could not use that artwork"
+msgstr "Bu kapak görseli kullanılamadı"
+
+msgid "Could not use that station image"
+msgstr "Bu istasyon görseli kullanılamadı"
+
+msgid "Could not validate URL. Must start with http://, https://, rtsp://, rtmp:// or mms://"
+msgstr "URL doğrulanamadı. http://, https://, rtsp://, rtmp:// veya mms:// ile başlamalıdır"
+
+msgid "Could not write lyrics to file"
+msgstr "Şarkı sözleri dosyaya yazılamadı"
+
+msgid "Could not write tags"
+msgstr "Etiketler yazılamadı"
+
+msgid "Couldn't connect to the server"
+msgstr "Sunucuya bağlanılamadı"
+
+msgid "Couldn't connect to the station"
+msgstr "İstasyona bağlanılamadı"
+
+msgid "Couldn't create the playlist on {service}"
+msgstr "{service} üzerinde çalma listesi oluşturulamadı"
+
+msgid "Couldn't find the server. Check the address and your connection."
+msgstr "Sunucu bulunamadı. Adresi ve bağlantınızı kontrol edin."
+
+msgid "Couldn't import some playlists"
+msgstr "Bazı çalma listeleri içe aktarılamadı"
+
+msgid "Couldn't load countries. Try again in a moment."
+msgstr "Ülkeler yüklenemedi. Biraz sonra tekrar deneyin."
+
+msgid "Couldn't load favourites from Jellyfin"
+msgstr "Jellyfin'den favoriler yüklenemedi"
+
+msgid "Couldn't load favourites from Subsonic"
+msgstr "Subsonic'ten favoriler yüklenemedi"
+
+msgid "Couldn't load from TIDAL"
+msgstr "TIDAL'dan yüklenemedi"
+
+msgid "Couldn't load playlists"
+msgstr "Çalma listeleri yüklenemedi"
+
+msgid "Couldn't load that from TIDAL"
+msgstr "Bu öğe TIDAL'dan yüklenemedi"
+
+msgid "Couldn't load the track"
+msgstr "Parça yüklenemedi"
+
+msgid "Couldn't make a secure connection to the server."
+msgstr "Sunucuyla güvenli bağlantı kurulamadı."
+
+msgid "Couldn't play the station"
+msgstr "İstasyon çalınamadı"
+
+msgid "Couldn't reach the server."
+msgstr "Sunucuya ulaşılamadı."
+
+msgid "Couldn't reach the station directory. Try again in a moment."
+msgstr "İstasyon dizinine ulaşılamadı. Biraz sonra tekrar deneyin."
+
+msgid "Couldn't reset the shortcuts"
+msgstr "Kısayollar sıfırlanamadı"
+
+msgid "Couldn't sign in to Jellyfin"
+msgstr "Jellyfin'e giriş yapılamadı"
+
+msgid "Couldn't update the playlist on {service}"
+msgstr "{service} üzerinde çalma listesi güncellenemedi"
+
+msgid "Couldn't write rating to file"
+msgstr "Puan dosyaya yazılamadı"
+
+msgid "Country"
+msgstr "Ülke"
+
+msgid "Country Filter"
+msgstr "Ülke Filtresi"
+
+msgid "Cover art (manual only)"
+msgstr "Kapak görseli (yalnızca el ile)"
+
+msgid "Cover art downloaded from MusicBrainz"
+msgstr "Kapak görseli MusicBrainz'den indirildi"
+
+msgid "Cover art downloaded from fanart.tv"
+msgstr "Kapak görseli fanart.tv'den indirildi"
+
+msgid "Create a new theme first to edit a copy of the active look."
+msgstr "Etkin görünümün bir kopyasını düzenlemek için önce yeni bir tema oluşturun."
+
+msgid "Credentials"
+msgstr "Kimlik Bilgileri"
+
+msgid "Credits"
+msgstr "Emeği Geçenler"
+
+msgid "Crossfeed"
+msgstr "Çapraz besleme"
+
+msgid "Crossfeed preset"
+msgstr "Çapraz besleme hazır ayarı"
+
+msgid "Ctrl+left-click."
+msgstr "Ctrl+sol tık."
+
+msgid "Current album"
+msgstr "Geçerli albüm"
+
+msgid "Current folder"
+msgstr "Geçerli klasör"
+
+msgid "Current name"
+msgstr "Geçerli ad"
+
+msgid "Current playlist"
+msgstr "Geçerli çalma listesi"
+
+msgid "Custom"
+msgstr "Özel"
+
+msgid "Custom Layout"
+msgstr "Özel Düzen"
+
+msgid "Custom Theme"
+msgstr "Özel Tema"
+
+msgid "Custom device buffer"
+msgstr "Özel cihaz arabelleği"
+
+msgid "Custom image file is missing"
+msgstr "Özel görsel dosyası eksik"
+
+msgid "Custom layout edit mode › Right-click a tab"
+msgstr "Özel düzen düzenleme modu › Bir sekmeye sağ tıklayın"
+
+msgid "Custom layout edit mode › Right-click a widget"
+msgstr "Özel düzen düzenleme modu › Bir bileşene sağ tıklayın"
+
+msgid "Custom layouts failed to load; see the log."
+msgstr "Özel düzenler yüklenemedi; günlüğe bakın."
+
+msgid "Custom separator"
+msgstr "Özel ayırıcı"
+
+msgid "Custom station image"
+msgstr "Özel istasyon görseli"
+
+msgid "Cut"
+msgstr "Kes"
+
+msgid "Cut Out"
+msgstr "Kesip Çıkar"
+
+msgid "Cyan"
+msgstr "Camgöbeği"
+
+msgid "Cycle all"
+msgstr "Hepsini döngüye al"
+
+msgid "DANGER! This will delete the original files. Keeping a backup is recommended in case of malfunction."
+msgstr "TEHLİKE! Bu işlem orijinal dosyaları silecektir. Bir aksaklığa karşı yedek almanız önerilir."
+
+msgid "DSD converted to PCM, nothing added"
+msgstr "DSD, PCM'e dönüştürüldü; ekleme yapılmadı"
+
+msgid "DSD sent as is"
+msgstr "DSD olduğu gibi gönderildi"
+
+msgid "Darken tracklist"
+msgstr "Parça listesini koyulaştır"
+
+msgid "Data malformation detected. Stream aborted."
+msgstr "Bozuk veri algılandı. Akış durduruldu."
+
+msgid "Database…"
+msgstr "Veritabanı…"
+
+msgid "Date"
+msgstr "Tarih"
+
+msgid "Decoded"
+msgstr "Çözümlendi"
+
+msgid "Deezer"
+msgstr "Deezer"
+
+msgid "Default"
+msgstr "Varsayılan"
+
+msgid "Delete"
+msgstr "Sil"
+
+msgid "Delete All Backups"
+msgstr "Tüm Yedekleri Sil"
+
+msgid "Delete Cell"
+msgstr "Hücreyi Sil"
+
+msgid "Delete Embedded | Folder"
+msgstr "Gömülüyü Sil | Klasör"
+
+msgid "Delete Embedded | Track"
+msgstr "Gömülüyü Sil | Parça"
+
+msgid "Delete Files"
+msgstr "Dosyaları Sil"
+
+msgid "Delete Folder"
+msgstr "Klasörü Sil"
+
+msgid "Delete Image"
+msgstr "Görseli Sil"
+
+msgid "Delete Image File"
+msgstr "Görsel Dosyasını Sil"
+
+msgid "Delete Lyrics File"
+msgstr "Şarkı Sözleri Dosyasını Sil"
+
+msgid "Delete Permanently"
+msgstr "Kalıcı Olarak Sil"
+
+msgid "Delete Slot"
+msgstr "Yuvayı Sil"
+
+msgid "Delete Synced Lyrics File"
+msgstr "Eşzamanlı Şarkı Sözleri Dosyasını Sil"
+
+msgid "Delete Track File"
+msgstr "Parça Dosyasını Sil"
+
+msgid "Delete a playlist"
+msgstr "Bir çalma listesi sil"
+
+msgid "Delete layout '%s'?"
+msgstr "'%s' düzeni silinsin mi?"
+
+msgid "Delete line"
+msgstr "Satırı sil"
+
+msgid "Delete other folders in target"
+msgstr "Hedefteki diğer klasörleri sil"
+
+msgid "Delete permanently? This can't be undone."
+msgstr "Kalıcı olarak silinsin mi? Bu işlem geri alınamaz."
+
+msgid "Delete playlist"
+msgstr "Çalma listesini sil"
+
+msgid "Delete playlist even if locked"
+msgstr "Kilitli olsa bile çalma listesini sil"
+
+msgid "Delete size safety limit reached! (1.5GB)"
+msgstr "Silme boyutu güvenlik sınırına ulaşıldı! (1.5GB)"
+
+msgid "Delete the file."
+msgstr "Dosyayı sil."
+
+msgid "Delete these cells and the widgets in them?"
+msgstr "Bu hücreler ve içlerindeki bileşenler silinsin mi?"
+
+msgid "Delete timestamp"
+msgstr "Zaman damgasını sil"
+
+msgid "Deleted 1 file"
+msgstr "1 dosya silindi"
+
+msgid "Deleted embedded picture from file"
+msgstr "Dosyadaki gömülü görsel silindi"
+
+msgid "Deleted lyrics file"
+msgstr "Şarkı sözleri dosyası silindi"
+
+msgid "Deleted synced lyrics file"
+msgstr "Eşzamanlı şarkı sözleri dosyası silindi"
+
+msgid "Deleted theme"
+msgstr "Tema silindi"
+
+msgid "Deleted {N} files"
+msgstr "{N} dosya silindi"
+
+msgid "Deleted {N} of {T} files"
+msgstr "{T} dosyadan {N} tanesi silindi"
+
+msgid "Deletes some unnecessary files from folder"
+msgstr "Klasördeki bazı gereksiz dosyaları siler"
+
+msgid "Deleting folders…"
+msgstr "Klasörler siliniyor…"
+
+msgid "Density"
+msgstr "Yoğunluk"
+
+msgid "Derive…"
+msgstr "Türet…"
+
+msgid "Descending"
+msgstr "Azalan"
+
+msgid "Destroyed previously existing lyrics in file"
+msgstr "Dosyada önceden bulunan şarkı sözleri silindi"
+
+msgid "Detect"
+msgstr "Algıla"
+
+msgid "Dev Mode"
+msgstr "Geliştirici Modu"
+
+msgid "Developer Picks"
+msgstr "Geliştirici Seçimleri"
+
+msgid "Device buffer"
+msgstr "Cihaz arabelleği"
+
+msgid "Device resamples"
+msgstr "Cihaz yeniden örnekliyor"
+
+msgid "Device speaker"
+msgstr "Cihaz hoparlörü"
+
+msgid "Device takes {bits} bit"
+msgstr "Cihaz {bits} bit kabul ediyor"
+
+msgid "Diagnostics"
+msgstr "Tanılama"
+
+msgid "Different values"
+msgstr "Farklı değerler"
+
+msgid "Different values; editing replaces this entry in each file."
+msgstr "Farklı değerler; düzenleme bu girdiyi her dosyada değiştirir."
+
+msgid "Dim brackets"
+msgstr "Parantezleri solgunlaştır"
+
+msgid "Direct"
+msgstr "Doğrudan"
+
+msgid "Direct DSD output"
+msgstr "Doğrudan DSD çıkışı"
+
+msgid "Directory missing."
+msgstr "Dizin eksik."
+
+msgid "Disable Columns"
+msgstr "Sütunları Devre Dışı Bırak"
+
+msgid "Disable Magnet Mode"
+msgstr "Mıknatıs Modunu Devre Dışı Bırak"
+
+msgid "Disable Milkdrop Visualiser"
+msgstr "Milkdrop Görselleştiricisini Devre Dışı Bırak"
+
+msgid "Disable Saving State"
+msgstr "Durum Kaydetmeyi Devre Dışı Bırak"
+
+msgid "Disable Title Breaks"
+msgstr "Başlık Ayırıcılarını Devre Dışı Bırak"
+
+msgid "Disable Wide Mode"
+msgstr "Geniş Modu Devre Dışı Bırak"
+
+msgid "Disable if Jellyfin scrobbles on its own."
+msgstr "Jellyfin kendisi scrobble yapıyorsa devre dışı bırakın."
+
+msgid "Disable if Plex scrobbles on its own."
+msgstr "Plex kendisi scrobble yapıyorsa devre dışı bırakın."
+
+msgid "Disable if TIDAL scrobbles on its own."
+msgstr "TIDAL kendisi scrobble yapıyorsa devre dışı bırakın."
+
+msgid "Disable if your server scrobbles on its own."
+msgstr "Sunucunuz kendisi scrobble yapıyorsa devre dışı bırakın."
+
+msgid "Disable to move playlist files while keeping audio in one location"
+msgstr "Ses dosyalarını tek bir konumda tutarken çalma listesi dosyalarını taşımak için devre dışı bırakın"
+
+msgid "Disable volume control"
+msgstr "Ses denetimini devre dışı bırak"
+
+msgid "Disabled"
+msgstr "Devre dışı"
+
+msgid "Disabled auto theme"
+msgstr "Otomatik tema devre dışı bırakıldı"
+
+msgid "Disabled saving state"
+msgstr "Durum kaydetme devre dışı bırakıldı"
+
+msgid "Disabled. This is a normal playlist."
+msgstr "Devre dışı. Bu normal bir çalma listesidir."
+
+msgid "Disc"
+msgstr "Disk"
+
+msgid "Disc Number"
+msgstr "Disk Numarası"
+
+msgid "Disc number / total"
+msgstr "Disk numarası / toplam"
+
+msgid "Disc {N}"
+msgstr "Disk {N}"
+
+msgid "Discard"
+msgstr "Yoksay"
+
+msgid "Discard 1 waiting scrobble?"
+msgstr "Bekleyen 1 scrobble yoksayılsın mı?"
+
+msgid "Discard waiting scrobbles"
+msgstr "Bekleyen scrobble'ları yoksay"
+
+msgid "Discard {N} waiting scrobbles?"
+msgstr "Bekleyen {N} scrobble yoksayılsın mı?"
+
+msgid "Discord album art"
+msgstr "Discord albüm kapağı"
+
+msgid "Discord can only show album art from a public web link. Enable at least one service below for album art to appear in Discord."
+msgstr "Discord yalnızca herkese açık bir web bağlantısındaki albüm kapağını gösterebilir. Albüm kapağının Discord'da görünmesi için aşağıdan en az bir hizmet etkinleştirin."
+
+msgid "Discord card order"
+msgstr "Discord kart sırası"
+
+msgid "Discord status: {state}"
+msgstr "Discord durumu: {state}"
+
+msgid "Discover"
+msgstr "Keşfet"
+
+msgid "Discover a station or add a stream URL to get started"
+msgstr "Başlamak için bir istasyon keşfedin veya bir akış URL'si ekleyin"
+
+msgid "Disengage Quick Add"
+msgstr "Hızlı Eklemeyi Kapat"
+
+msgid "Dismiss"
+msgstr "Kapat"
+
+msgid "Display separator"
+msgstr "Görünüm ayırıcısı"
+
+msgid "Dither"
+msgstr "Dither"
+
+msgid "Don't refetch while editing generators"
+msgstr "Oluşturucular düzenlenirken yeniden getirme"
+
+msgid "Donate"
+msgstr "Bağış Yap"
+
+msgid "Done"
+msgstr "Tamam"
+
+msgid "Done! {N} old items were removed."
+msgstr "Tamam! {N} eski öğe kaldırıldı."
+
+msgid "Double-click it"
+msgstr "Çift tıklayın"
+
+msgid "Download Artist Data"
+msgstr "Sanatçı Verilerini İndir"
+
+msgid "Download completed"
+msgstr "İndirme tamamlandı"
+
+msgid "Download completed but checksum failed"
+msgstr "İndirme tamamlandı ancak sağlama toplamı doğrulanamadı"
+
+msgid "Download failed"
+msgstr "İndirme başarısız oldu"
+
+msgid "Downloading FFmpeg"
+msgstr "FFmpeg indiriliyor"
+
+msgid "Downloading FFmpeg…"
+msgstr "FFmpeg indiriliyor…"
+
+msgid "Downloading Milkdrop presets"
+msgstr "Milkdrop ön ayarları indiriliyor"
+
+msgid "Downloading data…"
+msgstr "Veriler indiriliyor…"
+
+msgid "Downloading preset pack…"
+msgstr "Ön ayar paketi indiriliyor…"
+
+msgid "Drag a widget to move it"
+msgstr "Taşımak için bir bileşeni sürükleyin"
+
+msgid "Drag to resize"
+msgstr "Yeniden boyutlandırmak için sürükleyin"
+
+msgid "Draw own window decorations"
+msgstr "Kendi pencere çerçevelerini çiz"
+
+msgid "Draw without the GPU. Disables the MilkDrop visualiser."
+msgstr "GPU kullanmadan çiz. MilkDrop görselleştiricisini devre dışı bırakır."
+
+msgid "Drop a PNG, JPEG, WebP, BMP, GIF, or JPEG XL image."
+msgstr "Bir PNG, JPEG, WebP, BMP, GIF veya JPEG XL görseli bırakın."
+
+msgid "Drop an image file here"
+msgstr "Buraya bir görsel dosyası bırakın"
+
+msgid "Drop an image here to replace it"
+msgstr "Değiştirmek için buraya bir görsel bırakın"
+
+msgid "Drop an image to replace art"
+msgstr "Kapak görselini değiştirmek için bir görsel bırakın"
+
+msgid "Drop another image to replace it"
+msgstr "Değiştirmek için başka bir görsel bırakın"
+
+msgid "Drop your music folder, an album, or a track here"
+msgstr "Müzik klasörünüzü, bir albümü veya bir parçayı buraya bırakın"
+
+msgid "Duplicate"
+msgstr "Çoğalt"
+
+msgid "Duplicate tracks found"
+msgstr "Yinelenen parçalar bulundu"
+
+msgid "Duplicated theme"
+msgstr "Tema çoğaltıldı"
+
+msgid "Duration"
+msgstr "Süre"
+
+msgid "Duration Sorted"
+msgstr "Süreye Göre Sıralandı"
+
+msgid "Dynamic accents"
+msgstr "Dinamik vurgular"
+
+msgid "EQ"
+msgstr "EQ"
+
+msgid "ERROR: No backend found"
+msgstr "HATA: Arka uç bulunamadı"
+
+msgid "Edges inside here drag in view mode"
+msgstr "Buradaki kenarlar görüntüleme modunda sürüklenebilir"
+
+msgid "Edit"
+msgstr "Düzenle"
+
+msgid "Edit Station"
+msgstr "İstasyonu Düzenle"
+
+msgid "Edit Tags…"
+msgstr "Etiketleri Düzenle…"
+
+msgid "Edit smart playlist"
+msgstr "Akıllı çalma listesini düzenle"
+
+msgid "Edits made here are sent to the server."
+msgstr "Burada yapılan düzenlemeler sunucuya gönderilir."
+
+msgid "Edit…"
+msgstr "Düzenle…"
+
+msgid "Embed album art"
+msgstr "Albüm kapağını göm"
+
+msgid "Embedded album art"
+msgstr "Gömülü albüm kapağı"
+
+msgid "Emit track change notifications"
+msgstr "Parça değişikliği bildirimleri gönder"
+
+msgid "Empty"
+msgstr "Boş"
+
+msgid "Empty Slot"
+msgstr "Boş Yuva"
+
+msgid "Empty Tab"
+msgstr "Boş Sekme"
+
+msgid "Empty cell"
+msgstr "Boş hücre"
+
+msgid "Empty cell · click to add"
+msgstr "Boş hücre · eklemek için tıklayın"
+
+msgid "Enable Columns"
+msgstr "Sütunları Etkinleştir"
+
+msgid "Enable Discord Rich Presence"
+msgstr "Discord Rich Presence'ı Etkinleştir"
+
+msgid "Enable EQ"
+msgstr "EQ'yu Etkinleştir"
+
+msgid "Enable Listen Along"
+msgstr "Birlikte Dinlemeyi Etkinleştir"
+
+msgid "Enable Magnet Mode"
+msgstr "Mıknatıs Modunu Etkinleştir"
+
+msgid "Enable Milkdrop Visualiser"
+msgstr "Milkdrop Görselleştiricisini Etkinleştir"
+
+msgid "Enable Saving State"
+msgstr "Durum Kaydetmeyi Etkinleştir"
+
+msgid "Enable Title Breaks"
+msgstr "Başlık Ayırıcılarını Etkinleştir"
+
+msgid "Enable Wide Mode"
+msgstr "Geniş Modu Etkinleştir"
+
+msgid "Enable debug mode"
+msgstr "Hata ayıklama modunu etkinleştir"
+
+msgid "Enable download monitor"
+msgstr "İndirme izleyicisini etkinleştir"
+
+msgid "Enable gamepad input"
+msgstr "Oyun kumandası girişini etkinleştir"
+
+msgid "Enable relative paths when keeping playlist files together with audio"
+msgstr "Çalma listesi dosyalarını ses dosyalarıyla birlikte tutarken göreceli yolları etkinleştir"
+
+msgid "Enable remote control"
+msgstr "Uzaktan denetimi etkinleştir"
+
+msgid "Enable scrobbling"
+msgstr "Scrobble'ı etkinleştir"
+
+msgid "Enabled auto theme"
+msgstr "Otomatik tema etkinleştirildi"
+
+msgid "Enabled saving state"
+msgstr "Durum kaydetme etkinleştirildi"
+
+msgid "Encoded by"
+msgstr "Kodlayan"
+
+msgid "Encoding complete."
+msgstr "Kodlama tamamlandı."
+
+msgid "Encoding not detected for {N} files."
+msgstr "{N} dosya için kodlama algılanamadı."
+
+msgid "Encoding warning: A file with the output name already exists"
+msgstr "Kodlama uyarısı: Çıktı adıyla aynı ada sahip bir dosya zaten var"
+
+msgid "Encoding warning: Could not remove original file"
+msgstr "Kodlama uyarısı: Orijinal dosya kaldırılamadı"
+
+msgid "Encoding warning: Could not write transcoded file"
+msgstr "Kodlama uyarısı: Dönüştürülen dosya yazılamadı"
+
+msgid "Encoding warning: Missing one or more files"
+msgstr "Kodlama uyarısı: Bir veya daha fazla dosya eksik"
+
+msgid "End Cast"
+msgstr "Yayını Sonlandır"
+
+msgid "End of Playlist"
+msgstr "Çalma Listesi Sonu"
+
+msgid "End of location {N} of {T} ({Nb} albums)"
+msgstr "{T} konumdan {N}. konumun sonu ({Nb} albüm)"
+
+msgid "End of playlist"
+msgstr "Çalma listesi sonu"
+
+msgid "End of playlist action"
+msgstr "Çalma listesi sonu eylemi"
+
+msgid "Endpoint"
+msgstr "Uç Nokta"
+
+msgid "Engage Gallery Quick Add"
+msgstr "Galeri Hızlı Eklemeyi Aç"
+
+msgid "Enqueue Album Next"
+msgstr "Albümü Sonraki Olarak Sıraya Ekle"
+
+msgid "Enter Edit Mode"
+msgstr "Düzenleme Moduna Gir"
+
+msgid "Enter a stream URL"
+msgstr "Bir akış URL'si girin"
+
+msgid "Enter a value for {K}"
+msgstr "{K} için bir değer girin"
+
+msgid "Enter the verification code and try again."
+msgstr "Doğrulama kodunu girin ve tekrar deneyin."
+
+msgid "Enter two-factor code"
+msgstr "İki aşamalı doğrulama kodunu girin"
+
+msgid "Equalizer"
+msgstr "Ekolayzer"
+
+msgid "Error"
+msgstr "Hata"
+
+msgid "Error - Discord not running?"
+msgstr "Hata - Discord çalışmıyor mu?"
+
+msgid "Error - No handling for this kind of track"
+msgstr "Hata - Bu tür parça için destek yok"
+
+msgid "Error - Not authorized"
+msgstr "Hata - Yetkilendirilmedi"
+
+msgid "Error accessing Jellyfin"
+msgstr "Jellyfin'e erişilirken hata oluştu"
+
+msgid "Error communicating with Last.fm network"
+msgstr "Last.fm ağıyla iletişim kurulurken hata oluştu"
+
+msgid "Error connecting to Jellyfin"
+msgstr "Jellyfin'e bağlanırken hata oluştu"
+
+msgid "Error connecting to Jellyfin for Import"
+msgstr "İçe aktarma için Jellyfin'e bağlanırken hata oluştu"
+
+msgid "Error connecting to PLEX server"
+msgstr "PLEX sunucusuna bağlanırken hata oluştu"
+
+msgid "Error connecting to Subsonic server"
+msgstr "Subsonic sunucusuna bağlanırken hata oluştu"
+
+msgid "Error connecting to {service} network"
+msgstr "{service} ağına bağlanırken hata oluştu"
+
+msgid "Error deleting file"
+msgstr "Dosya silinirken hata oluştu"
+
+msgid "Error deleting files."
+msgstr "Dosyalar silinirken hata oluştu."
+
+msgid "Error deleting folder. The folder seems to be missing."
+msgstr "Klasör silinirken hata oluştu. Klasör eksik görünüyor."
+
+msgid "Error deleting one or more files"
+msgstr "Bir veya daha fazla dosya silinirken hata oluştu"
+
+msgid "Error fetching Jellyfin playlist"
+msgstr "Jellyfin çalma listesi alınırken hata oluştu"
+
+msgid "Error fetching Subsonic playlist"
+msgstr "Subsonic çalma listesi alınırken hata oluştu"
+
+msgid "Error fetching {service} playlist"
+msgstr "{service} çalma listesi alınırken hata oluştu"
+
+msgid "Error finding matching track on GuitarParty"
+msgstr "GuitarParty'de eşleşen parça bulunurken hata oluştu"
+
+msgid "Error getting song from GuitarParty"
+msgstr "GuitarParty'den şarkı alınırken hata oluştu"
+
+msgid "Error importing PLEX library"
+msgstr "PLEX kitaplığı içe aktarılırken hata oluştu"
+
+msgid "Error importing XSPF playlist."
+msgstr "XSPF çalma listesi içe aktarılırken hata oluştu."
+
+msgid "Error importing python-plexapi"
+msgstr "python-plexapi içe aktarılırken hata oluştu"
+
+msgid "Error listing albums from Subsonic server"
+msgstr "Subsonic sunucusundaki albümler listelenirken hata oluştu"
+
+msgid "Error loading theme file"
+msgstr "Tema dosyası yüklenirken hata oluştu"
+
+msgid "Error loading track"
+msgstr "Parça yüklenirken hata oluştu"
+
+msgid "Error reading Subsonic directory!"
+msgstr "Subsonic dizini okunurken hata oluştu!"
+
+msgid "Error setting rating"
+msgstr "Puan ayarlanırken hata oluştu"
+
+msgid "Error shifting directory"
+msgstr "Dizin kaydırılırken hata oluştu"
+
+msgid "Error updating love to {service}!"
+msgstr "{service} beğeni durumu güncellenirken hata oluştu!"
+
+msgid "Error, not connected to last.fm"
+msgstr "Hata, last.fm'e bağlı değil"
+
+msgid "Esc to close"
+msgstr "Kapatmak için Esc"
+
+msgid "Esc to finish"
+msgstr "Bitirmek için Esc"
+
+msgid "Estimate When Missing"
+msgstr "Eksikse Tahmin Et"
+
+msgid "Even if it would overwrite synced lyrics"
+msgstr "Eşzamanlı şarkı sözlerinin üzerine yazacak olsa bile"
+
+msgid "Everything"
+msgstr "Her şey"
+
+msgid "Everything here is removed"
+msgstr "Buradaki her şey kaldırılır"
+
+msgid "Exact match"
+msgstr "Tam eşleşme"
+
+msgid "Exception importing M3U playlist"
+msgstr "M3U çalma listesi içe aktarılırken hata oluştu"
+
+msgid "Exclude artist"
+msgstr "Sanatçıyı hariç tut"
+
+msgid "Exclude artist…"
+msgstr "Sanatçıyı hariç tut…"
+
+msgid "Exclude matching"
+msgstr "Eşleşenleri hariç tut"
+
+msgid "Exclude matching…"
+msgstr "Eşleşenleri hariç tut…"
+
+msgid "Exit"
+msgstr "Çıkış"
+
+msgid "Exit Edit Mode"
+msgstr "Düzenleme Modundan Çık"
+
+msgid "Exit Lyrics Editor"
+msgstr "Şarkı Sözü Düzenleyicisinden Çık"
+
+msgid "Exit Shuffle Lockdown"
+msgstr "Karıştırma Kilidinden Çık"
+
+msgid "Export"
+msgstr "Dışa Aktar"
+
+msgid "Export Albums CSV"
+msgstr "Albümleri CSV Olarak Dışa Aktar"
+
+msgid "Export Playlist Stats"
+msgstr "Çalma Listesi İstatistiklerini Dışa Aktar"
+
+msgid "Export as CSV"
+msgstr "CSV Olarak Dışa Aktar"
+
+msgid "Export complete."
+msgstr "Dışa aktarma tamamlandı."
+
+msgid "Export folder"
+msgstr "Dışa aktarma klasörü"
+
+msgid "Export playlists to"
+msgstr "Çalma listelerini şuraya dışa aktar"
+
+msgid "Extend the selection"
+msgstr "Seçimi genişlet"
+
+msgid "External connections will be accepted."
+msgstr "Dış bağlantılar kabul edilecek."
+
+msgid "Extra controls for ListenBrainz."
+msgstr "ListenBrainz için ek denetimler."
+
+msgid "Extract Image"
+msgstr "Görseli Çıkar"
+
+msgid "Extract archives"
+msgstr "Arşivleri çıkar"
+
+msgid "Extract supported archives on drag and drop."
+msgstr "Sürükleyip bırakırken desteklenen arşivleri çıkar."
+
+msgid "Extracting Archive…"
+msgstr "Arşiv Çıkarılıyor…"
+
+msgid "Extracting FFmpeg…"
+msgstr "FFmpeg çıkarılıyor…"
+
+msgid "Extracting presets…"
+msgstr "Ön ayarlar çıkarılıyor…"
+
+msgid "FFmpeg could not be found"
+msgstr "FFmpeg bulunamadı"
+
+msgid "FFmpeg download cancelled"
+msgstr "FFmpeg indirmesi iptal edildi"
+
+msgid "FFmpeg fetch complete"
+msgstr "FFmpeg indirmesi tamamlandı"
+
+msgid "FFmpeg was not installed."
+msgstr "FFmpeg yüklenmedi."
+
+msgid "FFmpeg will not be installed."
+msgstr "FFmpeg yüklenmeyecek."
+
+msgid "Fade on pause and stop"
+msgstr "Duraklatma ve durdurmada yumuşak geçiş"
+
+msgid "Fade on track jump"
+msgstr "Parça atlamada yumuşak geçiş"
+
+msgid "Fading"
+msgstr "Yumuşak geçiş"
+
+msgid "Failed"
+msgstr "Başarısız"
+
+msgid "Failed to connect!"
+msgstr "Bağlanılamadı!"
+
+msgid "Failed to extract 7z archive."
+msgstr "7z arşivi çıkarılamadı."
+
+msgid "Failed to extract rar archive."
+msgstr "rar arşivi çıkarılamadı."
+
+msgid "Failed to extract zip archive."
+msgstr "zip arşivi çıkarılamadı."
+
+msgid "Failed to load TIDAL login, please try log in again"
+msgstr "TIDAL oturumu yüklenemedi, lütfen tekrar giriş yapmayı deneyin"
+
+msgid "Failed to locate {N} out of {T} tracks."
+msgstr "{T} parçadan {N} tanesi bulunamadı."
+
+msgid "Failed updating ListenBrainz love status"
+msgstr "ListenBrainz beğeni durumu güncellenemedi"
+
+msgid "Failed updating {service} love status"
+msgstr "{service} beğeni durumu güncellenemedi"
+
+msgid "Favorite This Preset"
+msgstr "Bu Ön Ayarı Favorilere Ekle"
+
+msgid "Favourite albums"
+msgstr "Favori albümler"
+
+msgid "Favourite tracks"
+msgstr "Favori parçalar"
+
+msgid "Fetch artist data while the panel is open."
+msgstr "Panel açıkken sanatçı verilerini getir."
+
+msgid "Fetching image…"
+msgstr "Görsel getiriliyor…"
+
+msgid "File Changed"
+msgstr "Dosya Değişti"
+
+msgid "File Modified"
+msgstr "Dosya Değiştirildi"
+
+msgid "File already exists"
+msgstr "Dosya zaten var"
+
+msgid "File copy in progress…"
+msgstr "Dosya kopyalanıyor…"
+
+msgid "File doesn't exist or is not accessible"
+msgstr "Dosya yok veya erişilemiyor"
+
+msgid "File formats"
+msgstr "Dosya biçimleri"
+
+msgid "File is named {ext} but contains {format}"
+msgstr "Dosya uzantısı {ext} ancak içeriği {format}"
+
+msgid "File not found."
+msgstr "Dosya bulunamadı."
+
+msgid "File path"
+msgstr "Dosya yolu"
+
+msgid "File size"
+msgstr "Dosya boyutu"
+
+msgid "File type"
+msgstr "Dosya türü"
+
+msgid "File type…"
+msgstr "Dosya türü…"
+
+msgid "Filename"
+msgstr "Dosya adı"
+
+msgid "Filename template"
+msgstr "Dosya adı şablonu"
+
+msgid "Filepath"
+msgstr "Dosya Yolu"
+
+msgid "Filepath Sorted"
+msgstr "Dosya Yoluna Göre Sıralı"
+
+msgid "Files"
+msgstr "Dosyalar"
+
+msgid "Files missing or inaccessible"
+msgstr "Dosyalar eksik veya erişilemiyor"
+
+msgid "Files renamed, but the tag editor could not reload them"
+msgstr "Dosyalar yeniden adlandırıldı ancak etiket düzenleyici bunları yeniden yükleyemedi"
+
+msgid "Fill Window"
+msgstr "Pencereyi Doldur"
+
+msgid "Fill in the server details first"
+msgstr "Önce sunucu bilgilerini doldurun"
+
+msgid "Filter"
+msgstr "Filtrele"
+
+msgid "Filter Small Artists"
+msgstr "Küçük Sanatçıları Filtrele"
+
+msgid "Filter by filename or title"
+msgstr "Dosya adı veya başlığa göre filtrele"
+
+msgid "Filter fonts"
+msgstr "Yazı tiplerini filtrele"
+
+msgid "Filter presets…"
+msgstr "Ön ayarları filtrele…"
+
+msgid "Filter to New Playlist"
+msgstr "Yeni Çalma Listesine Filtrele"
+
+msgid "Filters"
+msgstr "Filtreler"
+
+msgid "Find Incomplete Albums"
+msgstr "Eksik Albümleri Bul"
+
+msgid "Find in this playlist"
+msgstr "Bu çalma listesinde bul"
+
+msgid "Find something new"
+msgstr "Yeni bir şeyler keşfet"
+
+msgid "Find the playing artist"
+msgstr "Çalınan sanatçıyı bul"
+
+msgid "Finding fonts…"
+msgstr "Yazı tipleri aranıyor…"
+
+msgid "Finish authorisation in the browser, then click Done."
+msgstr "Tarayıcıda yetkilendirmeyi tamamlayın, ardından Bitti'ye tıklayın."
+
+msgid "Finish the sign-in step to continue."
+msgstr "Devam etmek için oturum açma adımını tamamlayın."
+
+msgid "First of artist's albums ({N} albums)"
+msgstr "Sanatçının ilk albümü ({N} albüm)"
+
+msgid "First select a source track by copying it into clipboard"
+msgstr "Önce bir kaynak parçayı panoya kopyalayarak seçin"
+
+msgid "Fix Mojibake"
+msgstr "Bozuk Karakterleri Düzelt"
+
+msgid "Fixed height: %d px"
+msgstr "Sabit yükseklik: %d px"
+
+msgid "Fixed width: %d px"
+msgstr "Sabit genişlik: %d px"
+
+msgid "Flexible height: %d px"
+msgstr "Esnek yükseklik: %d px"
+
+msgid "Flexible width: %d px"
+msgstr "Esnek genişlik: %d px"
+
+msgid "Flip current"
+msgstr "Geçerli olanı çevir"
+
+msgid "Folder"
+msgstr "Klasör"
+
+msgid "Folder Modification"
+msgstr "Klasör Değişikliği"
+
+msgid "Folder Navigator"
+msgstr "Klasör Gezgini"
+
+msgid "Folder Tree"
+msgstr "Klasör Ağacı"
+
+msgid "Folder copy complete."
+msgstr "Klasör kopyalama tamamlandı."
+
+msgid "Folder copy error."
+msgstr "Klasör kopyalama hatası."
+
+msgid "Folder could not be trashed."
+msgstr "Klasör çöp kutusuna taşınamadı."
+
+msgid "Folder deleted."
+msgstr "Klasör silindi."
+
+msgid "Folder filter mode. Enter path segment."
+msgstr "Klasör filtreleme modu. Yol bölümünü girin."
+
+msgid "Folder move complete."
+msgstr "Klasör taşıma tamamlandı."
+
+msgid "Folder name: {name}"
+msgstr "Klasör adı: {name}"
+
+msgid "Folder not found"
+msgstr "Klasör bulunamadı"
+
+msgid "Folder renamed."
+msgstr "Klasör yeniden adlandırıldı."
+
+msgid "Folder sent to trash."
+msgstr "Klasör çöp kutusuna gönderildi."
+
+msgid "Folder size safety limit reached! (3GB)"
+msgstr "Klasör boyutu güvenlik sınırına ulaşıldı! (3GB)"
+
+msgid "Folder…"
+msgstr "Klasör…"
+
+msgid "Following the global setting: updates on entry and after imports."
+msgstr "Genel ayar izleniyor: girişte ve içe aktarmalardan sonra güncellenir."
+
+msgid "Font"
+msgstr "Yazı Tipi"
+
+msgid "Font size"
+msgstr "Yazı tipi boyutu"
+
+msgid "Fonts are set in tauon.conf while use-custom-fonts is on."
+msgstr "use-custom-fonts etkinken yazı tipleri tauon.conf dosyasında ayarlanır."
+
+msgid "For safety, this setting will default to off. Embedded thumbnails are not kept so you may want to extract them first."
+msgstr "Güvenlik amacıyla bu ayar varsayılan olarak kapalı gelir. Gömülü küçük resimler saklanmadığı için önce bunları dışa aktarmak isteyebilirsiniz."
+
+msgid "For safety, this setting will reset on restart. Embedded thumbnails are not kept so you may want to extract them first."
+msgstr "Güvenlik amacıyla bu ayar yeniden başlatmada sıfırlanır. Gömülü küçük resimler saklanmadığı için önce bunları dışa aktarmak isteyebilirsiniz."
+
+msgid "Force stereo output"
+msgstr "Stereo çıkışı zorla"
+
+msgid "Forced on by the software file in the config folder."
+msgstr "Yapılandırma klasöründeki software dosyası tarafından zorunlu olarak etkinleştirildi."
+
+msgid "Forget account"
+msgstr "Hesabı unut"
+
+msgid "Forward"
+msgstr "İleri"
+
+msgid "Friend loves scan cancelled"
+msgstr "Arkadaş beğenileri taraması iptal edildi"
+
+msgid "Friend loves scan complete"
+msgstr "Arkadaş beğenileri taraması tamamlandı"
+
+msgid "From"
+msgstr "Kaynak"
+
+msgid "From Current…"
+msgstr "Mevcut Olandan…"
+
+msgid "From playlist"
+msgstr "Çalma listesinden"
+
+msgid "Front cover"
+msgstr "Ön kapak"
+
+msgid "Frost hi"
+msgstr "Buzlu açık"
+
+msgid "Frost lo"
+msgstr "Buzlu koyu"
+
+msgid "Full"
+msgstr "Tam"
+
+msgid "Full album art"
+msgstr "Tam albüm kapağı"
+
+msgid "Full screen"
+msgstr "Tam ekran"
+
+msgid "Fullscreen"
+msgstr "Tam Ekran"
+
+msgid "Fully save and continue"
+msgstr "Tam olarak kaydet ve devam et"
+
+msgid "Furigana"
+msgstr "Furigana"
+
+msgid "Gain"
+msgstr "Ses Kazancı"
+
+msgid "Gallery"
+msgstr "Galeri"
+
+msgid "Gallery left / right"
+msgstr "Galeri sol / sağ"
+
+msgid "Gallery panel BG"
+msgstr "Galeri paneli arka planı"
+
+msgid "Gallery thumbnail size and titles"
+msgstr "Galeri küçük resim boyutu ve başlıkları"
+
+msgid "Gallery with keyboard control"
+msgstr "Klavye kontrollü galeri"
+
+msgid "Gallery: Classic"
+msgstr "Galeri: Klasik"
+
+msgid "Gallery: Compact"
+msgstr "Galeri: Kompakt"
+
+msgid "Gallery: artist text"
+msgstr "Galeri: sanatçı metni"
+
+msgid "Gallery: title text"
+msgstr "Galeri: başlık metni"
+
+msgid "Generate"
+msgstr "Oluştur"
+
+msgid "Generated:"
+msgstr "Oluşturulan:"
+
+msgid "Generating…"
+msgstr "Oluşturuluyor…"
+
+msgid "Generator code"
+msgstr "Oluşturucu kodu"
+
+msgid "Genre"
+msgstr "Tür"
+
+msgid "Genre (exact)"
+msgstr "Tür (tam eşleşme)"
+
+msgid "Genre (exact)…"
+msgstr "Tür (tam eşleşme)…"
+
+msgid "Genre (multi)"
+msgstr "Tür (çoklu)"
+
+msgid "Genre (multi-value)…"
+msgstr "Tür (çoklu değer)…"
+
+msgid "Genre: "
+msgstr "Tür: "
+
+msgid "Genre…"
+msgstr "Tür…"
+
+msgid "Get Top Voted"
+msgstr "En Çok Oy Alanları Getir"
+
+msgid "Get friend loves"
+msgstr "Arkadaş beğenilerini getir"
+
+msgid "Get scrobble counts"
+msgstr "Scrobble sayılarını getir"
+
+msgid "Get user loves"
+msgstr "Kullanıcı beğenilerini getir"
+
+msgid "Getting your loved tracks…"
+msgstr "Beğenilen parçalarınız alınıyor…"
+
+msgid "Glass bars under the art in the side panel"
+msgstr "Yan panelde kapağın altındaki cam çubuklar"
+
+msgid "Glass intensity"
+msgstr "Cam yoğunluğu"
+
+msgid "Glass mode"
+msgstr "Cam modu"
+
+msgid "Glide Lyrics"
+msgstr "Kayan Şarkı Sözleri"
+
+msgid "Global Search"
+msgstr "Genel Arama"
+
+msgid "Global search"
+msgstr "Genel arama"
+
+msgid "Global search also matches lyrics text"
+msgstr "Genel arama şarkı sözü metnini de eşleştirir"
+
+msgid "Go / open:"
+msgstr "Git / aç:"
+
+msgid "Go To Playing"
+msgstr "Çalınana Git"
+
+msgid "Go back 5 seconds"
+msgstr "5 saniye geri git"
+
+msgid "Go to"
+msgstr "Git"
+
+msgid "Go to playlist 1 to 9"
+msgstr "1-9 arası çalma listesine git"
+
+msgid "Go to previous line"
+msgstr "Önceki satıra git"
+
+msgid "Green"
+msgstr "Yeşil"
+
+msgid "Grid"
+msgstr "Izgara"
+
+msgid "Grouping"
+msgstr "Gruplama"
+
+msgid "Gutter"
+msgstr "Aralık"
+
+msgid "Has Comment"
+msgstr "Yorumu Var"
+
+msgid "Has Lyrics"
+msgstr "Şarkı Sözü Var"
+
+msgid "Has lyrics"
+msgstr "Şarkı sözü var"
+
+msgid "Header Bar"
+msgstr "Başlık Çubuğu"
+
+msgid "Header bar"
+msgstr "Başlık çubuğu"
+
+msgid "Headphone crossfeed (bs2b)"
+msgstr "Kulaklık çapraz besleme (bs2b)"
+
+msgid "Height lock"
+msgstr "Yükseklik kilidi"
+
+msgid "Height lock applies to this whole stack"
+msgstr "Yükseklik kilidi bu yığının tamamına uygulanır"
+
+msgid "Hi-res"
+msgstr "Hi-Res"
+
+msgid "Hi-res only"
+msgstr "Yalnızca Hi-Res"
+
+msgid "Hide \"feat.\" credits from the title"
+msgstr "Başlıktan \"feat.\" bilgilerini gizle"
+
+msgid "Hide Metadata Panel"
+msgstr "Üst Veri Panelini Gizle"
+
+msgid "Hide Titles"
+msgstr "Başlıkları Gizle"
+
+msgid "Hide artist"
+msgstr "Sanatçıyı gizle"
+
+msgid "Hide bar"
+msgstr "Çubuğu gizle"
+
+msgid "Hmm, it's still there"
+msgstr "Hmm, hâlâ orada"
+
+msgid "Hover a menu item to see what it changes"
+msgstr "Neyi değiştirdiğini görmek için bir menü öğesinin üzerine gelin"
+
+msgid "How did this even happen."
+msgstr "Bu nasıl oldu böyle."
+
+msgid "However the \"extract archive\" function is not enabled."
+msgstr "Ancak \"arşiv çıkar\" işlevi etkin değil."
+
+msgid "I don't think we should delete that folder."
+msgstr "Bu klasörü silmemiz pek iyi bir fikir değil."
+
+msgid "I don't think we should rename that folder."
+msgstr "Bu klasörü yeniden adlandırmamız pek iyi bir fikir değil."
+
+msgid "I'm not going to let you transcode a lossy codec to a lossless one!"
+msgstr "Kayıplı bir kodeki kayıpsız bir kodeke dönüştürmene izin vermem!"
+
+msgid "ID"
+msgstr "ID"
+
+msgid "IDLE"
+msgstr "BOŞTA"
+
+msgid "IP"
+msgstr "IP"
+
+msgid "ISRC"
+msgstr "ISRC"
+
+msgid "If you're using Flatpak, you should probably follow this:"
+msgstr "Flatpak kullanıyorsanız büyük olasılıkla şu adımları izlemelisiniz:"
+
+msgid "Ignore leading \"The\" when sorting artists"
+msgstr "Sanatçıları sıralarken baştaki \"The\" ifadesini yok say"
+
+msgid "Image download failed."
+msgstr "Görsel indirilemedi."
+
+msgid "Image removal failed."
+msgstr "Görsel kaldırılamadı."
+
+msgid "Image remove error"
+msgstr "Görsel kaldırma hatası"
+
+msgid "Image save error."
+msgstr "Görsel kaydetme hatası."
+
+msgid "Image types other than PNG or JPEG are currently not supported"
+msgstr "PNG veya JPEG dışındaki görsel türleri şu anda desteklenmiyor"
+
+msgid "Image {N}"
+msgstr "Görsel {N}"
+
+msgid "Image {N}: {T}"
+msgstr "Görsel {N}: {T}"
+
+msgid "Image…"
+msgstr "Görsel…"
+
+msgid "Import and authentication settings."
+msgstr "İçe aktarma ve kimlik doğrulama ayarları."
+
+msgid "Import in progress…"
+msgstr "İçe aktarılıyor…"
+
+msgid "Import {path}"
+msgstr "{path} içe aktar"
+
+msgid "Import/Export Playlist"
+msgstr "Çalma Listesini İçe/Dışa Aktar"
+
+msgid "Import/Export…"
+msgstr "İçe/Dışa Aktar…"
+
+msgid "Imported"
+msgstr "İçe Aktarıldı"
+
+msgid "Imported 1 track"
+msgstr "1 parça içe aktarıldı"
+
+msgid "Imported {N} tracks"
+msgstr "{N} parça içe aktarıldı"
+
+msgid "Imported {added} playlists, updated {updated}"
+msgstr "{added} çalma listesi içe aktarıldı, {updated} güncellendi"
+
+msgid "Imported {count} playlists"
+msgstr "{count} çalma listesi içe aktarıldı"
+
+msgid "Importing XSPF playlist"
+msgstr "XSPF çalma listesi içe aktarılıyor"
+
+msgid "Importing tracks"
+msgstr "Parçalar içe aktarılıyor"
+
+msgid "Imports"
+msgstr "İçe Aktarmalar"
+
+msgid "In context menus"
+msgstr "Bağlam menülerinde"
+
+msgid "Inactive"
+msgstr "Etkin Değil"
+
+msgid "Inactive in Direct DSD mode."
+msgstr "Doğrudan DSD modunda devre dışı."
+
+msgid "Include All Artists"
+msgstr "Tüm Sanatçıları Dahil Et"
+
+msgid "Include album titles"
+msgstr "Albüm başlıklarını dahil et"
+
+msgid "Incomplete Albums"
+msgstr "Eksik Albümler"
+
+msgid "Incomplete files will remain."
+msgstr "Tamamlanmamış dosyalar kalacaktır."
+
+msgid "Incorrect extension?"
+msgstr "Yanlış uzantı mı?"
+
+msgid "Info panel: 2nd text"
+msgstr "Bilgi paneli: 2. metin"
+
+msgid "Info panel: BG"
+msgstr "Bilgi paneli: arka plan"
+
+msgid "Info panel: main text"
+msgstr "Bilgi paneli: ana metin"
+
+msgid "Input and export"
+msgstr "Girdi ve dışa aktarma"
+
+msgid "Input file missing"
+msgstr "Girdi dosyası eksik"
+
+msgid "Insert Cell…"
+msgstr "Hücre Ekle…"
+
+msgid "Insert a separator to add another value to this tag."
+msgstr "Bu etikete başka bir değer eklemek için bir ayırıcı ekleyin."
+
+msgid "Inset Square"
+msgstr "İç Kare"
+
+msgid "Insufficient metadata to get lyrics"
+msgstr "Şarkı sözlerini almak için yetersiz üst veri"
+
+msgid "Insufficient metadata to search"
+msgstr "Arama yapmak için yetersiz üst veri"
+
+msgid "Interesting Comments"
+msgstr "İlginç Yorumlar"
+
+msgid "Interface font"
+msgstr "Arayüz yazı tipi"
+
+msgid "Interface scale"
+msgstr "Arayüz ölçeği"
+
+msgid "Internal Track ID"
+msgstr "Dahili Parça ID"
+
+msgid "Internet radio"
+msgstr "İnternet radyosu"
+
+msgid "Invalid tag value"
+msgstr "Geçersiz etiket değeri"
+
+msgid "Is CUE Sheet"
+msgstr "CUE Dosyası mı"
+
+msgid "It doesn't look like this folder belongs to a single album, sorry"
+msgstr "Üzgünüm, bu klasör tek bir albüme ait gibi görünmüyor"
+
+msgid "It looks like something is being downloaded…"
+msgstr "Bir şeyler indiriliyor gibi görünüyor…"
+
+msgid "It's a smart playlist, so later changes stay here."
+msgstr "Bu akıllı bir çalma listesi, bu yüzden sonraki değişiklikler burada kalır."
+
+msgid "It's gone! Just gone!"
+msgstr "Gitti! Resmen yok oldu!"
+
+msgid "It's kept here as an ordinary playlist."
+msgstr "Burada sıradan bir çalma listesi olarak tutuluyor."
+
+msgid "Jellyfin Collection"
+msgstr "Jellyfin Koleksiyonu"
+
+msgid "Jellyfin favourite albums"
+msgstr "Jellyfin favori albümleri"
+
+msgid "Jellyfin favourite tracks"
+msgstr "Jellyfin favori parçaları"
+
+msgid "Jellyfin library"
+msgstr "Jellyfin kitaplığı"
+
+msgid "Jellyfin playlist"
+msgstr "Jellyfin çalma listesi"
+
+msgid "Jellyfin playlist…"
+msgstr "Jellyfin çalma listesi…"
+
+msgid "Joins multi-value artist tags"
+msgstr "Çoklu değerli sanatçı etiketlerini birleştirir"
+
+msgid "Jump to a position"
+msgstr "Bir konuma atla"
+
+msgid "Kana"
+msgstr "Kana"
+
+msgid "Kbps, converted by the server."
+msgstr "Kbps, sunucu tarafından dönüştürüldü."
+
+msgid "Keep each file's modified date unchanged when a rating is written into it."
+msgstr "Dosyaya puan yazıldığında değiştirilme tarihini koru."
+
+msgid "Keep idle"
+msgstr "Boşta tut"
+
+msgid "Keep matching"
+msgstr "Eşleşenleri koru"
+
+msgid "Keep matching…"
+msgstr "Eşleşenleri koru…"
+
+msgid "Keep scrobbles while offline"
+msgstr "Çevrimdışıyken scrobble'ları sakla"
+
+msgid "Keep the current tracks and remove the generator"
+msgstr "Mevcut parçaları koru ve oluşturucuyu kaldır"
+
+msgid "Keep the system awake during playback."
+msgstr "Çalma sırasında sistemi uyanık tut."
+
+msgid "Kept as written. Fix it here or remove it."
+msgstr "Yazıldığı gibi korundu. Burada düzeltin veya kaldırın."
+
+msgid "Keyboard Shortcuts"
+msgstr "Klavye Kısayolları"
+
+msgid "Keys come from input.txt; edits apply after a restart."
+msgstr "Tuşlar input.txt dosyasından alınır; değişiklikler yeniden başlatmadan sonra uygulanır."
+
+msgid "LIVE"
+msgstr "CANLI"
+
+msgid "Label"
+msgstr "Plak Şirketi"
+
+msgid "Label (exact)"
+msgstr "Plak Şirketi (tam eşleşme)"
+
+msgid "Label (exact)…"
+msgstr "Plak Şirketi (tam eşleşme)…"
+
+msgid "Label: "
+msgstr "Plak Şirketi: "
+
+msgid "Label…"
+msgstr "Plak Şirketi…"
+
+msgid "Language"
+msgstr "Dil"
+
+msgid "Last left panel"
+msgstr "Son sol panel"
+
+msgid "Last of artist's albums ({N} albums)"
+msgstr "Sanatçının son albümü ({N} albüm)"
+
+msgid "Last.fm link button"
+msgstr "Last.fm bağlantı düğmesi"
+
+msgid "Layout"
+msgstr "Düzen"
+
+msgid "Layout cycling order"
+msgstr "Düzen geçiş sırası"
+
+msgid "Layout files"
+msgstr "Düzen dosyaları"
+
+msgid "Layouts"
+msgstr "Düzenler"
+
+msgid "Layouts folder unavailable"
+msgstr "Düzenler klasörü kullanılamıyor"
+
+msgid "Layout…"
+msgstr "Düzen…"
+
+msgid "Leaflet"
+msgstr "Broşür"
+
+msgid "Leaves PHAzOR as decoded; the sound server is not checked"
+msgstr "PHAzOR'u çözümlendiği hâliyle bırakır; ses sunucusu denetlenmez"
+
+msgid "Leaves an empty cell"
+msgstr "Boş bir hücre bırakır"
+
+msgid "Left"
+msgstr "Sol"
+
+msgid "Left align"
+msgstr "Sola hizala"
+
+msgid "Left panel"
+msgstr "Sol panel"
+
+msgid "Length"
+msgstr "Süre"
+
+msgid "Length…"
+msgstr "Süre…"
+
+msgid "Let's be polite and try later."
+msgstr "Nazik olalım ve daha sonra tekrar deneyelim."
+
+msgid "Let's check back later…"
+msgstr "Daha sonra tekrar kontrol edelim…"
+
+msgid "Level Meter"
+msgstr "Seviye Ölçer"
+
+msgid "Level {N}"
+msgstr "Seviye {N}"
+
+msgid "Libraries"
+msgstr "Kitaplıklar"
+
+msgid "Library"
+msgstr "Kitaplık"
+
+msgid "Library albums"
+msgstr "Kitaplık albümleri"
+
+msgid "Library sync"
+msgstr "Kitaplık eşitleme"
+
+msgid "Library tracks"
+msgstr "Kitaplık parçaları"
+
+msgid "Limit"
+msgstr "Sınır"
+
+msgid "Limited by peak"
+msgstr "Tepe değeriyle sınırlı"
+
+msgid "Lines copied to clipboard"
+msgstr "Satırlar panoya kopyalandı"
+
+msgid "List: BG"
+msgstr "Liste: arka plan"
+
+msgid "List: column bar"
+msgstr "Liste: sütun çubuğu"
+
+msgid "List: column info"
+msgstr "Liste: sütun bilgisi"
+
+msgid "List: folder"
+msgstr "Liste: klasör"
+
+msgid "List: missing track"
+msgstr "Liste: eksik parça"
+
+msgid "List: play highlight"
+msgstr "Liste: çalma vurgusu"
+
+msgid "List: playing text"
+msgstr "Liste: çalınan metin"
+
+msgid "List: select highlight"
+msgstr "Liste: seçim vurgusu"
+
+msgid "List: star line"
+msgstr "Liste: yıldız satırı"
+
+msgid "List: text"
+msgstr "Liste: metin"
+
+msgid "Listen Along page"
+msgstr "Birlikte Dinle sayfası"
+
+msgid "ListenBrainz is Active"
+msgstr "ListenBrainz Etkin"
+
+msgid "ListenBrainz is Paused"
+msgstr "ListenBrainz Duraklatıldı"
+
+msgid "ListenBrainz is enabled but there is no token."
+msgstr "ListenBrainz etkin ancak belirteç yok."
+
+msgid "Live radio"
+msgstr "Canlı radyo"
+
+msgid "Load '%s' template? Replaces this layout."
+msgstr "'%s' şablonu yüklensin mi? Mevcut düzenin yerini alır."
+
+msgid "Load Current Backup"
+msgstr "Mevcut Yedeği Yükle"
+
+msgid "Load Failed"
+msgstr "Yükleme Başarısız"
+
+msgid "Load Template…"
+msgstr "Şablon Yükle…"
+
+msgid "Loading Artist List…"
+msgstr "Sanatçı Listesi Yükleniyor…"
+
+msgid "Loading Folder Tree…"
+msgstr "Klasör Ağacı Yükleniyor…"
+
+msgid "Loading album tracks…"
+msgstr "Albüm parçaları yükleniyor…"
+
+msgid "Loading countries…"
+msgstr "Ülkeler yükleniyor…"
+
+msgid "Loading from TIDAL…"
+msgstr "TIDAL'dan yükleniyor…"
+
+msgid "Loading libraries…"
+msgstr "Kitaplıklar yükleniyor…"
+
+msgid "Loading more editions…"
+msgstr "Daha fazla sürüm yükleniyor…"
+
+msgid "Loading playlists…"
+msgstr "Çalma listeleri yükleniyor…"
+
+msgid "Loading tracks…"
+msgstr "Parçalar yükleniyor…"
+
+msgid "Loading…"
+msgstr "Yükleniyor…"
+
+msgid "Locate Artist"
+msgstr "Sanatçıyı Bul"
+
+msgid "Locate Missing Files…"
+msgstr "Eksik Dosyaları Bul…"
+
+msgid "Location 1 of {N}"
+msgstr "Konum 1 / {N}"
+
+msgid "Location 1 of {N} ({Nb} albums)"
+msgstr "Konum 1 / {N} ({Nb} albüm)"
+
+msgid "Location {N} of {T}"
+msgstr "Konum {N} / {T}"
+
+msgid "Lock"
+msgstr "Kilitle"
+
+msgid "Lock Horizontal"
+msgstr "Yatay Olarak Kilitle"
+
+msgid "Lock Panel"
+msgstr "Paneli Kilitle"
+
+msgid "Lock Vertical"
+msgstr "Dikey Olarak Kilitle"
+
+msgid "Log in from Settings › Connect."
+msgstr "Ayarlar › Bağlan bölümünden giriş yapın."
+
+msgid "Login"
+msgstr "Giriş Yap"
+
+msgid "Logout"
+msgstr "Çıkış Yap"
+
+msgid "Logout will complete on app restart."
+msgstr "Çıkış işlemi uygulama yeniden başlatıldığında tamamlanacak."
+
+msgid "Longest Albums"
+msgstr "En Uzun Albümler"
+
+msgid "Longest Tracks"
+msgstr "En Uzun Parçalar"
+
+msgid "Looking across the Radio Browser directory"
+msgstr "Radio Browser dizininde aranıyor"
+
+msgid "Looking up MusicBrainz ID…"
+msgstr "MusicBrainz ID aranıyor…"
+
+msgid "Looking up…"
+msgstr "Aranıyor…"
+
+msgid "Lossy source, nothing added"
+msgstr "Kayıplı kaynak, hiçbir şey eklenmedi"
+
+msgid "Lost the connection to the server"
+msgstr "Sunucu bağlantısı kesildi"
+
+msgid "Love"
+msgstr "Beğen"
+
+msgid "Love Track"
+msgstr "Parçayı Beğen"
+
+msgid "Love Tracks"
+msgstr "Parçaları Beğen"
+
+msgid "Love the playing track"
+msgstr "Çalan parçayı beğen"
+
+msgid "Love the selected track"
+msgstr "Seçili parçayı beğen"
+
+msgid "Loved"
+msgstr "Beğenilen"
+
+msgid "Loved track"
+msgstr "Beğenilen parça"
+
+msgid "Loved tracks scan cancelled"
+msgstr "Beğenilen parçalar taraması iptal edildi"
+
+msgid "Loves"
+msgstr "Beğenilenler"
+
+msgid "Loves and ratings waiting"
+msgstr "Bekleyen beğeniler ve puanlar"
+
+msgid "Lucky Random"
+msgstr "Şanslı Rastgele"
+
+msgid "Lyricist"
+msgstr "Söz Yazarı"
+
+msgid "Lyrics"
+msgstr "Şarkı Sözleri"
+
+msgid "Lyrics Box"
+msgstr "Şarkı Sözleri Kutusu"
+
+msgid "Lyrics Drawer"
+msgstr "Şarkı Sözleri Çekmecesi"
+
+msgid "Lyrics Editor"
+msgstr "Şarkı Sözleri Düzenleyici"
+
+msgid "Lyrics might misbehave if their timestamps are out of order."
+msgstr "Zaman damgaları sıralı değilse şarkı sözleri düzgün çalışmayabilir."
+
+msgid "Lyrics must be formatted correctly"
+msgstr "Şarkı sözleri doğru biçimlendirilmiş olmalıdır"
+
+msgid "Lyrics substitute search"
+msgstr "Alternatif şarkı sözü araması"
+
+msgid "Lyrics text"
+msgstr "Şarkı sözü metni"
+
+msgid "Lyrics upload failed with error code: "
+msgstr "Şarkı sözleri yüklenemedi, hata kodu: "
+
+msgid "Lyrics will misbehave if only some of them are timed."
+msgstr "Yalnızca bazı satırlar zaman damgalıysa şarkı sözleri düzgün çalışmayabilir."
+
+msgid "Lyrics…"
+msgstr "Şarkı Sözleri…"
+
+msgid "MP3 bitrates (kbps):"
+msgstr "MP3 bit hızları (kbps):"
+
+msgid "Main"
+msgstr "Ana"
+
+msgid "Main menu"
+msgstr "Ana menü"
+
+msgid "Make Compact Size"
+msgstr "Kompakt Boyut Yap"
+
+msgid "Make Large Size"
+msgstr "Büyük Boyut Yap"
+
+msgid "Make Playlist Auto-Sorting"
+msgstr "Çalma Listesini Otomatik Sıralamalı Yap"
+
+msgid "Make Stack Not Resizable"
+msgstr "Yığını Yeniden Boyutlandırılamaz Yap"
+
+msgid "Make Stack Resizable"
+msgstr "Yığını Yeniden Boyutlandırılabilir Yap"
+
+msgid "Make sure the device is mounted and path is accessible."
+msgstr "Cihazın bağlı ve yolun erişilebilir olduğundan emin olun."
+
+msgid "Manage Folders"
+msgstr "Klasörleri Yönet"
+
+msgid "Manage Folders…"
+msgstr "Klasörleri Yönet…"
+
+msgid "Mark Missing as Found"
+msgstr "Eksik Olanları Bulundu Olarak İşaretle"
+
+msgid "Mark Playlist as Private"
+msgstr "Çalma Listesini Gizli Olarak İşaretle"
+
+msgid "Mark as Private"
+msgstr "Gizli Olarak İşaretle"
+
+msgid "Matched by file name and size"
+msgstr "Dosya adı ve boyutuna göre eşleştirildi"
+
+msgid "Matching cover art or ID could not be found."
+msgstr "Eşleşen kapak görseli veya ID bulunamadı."
+
+msgid "Matching to library…"
+msgstr "Kitaplıkla eşleştiriliyor…"
+
+msgid "Max per artist"
+msgstr "Sanatçı başına en fazla"
+
+msgid "Max per artist…"
+msgstr "Sanatçı başına en fazla…"
+
+msgid "Maximize"
+msgstr "Ekranı Kapla"
+
+msgid "May not have permission or file may be set to read-only"
+msgstr "İzin olmayabilir veya dosya salt okunur olarak ayarlanmış olabilir"
+
+msgid "Maybe archive is corrupted? Does disk have enough space and have write permission?"
+msgstr "Arşiv bozuk olabilir mi? Diskte yeterli alan ve yazma izni var mı?"
+
+msgid "Maybe check your internet connection and try again?"
+msgstr "İnternet bağlantınızı kontrol edip tekrar deneyin."
+
+msgid "Media"
+msgstr "Medya"
+
+msgid "Member list shows"
+msgstr "Üye listesi gösterimi"
+
+msgid "Menu"
+msgstr "Menü"
+
+msgid "Menus"
+msgstr "Menüler"
+
+msgid "Merge playlists"
+msgstr "Çalma listelerini birleştir"
+
+msgid "Merged {N} duplicate tracks"
+msgstr "{N} yinelenen parça birleştirildi"
+
+msgid "Metadata"
+msgstr "Üst Veri"
+
+msgid "Middle-click Back"
+msgstr "Orta tıklama: Geri"
+
+msgid "Middle-click Forward"
+msgstr "Orta tıklama: İleri"
+
+msgid "Middle-click a track or album"
+msgstr "Bir parçaya veya albüme orta tıklayın"
+
+msgid "Middle-click its tab"
+msgstr "Sekmesine orta tıklayın"
+
+msgid "Middle-click the seek bar"
+msgstr "İlerleme çubuğuna orta tıklayın"
+
+msgid "Middle-click the side-panel button"
+msgstr "Yan panel düğmesine orta tıklayın"
+
+msgid "MilkDrop Visualiser"
+msgstr "MilkDrop Görselleştirici"
+
+msgid "MilkDrop is disabled"
+msgstr "MilkDrop devre dışı"
+
+msgid "MilkDrop is unavailable"
+msgstr "MilkDrop kullanılamıyor"
+
+msgid "MilkDrop visualiser is not available"
+msgstr "MilkDrop görselleştirici kullanılamıyor"
+
+msgid "Milkdrop visualiser enabled."
+msgstr "MilkDrop görselleştirici etkinleştirildi."
+
+msgid "Milkdrop will still be enabled."
+msgstr "MilkDrop etkin kalmaya devam edecek."
+
+msgid "Mini"
+msgstr "Mini"
+
+msgid "Mini Mode"
+msgstr "Mini Mod"
+
+msgid "Mini mode"
+msgstr "Mini mod"
+
+msgid "Mini-mode always on top"
+msgstr "Mini mod her zaman üstte"
+
+msgid "Mini: BG"
+msgstr "Mini: Arka Plan"
+
+msgid "Mini: text 1"
+msgstr "Mini: metin 1"
+
+msgid "Mini: text 2"
+msgstr "Mini: metin 2"
+
+msgid "Minimize"
+msgstr "Simge Durumuna Küçült"
+
+msgid "Misc"
+msgstr "Diğer"
+
+msgid "Misc…"
+msgstr "Diğer…"
+
+msgid "Missing"
+msgstr "Eksik"
+
+msgid "Missing dependency python-pypresence"
+msgstr "Eksik bağımlılık: python-pypresence"
+
+msgid "Missing tag"
+msgstr "Eksik etiket"
+
+msgid "Missing username, password and/or server name"
+msgstr "Kullanıcı adı, parola ve/veya sunucu adı eksik"
+
+msgid "Mixed"
+msgstr "Karma"
+
+msgid "Mixed artwork; first file shown"
+msgstr "Karma kapak görseli; ilk dosya gösteriliyor"
+
+msgid "Mixed into others"
+msgstr "Diğerlerine karıştırıldı"
+
+msgid "Mode"
+msgstr "Mod"
+
+msgid "Modified"
+msgstr "Değiştirildi"
+
+msgid "Modified since date…"
+msgstr "Şu tarihten beri değiştirilenler…"
+
+msgid "Modify Folder…"
+msgstr "Klasörü Düzenle…"
+
+msgid "Monochrome tray icon"
+msgstr "Tek renkli sistem tepsisi simgesi"
+
+msgid "Monospace"
+msgstr "Eş genişlikli"
+
+msgid "More menu items"
+msgstr "Daha fazla menü öğesi"
+
+msgid "More shuffle and repeat modes"
+msgstr "Daha fazla karıştırma ve tekrarlama modu"
+
+msgid "More than one folder is in the clipboard"
+msgstr "Panoda birden fazla klasör var"
+
+msgid "More…"
+msgstr "Daha fazla…"
+
+msgid "Most played"
+msgstr "En çok çalınanlar"
+
+msgid "Mounted device"
+msgstr "Bağlı cihaz"
+
+msgid "Mouse"
+msgstr "Fare"
+
+msgid "Mouse back"
+msgstr "Fare geri"
+
+msgid "Mouse forward"
+msgstr "Fare ileri"
+
+msgid "Move 1 file to the trash?"
+msgstr "1 dosya çöp kutusuna taşınsın mı?"
+
+msgid "Move Playing Folder Here"
+msgstr "Çalan Klasörü Buraya Taşı"
+
+msgid "Move Tab Left"
+msgstr "Sekmeyi Sola Taşı"
+
+msgid "Move Tab Right"
+msgstr "Sekmeyi Sağa Taşı"
+
+msgid "Move down"
+msgstr "Aşağı taşı"
+
+msgid "Move the selection"
+msgstr "Seçimi taşı"
+
+msgid "Move to Trash"
+msgstr "Çöp Kutusuna Taşı"
+
+msgid "Move up"
+msgstr "Yukarı taşı"
+
+msgid "Move {N} files to the trash?"
+msgstr "{N} dosya çöp kutusuna taşınsın mı?"
+
+msgid "Moved 1 file to trash"
+msgstr "1 dosya çöp kutusuna taşındı"
+
+msgid "Moved {N} files to trash"
+msgstr "{N} dosya çöp kutusuna taşındı"
+
+msgid "Moves folder to system trash"
+msgstr "Klasörü sistem çöp kutusuna taşır"
+
+msgid "Moves folder up 2 levels and deletes the old container folder"
+msgstr "Klasörü 2 seviye yukarı taşır ve eski üst klasörü siler"
+
+msgid "Multiple ID3v2.3 values may not work in other players. Tools can upgrade to ID3v2.4."
+msgstr "Birden fazla ID3v2.3 değeri diğer oynatıcılarda çalışmayabilir. Araçlar ile ID3v2.4'e yükseltebilirsiniz."
+
+msgid "Multiple artists"
+msgstr "Birden fazla sanatçı"
+
+msgid "Multiple folders to sync have the same name. Skipping."
+msgstr "Eşitlenecek birden fazla klasör aynı ada sahip. Atlanıyor."
+
+msgid "Multiple tracks could not be loaded"
+msgstr "Birden fazla parça yüklenemedi"
+
+msgid "Music"
+msgstr "Müzik"
+
+msgid "MusicBrainz"
+msgstr "MusicBrainz"
+
+msgid "MusicBrainz Scan"
+msgstr "MusicBrainz Taraması"
+
+msgid "Mute"
+msgstr "Sesi Kapat"
+
+msgid "NEW"
+msgstr "YENİ"
+
+msgid "NO TAG"
+msgstr "ETİKET YOK"
+
+msgid "NO! Bad user!"
+msgstr "HAYIR! Kötü kullanıcı!"
+
+msgid "NOW PLAYING"
+msgstr "ŞİMDİ ÇALINIYOR"
+
+msgid "Name / Title"
+msgstr "Ad / Başlık"
+
+msgid "Native key"
+msgstr "Yerel tuş"
+
+msgid "Navigation"
+msgstr "Gezinme"
+
+msgid "Needed for Nextcloud Music."
+msgstr "Nextcloud Music için gerekli."
+
+msgid "Needs a newer build of PHAzOR"
+msgstr "PHAzOR'un daha yeni bir sürümü gerekiyor"
+
+msgid "Neighbours grow into this space"
+msgstr "Komşu paneller bu alana genişler"
+
+msgid "Network error"
+msgstr "Ağ hatası"
+
+msgid "Network error. Will try again later."
+msgstr "Ağ hatası. Daha sonra tekrar denenecek."
+
+msgid "New Empty Slot"
+msgstr "Yeni Boş Yuva"
+
+msgid "New Folder"
+msgstr "Yeni Klasör"
+
+msgid "New Playlist"
+msgstr "Yeni Çalma Listesi"
+
+msgid "New Radio List"
+msgstr "Yeni Radyo Listesi"
+
+msgid "New Slot"
+msgstr "Yeni Yuva"
+
+msgid "New Subfolder"
+msgstr "Yeni Alt Klasör"
+
+msgid "New cell"
+msgstr "Yeni hücre"
+
+msgid "New location of the track, its album, or your music folder"
+msgstr "Parçanın, albümünün veya müzik klasörünüzün yeni konumu"
+
+msgid "New name"
+msgstr "Yeni ad"
+
+msgid "New playlist"
+msgstr "Yeni çalma listesi"
+
+msgid "New smart playlist"
+msgstr "Yeni akıllı çalma listesi"
+
+msgid "New value"
+msgstr "Yeni değer"
+
+msgid "Next"
+msgstr "Sonraki"
+
+msgid "Next / previous theme"
+msgstr "Sonraki / önceki tema"
+
+msgid "Next Image"
+msgstr "Sonraki Görsel"
+
+msgid "Next Track"
+msgstr "Sonraki Parça"
+
+msgid "Next layout"
+msgstr "Sonraki düzen"
+
+msgid "Next playlist"
+msgstr "Sonraki çalma listesi"
+
+msgid "Next track"
+msgstr "Sonraki parça"
+
+msgid "No Chromecast devices found"
+msgstr "Chromecast cihazı bulunamadı"
+
+msgid "No MilkDrop presets found"
+msgstr "MilkDrop ön ayarı bulunamadı"
+
+msgid "No albums"
+msgstr "Albüm yok"
+
+msgid "No artist bio found"
+msgstr "Sanatçı biyografisi bulunamadı"
+
+msgid "No artist data downloaded"
+msgstr "İndirilen sanatçı verisi yok"
+
+msgid "No artist image found."
+msgstr "Sanatçı görseli bulunamadı."
+
+msgid "No artist name found"
+msgstr "Sanatçı adı bulunamadı"
+
+msgid "No artists in playlist"
+msgstr "Çalma listesinde sanatçı yok"
+
+msgid "No duplicates were found"
+msgstr "Yinelenen öğe bulunamadı"
+
+msgid "No embedded album art found in file."
+msgstr "Dosyada gömülü albüm kapağı bulunamadı."
+
+msgid "No embedded album art."
+msgstr "Gömülü albüm kapağı yok."
+
+msgid "No embedded art"
+msgstr "Gömülü kapak yok"
+
+msgid "No exact matching artist could be found in this playlist"
+msgstr "Bu çalma listesinde tam eşleşen sanatçı bulunamadı"
+
+msgid "No favorite presets yet"
+msgstr "Henüz favori ön ayar yok"
+
+msgid "No file extension?"
+msgstr "Dosya uzantısı yok mu?"
+
+msgid "No filename"
+msgstr "Dosya adı yok"
+
+msgid "No font set in config"
+msgstr "Yapılandırmada yazı tipi ayarlanmamış"
+
+msgid "No fonts match"
+msgstr "Eşleşen yazı tipi yok"
+
+msgid "No imported folders"
+msgstr "İçe aktarılmış klasör yok"
+
+msgid "No incomplete albums were found."
+msgstr "Eksik albüm bulunamadı."
+
+msgid "No item is currently playing"
+msgstr "Şu anda çalan öğe yok"
+
+msgid "No layout available."
+msgstr "Kullanılabilir düzen yok."
+
+msgid "No libraries on this server"
+msgstr "Bu sunucuda kitaplık yok"
+
+msgid "No loved tracks were found."
+msgstr "Beğenilen parça bulunamadı."
+
+msgid "No lyrics"
+msgstr "Şarkı sözü yok"
+
+msgid "No lyrics for this track were found"
+msgstr "Bu parça için şarkı sözü bulunamadı"
+
+msgid "No matches"
+msgstr "Eşleşme yok"
+
+msgid "No matching album editions found."
+msgstr "Eşleşen albüm sürümü bulunamadı."
+
+msgid "No matching artist result found"
+msgstr "Eşleşen sanatçı sonucu bulunamadı"
+
+msgid "No matching favorite presets"
+msgstr "Eşleşen favori ön ayar yok"
+
+msgid "No matching presets"
+msgstr "Eşleşen ön ayar yok"
+
+msgid "No matching stations"
+msgstr "Eşleşen istasyon yok"
+
+msgid "No metadata available to copy"
+msgstr "Kopyalanabilecek üst veri yok"
+
+msgid "No missing tracks found there"
+msgstr "Orada eksik parça bulunamadı"
+
+msgid "No music found"
+msgstr "Müzik bulunamadı"
+
+msgid "No music library found on the server"
+msgstr "Sunucuda müzik kitaplığı bulunamadı"
+
+msgid "No network connection."
+msgstr "Ağ bağlantısı yok."
+
+msgid "No output devices detected. Try refreshing audio or restarting Tauon."
+msgstr "Çıkış cihazı algılanmadı. Sesi yenilemeyi veya Tauon'u yeniden başlatmayı deneyin."
+
+msgid "No playlist name"
+msgstr "Çalma listesi adı yok"
+
+msgid "No playlists on this server"
+msgstr "Bu sunucuda çalma listesi yok"
+
+msgid "No playlists to import"
+msgstr "İçe aktarılacak çalma listesi yok"
+
+msgid "No presets loaded. Download preset pack? (~5MB)"
+msgstr "Ön ayar yüklenmedi. Ön ayar paketi indirilsin mi? (~5MB)"
+
+msgid "No providers are enabled in settings!"
+msgstr "Ayarlarda etkinleştirilmiş sağlayıcı yok!"
+
+msgid "No replay gain tags were found."
+msgstr "ReplayGain etiketi bulunamadı."
+
+msgid "No results found"
+msgstr "Sonuç bulunamadı"
+
+msgid "No saved stations yet"
+msgstr "Henüz kayıtlı istasyon yok"
+
+msgid "No scrobbles waiting"
+msgstr "Bekleyen scrobble yok"
+
+msgid "No selected files match this edition."
+msgstr "Seçili dosyaların hiçbiri bu sürümle eşleşmiyor."
+
+msgid "No server configured."
+msgstr "Yapılandırılmış sunucu yok."
+
+msgid "No settings. Drag the step to move it."
+msgstr "Ayar yok. Taşımak için adımı sürükleyin."
+
+msgid "No stream"
+msgstr "Akış yok"
+
+msgid "No synced lyrics were cleared"
+msgstr "Hiçbir eşzamanlı şarkı sözü temizlenmedi"
+
+msgid "No tag changes to save."
+msgstr "Kaydedilecek etiket değişikliği yok."
+
+msgid "No target folder selected"
+msgstr "Hedef klasör seçilmedi"
+
+msgid "No text could be repaired automatically."
+msgstr "Hiçbir metin otomatik olarak onarılamadı."
+
+msgid "No tracks"
+msgstr "Parça yok"
+
+msgid "No tracks match"
+msgstr "Eşleşen parça yok"
+
+msgid "No tracks with lyrics were found."
+msgstr "Şarkı sözü içeren parça bulunamadı."
+
+msgid "No username found"
+msgstr "Kullanıcı adı bulunamadı"
+
+msgid "No {service} account registered"
+msgstr "Kayıtlı {service} hesabı yok"
+
+msgid "None of these tracks are from a server"
+msgstr "Bu parçaların hiçbiri bir sunucudan değil"
+
+msgid "None selected"
+msgstr "Hiçbiri seçili değil"
+
+msgid "Not applicable for a network track."
+msgstr "Ağ parçaları için geçerli değil."
+
+msgid "Not connected"
+msgstr "Bağlı değil"
+
+msgid "Not connected."
+msgstr "Bağlı değil."
+
+msgid "Not found"
+msgstr "Bulunamadı"
+
+msgid "Not implemented"
+msgstr "Henüz eklenmedi"
+
+msgid "Not in"
+msgstr "İçinde değil"
+
+msgid "Not in playlist…"
+msgstr "Çalma listesinde değil…"
+
+msgid "Not logged in to TIDAL"
+msgstr "TIDAL oturumu açılmadı"
+
+msgid "Not played"
+msgstr "Çalınmadı"
+
+msgid "Not reachable · Set up…"
+msgstr "Erişilemiyor · Kur…"
+
+msgid "Not set yet. You'll be asked the first time you rate a track."
+msgstr "Henüz ayarlanmadı. Bir parçayı ilk puanladığınızda sorulacak."
+
+msgid "Not supported on this platform."
+msgstr "Bu platformda desteklenmiyor."
+
+msgid "Not yet"
+msgstr "Henüz değil"
+
+msgid "Note that any associated output picture is a thumbnail and not an exact copy."
+msgstr "İlişkili çıktı görselinin birebir kopya değil, küçük resim olduğunu unutmayın."
+
+msgid "Note this may include albums that simply have tracks missing an album tag"
+msgstr "Bunun, yalnızca albüm etiketi eksik parçalar içeren albümleri de kapsayabileceğini unutmayın"
+
+msgid "Nothing is taken yet. Choose all tracks, an artist, a genre or a search."
+msgstr "Henüz bir şey seçilmedi. Tüm parçaları, bir sanatçıyı, bir türü veya bir aramayı seçin."
+
+msgid "Nothing of interest was found."
+msgstr "Kayda değer bir şey bulunamadı."
+
+msgid "Nothing playing"
+msgstr "Hiçbir şey çalınmıyor"
+
+msgid "Notice: Artist image sourced from fanart.tv"
+msgstr "Bilgi: Sanatçı görseli fanart.tv kaynağından alındı"
+
+msgid "Notice: This API is not security hardened."
+msgstr "Uyarı: Bu API güvenlik açısından sertleştirilmemiştir."
+
+msgid "Notifications for this DE not supported"
+msgstr "Bu masaüstü ortamı için bildirimler desteklenmiyor"
+
+msgid "Now"
+msgstr "Şimdi"
+
+msgid "Number of tracks…"
+msgstr "Parça sayısı…"
+
+msgid "OFF"
+msgstr "KAPALI"
+
+msgid "OGG bitrates (kbps):"
+msgstr "OGG bit hızları (kbps):"
+
+msgid "OK"
+msgstr "Tamam"
+
+msgid "OK. This playlist will automatically sort on import from now on"
+msgstr "Tamam. Bu çalma listesi bundan sonra içe aktarma sırasında otomatik olarak sıralanacak"
+
+msgid "OLD"
+msgstr "ESKİ"
+
+msgid "Of {N} loved tracks, no matches were found in local db"
+msgstr "{N} beğenilen parça arasında yerel veritabanında eşleşme bulunamadı"
+
+msgid "Off"
+msgstr "Kapalı"
+
+msgid "Off. Shuffled playlists don't update unless this is ticked."
+msgstr "Kapalı. Bu işaretlenmediği sürece karıştırılmış çalma listeleri güncellenmez."
+
+msgid "Off. Use Regenerate to update it."
+msgstr "Kapalı. Güncellemek için Yeniden Oluştur'u kullanın."
+
+msgid "Okay, it's a normal playlist now."
+msgstr "Tamam, artık normal bir çalma listesi."
+
+msgid "On this day"
+msgstr "Tarihte bugün"
+
+msgid "Once authorised click the 'done' button."
+msgstr "Yetkilendirme tamamlandığında 'bitti' düğmesine tıklayın."
+
+msgid "One or more fields are missing."
+msgstr "Bir veya daha fazla alan eksik."
+
+msgid "One or more folders is missing"
+msgstr "Bir veya daha fazla klasör eksik"
+
+msgid "One or more tracks are stored on a separate drive from the playlist file."
+msgstr "Bir veya daha fazla parça, çalma listesi dosyasından farklı bir sürücüde depolanıyor."
+
+msgid "One or more tracks is from a network location!"
+msgstr "Bir veya daha fazla parça bir ağ konumundan!"
+
+msgid "One-hour mix"
+msgstr "Bir saatlik karışım"
+
+msgid "Online Manual"
+msgstr "Çevrimiçi Kılavuz"
+
+msgid "Only"
+msgstr "Yalnızca"
+
+msgid "Only Tauon's database. Files are not changed."
+msgstr "Yalnızca Tauon veritabanı. Dosyalar değiştirilmez."
+
+msgid "Only current album"
+msgstr "Yalnızca geçerli albüm"
+
+msgid "Only enable in a trusted LAN and do not expose port (7814) to the internet"
+msgstr "Yalnızca güvenilir bir yerel ağda (LAN) etkinleştirin ve bağlantı noktasını (7814) internete açmayın"
+
+msgid "Only local audio files without CUE subtracks can be edited."
+msgstr "Yalnızca CUE alt parçası olmayan yerel ses dosyaları düzenlenebilir."
+
+msgid "Only one %s allowed"
+msgstr "Yalnızca tek bir %s kullanılabilir"
+
+msgid "Only one track of this album is selected. Analyse it anyway?"
+msgstr "Bu albümden yalnızca bir parça seçildi. Yine de analiz edilsin mi?"
+
+msgid "Only user themes can be deleted"
+msgstr "Yalnızca kullanıcı temaları silinebilir"
+
+msgid "Open"
+msgstr "Aç"
+
+msgid "Open Folder"
+msgstr "Klasörü Aç"
+
+msgid "Open GPL license"
+msgstr "GPL lisansını aç"
+
+msgid "Open Image"
+msgstr "Görseli Aç"
+
+msgid "Open Layouts Folder"
+msgstr "Düzenler Klasörünü Aç"
+
+msgid "Open Preset Folder"
+msgstr "Hazır Ayarlar Klasörünü Aç"
+
+msgid "Open Tauon Music Box"
+msgstr "Tauon Music Box'ı Aç"
+
+msgid "Open config file"
+msgstr "Yapılandırma dosyasını aç"
+
+msgid "Open data folder"
+msgstr "Veri klasörünü aç"
+
+msgid "Open keymap file"
+msgstr "Tuş atama dosyasını aç"
+
+msgid "Open profile"
+msgstr "Profili aç"
+
+msgid "Open the transcode folder"
+msgstr "Dönüştürme klasörünü aç"
+
+msgid "Open website"
+msgstr "Web sitesini aç"
+
+msgid "Option"
+msgstr "Seçenek"
+
+msgid "Optional module python-pylast not installed"
+msgstr "İsteğe bağlı python-pylast modülü yüklü değil"
+
+msgid "Options"
+msgstr "Seçenekler"
+
+msgid "Or drag files and folders into this window"
+msgstr "Veya dosya ve klasörleri bu pencereye sürükleyin"
+
+msgid "Orange"
+msgstr "Turuncu"
+
+msgid "Original"
+msgstr "Orijinal"
+
+msgid "Original artist"
+msgstr "Orijinal sanatçı"
+
+msgid "Original plays files as they are."
+msgstr "Orijinal, dosyaları olduğu gibi çalar."
+
+msgid "Original year / date"
+msgstr "Orijinal yıl / tarih"
+
+msgid "Other"
+msgstr "Diğer"
+
+msgid "Other audio playing"
+msgstr "Başka bir ses çalınıyor"
+
+msgid "Others"
+msgstr "Diğerleri"
+
+msgid "Output"
+msgstr "Çıkış"
+
+msgid "Output device"
+msgstr "Çıkış cihazı"
+
+msgid "Output folder"
+msgstr "Çıktı klasörü"
+
+msgid "Over 24 bit"
+msgstr "24 bit üzeri"
+
+msgid "Overall"
+msgstr "Genel"
+
+msgid "Override Repeat"
+msgstr "Tekrarlamayı Geçersiz Kıl"
+
+msgid "Overrides volume, ReplayGain, EQ, crossfeed, speed and crossfades."
+msgstr "Ses seviyesini, ReplayGain'i, ekolayzeri, crossfeed'i, hızı ve yumuşak geçişleri geçersiz kılar."
+
+msgid "P"
+msgstr "P"
+
+msgid "PATH"
+msgstr "YOL"
+
+msgid "PCM {n} ms"
+msgstr "PCM {n} ms"
+
+msgid "PLEX Collection"
+msgstr "PLEX Koleksiyonu"
+
+msgid "PRE-AMP"
+msgstr "ÖN YÜKSELTİCİ"
+
+msgid "Padding"
+msgstr "İç Boşluk"
+
+msgid "Page up / down"
+msgstr "Sayfa yukarı / aşağı"
+
+msgid "Panel Above Lyrics"
+msgstr "Şarkı Sözleri Üstü Panel"
+
+msgid "Panel Below Lyrics"
+msgstr "Şarkı Sözleri Altı Panel"
+
+msgid "Password"
+msgstr "Parola"
+
+msgid "Paste"
+msgstr "Yapıştır"
+
+msgid "Paste Chord Lyrics"
+msgstr "Akorlu Şarkı Sözlerini Yapıştır"
+
+msgid "Paste Lyrics"
+msgstr "Şarkı Sözlerini Yapıştır"
+
+msgid "Paste a token to enable ListenBrainz."
+msgstr "ListenBrainz'i etkinleştirmek için bir belirteç yapıştırın."
+
+msgid "Paste redirect URL"
+msgstr "Yönlendirme URL'sini yapıştır"
+
+msgid "Paste token"
+msgstr "Belirteci yapıştır"
+
+msgid "Pasted colour"
+msgstr "Yapıştırılan renk"
+
+msgid "Path"
+msgstr "Yol"
+
+msgid "Path may be transient! Continue? Press \"No\" for more information."
+msgstr "Yol geçici olabilir! Devam edilsin mi? Daha fazla bilgi için \"Hayır\"a basın."
+
+msgid "Pause"
+msgstr "Duraklat"
+
+msgid "Pause Queue"
+msgstr "Sırayı Duraklat"
+
+msgid "Pause, Right-click: Stop"
+msgstr "Duraklat, Sağ tık: Durdur"
+
+msgid "Percent of tracks are CUE type:"
+msgstr "CUE türündeki parçaların yüzdesi:"
+
+msgid "Permission denied."
+msgstr "İzin reddedildi."
+
+msgid "Permission error accessing one or more files"
+msgstr "Bir veya daha fazla dosyaya erişilirken izin hatası oluştu"
+
+msgid "Permission error encountered while writing database"
+msgstr "Veritabanı yazılırken izin hatasıyla karşılaşıldı"
+
+msgid "Physically deletes folder from disk"
+msgstr "Klasörü diskten fiziksel olarak siler"
+
+msgid "Pick folder…"
+msgstr "Klasör seç…"
+
+msgid "Pick library…"
+msgstr "Kitaplık seç…"
+
+msgid "Pick playlist…"
+msgstr "Çalma listesi seç…"
+
+msgid "Picks"
+msgstr "Seçkiler"
+
+msgid "Pin"
+msgstr "Sabitle"
+
+msgid "Pin to Top Panel"
+msgstr "Üst Panele Sabitle"
+
+msgid "Pink"
+msgstr "Pembe"
+
+msgid "PipeWire volume"
+msgstr "PipeWire ses seviyesi"
+
+msgid "Plain"
+msgstr "Düz"
+
+msgid "Play"
+msgstr "Çal"
+
+msgid "Play / pause"
+msgstr "Çal / duraklat"
+
+msgid "Play Count"
+msgstr "Çalma Sayısı"
+
+msgid "Play History"
+msgstr "Çalma Geçmişi"
+
+msgid "Play History to Playlist"
+msgstr "Çalma Geçmişini Çalma Listesine Aktar"
+
+msgid "Play Next"
+msgstr "Sonraki Olarak Çal"
+
+msgid "Play Now"
+msgstr "Şimdi Çal"
+
+msgid "Play a track"
+msgstr "Bir parça çal"
+
+msgid "Play count"
+msgstr "Çalma sayısı"
+
+msgid "Play count…"
+msgstr "Çalma sayısı…"
+
+msgid "Play the selected track"
+msgstr "Seçili parçayı çal"
+
+msgid "Play time"
+msgstr "Çalma süresi"
+
+msgid "Play time…"
+msgstr "Çalma süresi…"
+
+msgid "Play, Right-click: Go to playing"
+msgstr "Çal, Sağ tık: Çalınan parçaya git"
+
+msgid "Play, Right-click: Stop"
+msgstr "Çal, Sağ tık: Durdur"
+
+msgid "Play/Pause"
+msgstr "Çal/Duraklat"
+
+msgid "Playback"
+msgstr "Çalma"
+
+msgid "Playback Panel"
+msgstr "Çalma Paneli"
+
+msgid "Playback menu"
+msgstr "Çalma menüsü"
+
+msgid "Playback panel: Feux"
+msgstr "Çalma paneli: Feux"
+
+msgid "Playcount lines"
+msgstr "Çalma sayısı çizgileri"
+
+msgid "Playing"
+msgstr "Çalınıyor"
+
+msgid "Playing as PCM instead. Turn the setting off and on again to retry."
+msgstr "Bunun yerine PCM olarak çalınıyor. Yeniden denemek için ayarı kapatıp tekrar açın."
+
+msgid "Playing track info"
+msgstr "Çalınan parça bilgisi"
+
+msgid "Playlist"
+msgstr "Çalma Listesi"
+
+msgid "Playlist List"
+msgstr "Çalma Listeleri"
+
+msgid "Playlist box BG"
+msgstr "Çalma listesi kutusu arka planı"
+
+msgid "Playlist duration:"
+msgstr "Çalma listesi süresi:"
+
+msgid "Playlist exported"
+msgstr "Çalma listesi dışa aktarıldı"
+
+msgid "Playlist is empty"
+msgstr "Çalma listesi boş"
+
+msgid "Playlist is locked"
+msgstr "Çalma listesi kilitli"
+
+msgid "Playlist is locked to prevent accidental deletion"
+msgstr "Çalma listesi yanlışlıkla silinmesini önlemek için kilitli"
+
+msgid "Playlist is locked to prevent accidental erasure"
+msgstr "Çalma listesi yanlışlıkla temizlenmesini önlemek için kilitli"
+
+msgid "Playlist name"
+msgstr "Çalma listesi adı"
+
+msgid "Playlist not found"
+msgstr "Çalma listesi bulunamadı"
+
+msgid "Playlist not found on target"
+msgstr "Çalma listesi hedefte bulunamadı"
+
+msgid "Playlist sync"
+msgstr "Çalma listesi eşitleme"
+
+msgid "Playlist top / bottom"
+msgstr "Çalma listesi başı / sonu"
+
+msgid "Playlist:"
+msgstr "Çalma Listesi:"
+
+msgid "Playlists"
+msgstr "Çalma Listeleri"
+
+msgid "Playlists + Queue"
+msgstr "Çalma Listeleri + Sıra"
+
+msgid "Playlist…"
+msgstr "Çalma Listesi…"
+
+msgid "Please make sure all timestamps are ordered correctly."
+msgstr "Lütfen tüm zaman damgalarının doğru sıralandığından emin olun."
+
+msgid "Please stop playback first before toggling this setting"
+msgstr "Bu ayarı değiştirmeden önce lütfen çalmayı durdurun"
+
+msgid "Please stop playback first to end current recording"
+msgstr "Geçerli kaydı sonlandırmak için lütfen önce çalmayı durdurun"
+
+msgid "Please wait for cleaning process to finish"
+msgstr "Lütfen temizleme işleminin bitmesini bekleyin"
+
+msgid "Plex library"
+msgstr "Plex kitaplığı"
+
+msgid "Plex playlist"
+msgstr "Plex çalma listesi"
+
+msgid "Position"
+msgstr "Konum"
+
+msgid "Pre-amp"
+msgstr "Ön Yükseltici"
+
+msgid "Pre-roll duration"
+msgstr "Ön sessizlik süresi"
+
+msgid "Pre-roll silence"
+msgstr "Ön sessizlik"
+
+msgid "Prefer Lyrics Display"
+msgstr "Şarkı Sözü Görünümünü Tercih Et"
+
+msgid "Prefer Synced"
+msgstr "Eşzamanlıyı Tercih Et"
+
+msgid "Prefer Synced Lyrics"
+msgstr "Eşzamanlı Şarkı Sözlerini Tercih Et"
+
+msgid "Prefer thinner padding"
+msgstr "Daha ince iç boşluk tercih et"
+
+msgid "Preparing…"
+msgstr "Hazırlanıyor…"
+
+msgid "Preserve modified date when rating"
+msgstr "Puanlarken değiştirilme tarihini koru"
+
+msgid "Preset download cancelled"
+msgstr "Hazır ayar indirmesi iptal edildi"
+
+msgid "Preset package contains an unsafe path"
+msgstr "Hazır ayar paketi güvenli olmayan bir yol içeriyor"
+
+msgid "Presets"
+msgstr "Hazır Ayarlar"
+
+msgid "Presets ready"
+msgstr "Hazır ayarlar kullanıma hazır"
+
+msgid "Press F9 to show output."
+msgstr "Çıktıyı göstermek için F9'a basın."
+
+msgid "Press Tab to search TIDAL."
+msgstr "TIDAL'da aramak için Tab'a basın."
+
+msgid "Press button again while holding shift key if you're sure you want to do that."
+msgstr "Bunu yapmak istediğinizden eminseniz Shift tuşunu basılı tutarak düğmeye tekrar basın."
+
+msgid "Press play to carry on from here."
+msgstr "Buradan devam etmek için çalma düğmesine basın."
+
+msgid "Preview: {example}"
+msgstr "Önizleme: {example}"
+
+msgid "Previous"
+msgstr "Önceki"
+
+msgid "Previous Track"
+msgstr "Önceki Parça"
+
+msgid "Previous layout"
+msgstr "Önceki düzen"
+
+msgid "Previous track"
+msgstr "Önceki parça"
+
+msgid "Processing tracks…"
+msgstr "Parçalar işleniyor…"
+
+msgid "Pull love on scrobble/rescan"
+msgstr "Scrobble/yeniden taramada beğenileri al"
+
+msgid "Pull loves and scrobble counts into Tauon."
+msgstr "Beğenileri ve scrobble sayılarını Tauon'a aktar."
+
+msgid "Purple"
+msgstr "Mor"
+
+msgid "Put the lyrics in this file."
+msgstr "Şarkı sözlerini bu dosyaya kaydet."
+
+msgid "Queue"
+msgstr "Sıra"
+
+msgid "Queue is Empty"
+msgstr "Sıra Boş"
+
+msgid "Queue panel: BG"
+msgstr "Sıra paneli: Arka plan"
+
+msgid "Queue to New Playlist"
+msgstr "Sırayı Yeni Çalma Listesine Aktar"
+
+msgid "Queue {N}"
+msgstr "Sıra {N}"
+
+msgid "Queued Tracks"
+msgstr "Sıradaki Parçalar"
+
+msgid "Quick find"
+msgstr "Hızlı bul"
+
+msgid "Quick-Fetch Cover Art"
+msgstr "Kapak Görselini Hızlı Getir"
+
+msgid "Quit"
+msgstr "Çıkış"
+
+msgid "Radio"
+msgstr "Radyo"
+
+msgid "Radio Random"
+msgstr "Rastgele Radyo"
+
+msgid "Radio list › Station options button"
+msgstr "Radyo listesi › İstasyon seçenekleri düğmesi"
+
+msgid "Raise"
+msgstr "Yükselt"
+
+msgid "Raise it if playback crackles under load. Adds latency."
+msgstr "Yük altında çalmada cızırtı oluyorsa yükseltin. Gecikme ekler."
+
+msgid "Random Albums"
+msgstr "Rastgele Albümler"
+
+msgid "Random Track"
+msgstr "Rastgele Parça"
+
+msgid "Random album"
+msgstr "Rastgele albüm"
+
+msgid "Random track"
+msgstr "Rastgele parça"
+
+msgid "Randomize"
+msgstr "Karıştır"
+
+msgid "Rate"
+msgstr "Puanla"
+
+msgid "Rate the playing track 1 to 5"
+msgstr "Çalınan parçayı 1 ile 5 arasında puanla"
+
+msgid "Rate the selected track 1 to 5"
+msgstr "Seçili parçayı 1 ile 5 arasında puanla"
+
+msgid "Rated"
+msgstr "Puanlandı"
+
+msgid "Rated {stars}/5"
+msgstr "{stars}/5 puan verildi"
+
+msgid "Rating"
+msgstr "Puan"
+
+msgid "Rating cleared"
+msgstr "Puan temizlendi"
+
+msgid "Ratings"
+msgstr "Puanlar"
+
+msgid "Ratings are already being written"
+msgstr "Puanlar zaten yazılıyor"
+
+msgid "Ratings are kept in Tauon either way. Change this later in Settings › Library › Ratings."
+msgstr "Puanlar her iki durumda da Tauon'da saklanır. Bunu daha sonra Ayarlar › Kitaplık › Puanlar bölümünden değiştirebilirsiniz."
+
+msgid "Rating…"
+msgstr "Puan…"
+
+msgid "Raw Stream URL http://example.stream:1234"
+msgstr "Ham Akış URL'si http://example.stream:1234"
+
+msgid "Read ratings on tag scan"
+msgstr "Etiket taramasında puanları oku"
+
+msgid "Reading tags… {N}/{T}"
+msgstr "Etiketler okunuyor… {N}/{T}"
+
+msgid "Ready"
+msgstr "Hazır"
+
+msgid "Ready. {N} track in playlist"
+msgstr "Hazır. Çalma listesinde {N} parça var"
+
+msgid "Ready. {N} tracks in playlist"
+msgstr "Hazır. Çalma listesinde {N} parça var"
+
+msgid "Recently added"
+msgstr "Son eklenenler"
+
+msgid "Recently modified…"
+msgstr "Son değiştirilenler…"
+
+msgid "Reconnecting to Discord…"
+msgstr "Discord'a yeniden bağlanılıyor…"
+
+msgid "Record and auto split songs"
+msgstr "Kaydet ve şarkıları otomatik böl"
+
+msgid "Record radio"
+msgstr "Radyoyu kaydet"
+
+msgid "Recording only works with HTTP streams."
+msgstr "Kayıt yalnızca HTTP akışlarında çalışır."
+
+msgid "Red"
+msgstr "Kırmızı"
+
+msgid "Redirect"
+msgstr "Yönlendirme"
+
+msgid "Reduces stereo fatigue on headphones."
+msgstr "Kulaklıklarda stereo yorgunluğunu azaltır."
+
+msgid "Refresh at Startup"
+msgstr "Başlangıçta Yenile"
+
+msgid "Regenerate"
+msgstr "Yeniden Oluştur"
+
+msgid "Regenerate playlist"
+msgstr "Çalma listesini yeniden oluştur"
+
+msgid "Regenerate smart playlists when you return to them."
+msgstr "Akıllı çalma listelerine döndüğünüzde bunları yeniden oluştur."
+
+msgid "Regenerates on playlist entry and after importing music."
+msgstr "Çalma listesine girildiğinde ve müzik içe aktarıldıktan sonra yeniden oluşturulur."
+
+msgid "Release over another cell, or an edge of one, to move %s"
+msgstr "%s öğesini taşımak için başka bir hücrenin veya kenarının üzerinde bırakın"
+
+msgid "Release to move %s above %s"
+msgstr "%s öğesini %s üstüne taşımak için bırakın"
+
+msgid "Release to move %s below %s"
+msgstr "%s öğesini %s altına taşımak için bırakın"
+
+msgid "Release to move %s into this empty cell"
+msgstr "%s öğesini bu boş hücreye taşımak için bırakın"
+
+msgid "Release to move %s left of %s"
+msgstr "%s öğesini %s soluna taşımak için bırakın"
+
+msgid "Release to move %s right of %s"
+msgstr "%s öğesini %s sağına taşımak için bırakın"
+
+msgid "Release to swap %s with %s"
+msgstr "%s ile %s öğelerini yer değiştirmek için bırakın"
+
+msgid "Reload All Folders"
+msgstr "Tüm Klasörleri Yeniden Yükle"
+
+msgid "Reload edited config"
+msgstr "Düzenlenen yapılandırmayı yeniden yükle"
+
+msgid "Reload theme"
+msgstr "Temayı yeniden yükle"
+
+msgid "Relocate"
+msgstr "Konumu Değiştir"
+
+msgid "Relocate Music Folder"
+msgstr "Müzik Klasörünün Konumunu Değiştir"
+
+msgid "Relocated {N} tracks"
+msgstr "{N} parçanın konumu değiştirildi"
+
+msgid "Remixer"
+msgstr "Remiksçi"
+
+msgid "Remote server"
+msgstr "Uzak sunucu"
+
+msgid "Remove"
+msgstr "Kaldır"
+
+msgid "Remove Border"
+msgstr "Kenarlığı Kaldır"
+
+msgid "Remove Columns (%d)"
+msgstr "Sütunları Kaldır (%d)"
+
+msgid "Remove Duplicates"
+msgstr "Yinelenenleri Kaldır"
+
+msgid "Remove Inset Square"
+msgstr "İç Kareyi Kaldır"
+
+msgid "Remove Missing Tracks"
+msgstr "Eksik Parçaları Kaldır"
+
+msgid "Remove Network Tracks"
+msgstr "Ağ Parçalarını Kaldır"
+
+msgid "Remove Rows (%d)"
+msgstr "Satırları Kaldır (%d)"
+
+msgid "Remove Square Max"
+msgstr "En Büyük Kareyi Kaldır"
+
+msgid "Remove Stack"
+msgstr "Yığını Kaldır"
+
+msgid "Remove Tab"
+msgstr "Sekmeyi Kaldır"
+
+msgid "Remove Tabs (%d)"
+msgstr "Sekmeleri Kaldır (%d)"
+
+msgid "Remove This"
+msgstr "Bunu Kaldır"
+
+msgid "Remove Whole Layout…"
+msgstr "Tüm Düzeni Kaldır…"
+
+msgid "Remove Widget"
+msgstr "Bileşeni Kaldır"
+
+msgid "Remove all art"
+msgstr "Tüm görselleri kaldır"
+
+msgid "Remove from Folder"
+msgstr "Klasörden Kaldır"
+
+msgid "Remove from the playlist"
+msgstr "Çalma listesinden kaldır"
+
+msgid "Remove image"
+msgstr "Görseli kaldır"
+
+msgid "Remove tab '%s' and everything on it?"
+msgstr "'%s' sekmesi ve içindeki her şey kaldırılsın mı?"
+
+msgid "Remove the whole layout? Leaves an empty slot."
+msgstr "Tüm düzen kaldırılsın mı? Boş bir yuva kalır."
+
+msgid "Remove track from queue"
+msgstr "Parçayı sıradan kaldır"
+
+msgid "Removed from tags"
+msgstr "Etiketlerden kaldırıldı"
+
+msgid "Removed {N} loves."
+msgstr "{N} beğeni kaldırıldı."
+
+msgid "Removing vorbis image not implemented"
+msgstr "Vorbis görseli kaldırma henüz uygulanmadı"
+
+msgid "Rename"
+msgstr "Yeniden Adlandır"
+
+msgid "Rename 1 file"
+msgstr "1 dosyayı yeniden adlandır"
+
+msgid "Rename Failed!"
+msgstr "Yeniden Adlandırma Başarısız!"
+
+msgid "Rename Failed."
+msgstr "Yeniden Adlandırma Başarısız."
+
+msgid "Rename Failed. The original folder is missing."
+msgstr "Yeniden Adlandırma Başarısız. Orijinal klasör eksik."
+
+msgid "Rename Layout…"
+msgstr "Düzeni Yeniden Adlandır…"
+
+msgid "Rename Tab…"
+msgstr "Sekmeyi Yeniden Adlandır…"
+
+msgid "Rename complete."
+msgstr "Yeniden adlandırma tamamlandı."
+
+msgid "Rename error."
+msgstr "Yeniden adlandırma hatası."
+
+msgid "Rename playlist"
+msgstr "Çalma listesini yeniden adlandır"
+
+msgid "Rename {N} files"
+msgstr "{N} dosyayı yeniden adlandır"
+
+msgid "Renamed to: {name}"
+msgstr "Yeniden adlandırıldı: {name}"
+
+msgid "Renames the files in the current track scope"
+msgstr "Geçerli parça kapsamındaki dosyaları yeniden adlandırır"
+
+msgid "Renames the physical folder based on the template"
+msgstr "Şablona göre fiziksel klasörü yeniden adlandırır"
+
+msgid "Renaming that playlist updates this."
+msgstr "O çalma listesini yeniden adlandırmak bunu da günceller."
+
+msgid "Rendered source, nothing added"
+msgstr "Kaynak işlendi, hiçbir şey eklenmedi"
+
+msgid "Repeat"
+msgstr "Tekrarla"
+
+msgid "Repeat Album"
+msgstr "Albümü Tekrarla"
+
+msgid "Repeat OFF"
+msgstr "Tekrarlama KAPALI"
+
+msgid "Repeat Off"
+msgstr "Tekrarlama Kapalı"
+
+msgid "Repeat On"
+msgstr "Tekrarlama Açık"
+
+msgid "Repeat Track"
+msgstr "Parçayı Tekrarla"
+
+msgid "Repeat album"
+msgstr "Albümü tekrarla"
+
+msgid "Repeat track"
+msgstr "Parçayı tekrarla"
+
+msgid "Repeats in playlist:"
+msgstr "Çalma listesindeki tekrarlar:"
+
+msgid "Replace…"
+msgstr "Değiştir…"
+
+msgid "ReplayGain"
+msgstr "ReplayGain"
+
+msgid "ReplayGain Tracks"
+msgstr "ReplayGain Parçaları"
+
+msgid "ReplayGain measured for 1 file; review, then Write tags to save."
+msgstr "1 dosya için ReplayGain ölçüldü; gözden geçirdikten sonra kaydetmek için Etiketleri yaz seçeneğini kullanın."
+
+msgid "ReplayGain measured for {N} files; review, then Write tags to save."
+msgstr "{N} dosya için ReplayGain ölçüldü; gözden geçirdikten sonra kaydetmek için Etiketleri yaz seçeneğini kullanın."
+
+msgid "ReplayGain tags are already up to date."
+msgstr "ReplayGain etiketleri zaten güncel."
+
+msgid "Requires the PipeWire backend."
+msgstr "PipeWire arka ucunu gerektirir."
+
+msgid "Resampled"
+msgstr "Yeniden örneklendi"
+
+msgid "Rescan Folder"
+msgstr "Klasörü Yeniden Tara"
+
+msgid "Rescan Tags"
+msgstr "Etiketleri Yeniden Tara"
+
+msgid "Rescan folders complete."
+msgstr "Klasörleri yeniden tarama tamamlandı."
+
+msgid "Rescanning Tags…"
+msgstr "Etiketler Yeniden Taranıyor…"
+
+msgid "Rescanning folders…"
+msgstr "Klasörler yeniden taranıyor…"
+
+msgid "Rescanning folder…"
+msgstr "Klasör yeniden taranıyor…"
+
+msgid "Rescanning network tracks is unsupported, please reimport your playlist instead."
+msgstr "Ağ parçalarını yeniden taramak desteklenmiyor; lütfen bunun yerine çalma listenizi yeniden içe aktarın."
+
+msgid "Reset"
+msgstr "Sıfırla"
+
+msgid "Reset Image Cache"
+msgstr "Görsel Önbelleğini Sıfırla"
+
+msgid "Reset Tab Name"
+msgstr "Sekme Adını Sıfırla"
+
+msgid "Reset flips"
+msgstr "Çevirmeleri sıfırla"
+
+msgid "Reset to defaults"
+msgstr "Varsayılanlara sıfırla"
+
+msgid "Restart Tauon if presets are not visible yet."
+msgstr "Hazır ayarlar henüz görünmüyorsa Tauon'u yeniden başlatın."
+
+msgid "Restart the track"
+msgstr "Parçayı baştan başlat"
+
+msgid "Restore Sorting"
+msgstr "Sıralamayı Geri Yükle"
+
+msgid "Restore each file's original value in the current track scope."
+msgstr "Geçerli parça kapsamındaki her dosyanın orijinal değerini geri yükle."
+
+msgid "Resume Queue"
+msgstr "Sıraya Devam Et"
+
+msgid "Resume from suspend"
+msgstr "Uyku modundan dönüşte devam et"
+
+msgid "Resume on restart"
+msgstr "Yeniden başlatınca devam et"
+
+msgid "Resume playback after waking."
+msgstr "Uyku modundan uyandıktan sonra çalmaya devam et."
+
+msgid "Resume playback when Tauon starts."
+msgstr "Tauon başlatıldığında çalmaya devam et."
+
+msgid "Retry"
+msgstr "Yeniden Dene"
+
+msgid "Retry tracks"
+msgstr "Parçaları yeniden dene"
+
+msgid "Reuse the last fetched library while you type a generator query."
+msgstr "Oluşturucu sorgusu yazarken son getirilen kitaplığı yeniden kullan."
+
+msgid "Reverse"
+msgstr "Ters Çevir"
+
+msgid "Reverse Albums"
+msgstr "Albümleri Ters Çevir"
+
+msgid "Reverse Tracks"
+msgstr "Parçaları Ters Çevir"
+
+msgid "Reverse albums"
+msgstr "Albümleri ters çevir"
+
+msgid "Reverse tracks"
+msgstr "Parçaları ters çevir"
+
+msgid "Reversed"
+msgstr "Ters çevrildi"
+
+msgid "Reversed Albums"
+msgstr "Ters Çevrilmiş Albümler"
+
+msgid "Revert"
+msgstr "Geri Al"
+
+msgid "Right"
+msgstr "Sağ"
+
+msgid "Right click tab > Misc… > Set as sync playlist"
+msgstr "Sekmeye sağ tıkla > Çeşitli… > Eşitleme çalma listesi olarak ayarla"
+
+msgid "Right-click Back"
+msgstr "Geri düğmesine sağ tıkla"
+
+msgid "Right-click Forward"
+msgstr "İleri düğmesine sağ tıkla"
+
+msgid "Right-click Stop"
+msgstr "Durdur düğmesine sağ tıkla"
+
+msgid "Right-click a cell to edit"
+msgstr "Düzenlemek için bir hücreye sağ tıkla"
+
+msgid "Right-click a folder in the folder navigator"
+msgstr "Klasör gezgininde bir klasöre sağ tıkla"
+
+msgid "Right-click a folder tab"
+msgstr "Bir klasör sekmesine sağ tıkla"
+
+msgid "Right-click a playlist folder"
+msgstr "Bir çalma listesi klasörüne sağ tıkla"
+
+msgid "Right-click a playlist tab"
+msgstr "Bir çalma listesi sekmesine sağ tıkla"
+
+msgid "Right-click a queued track"
+msgstr "Sıradaki bir parçaya sağ tıkla"
+
+msgid "Right-click a radio station"
+msgstr "Bir radyo istasyonuna sağ tıkla"
+
+msgid "Right-click a radio tab"
+msgstr "Bir radyo sekmesine sağ tıkla"
+
+msgid "Right-click a selection of tracks"
+msgstr "Seçili parçalara sağ tıkla"
+
+msgid "Right-click a tag in the tracklist tag strip"
+msgstr "Parça listesi etiket şeridindeki bir etikete sağ tıkla"
+
+msgid "Right-click a track"
+msgstr "Bir parçaya sağ tıkla"
+
+msgid "Right-click a track in the folder navigator"
+msgstr "Klasör gezgininde bir parçaya sağ tıkla"
+
+msgid "Right-click a track › Layout…"
+msgstr "Bir parçaya sağ tıkla › Düzen…"
+
+msgid "Right-click a tracklist column heading"
+msgstr "Parça listesi sütun başlığına sağ tıkla"
+
+msgid "Right-click an album heading in the tracklist"
+msgstr "Parça listesindeki bir albüm başlığına sağ tıkla"
+
+msgid "Right-click an album in the gallery"
+msgstr "Galerideki bir albüme sağ tıkla"
+
+msgid "Right-click an artist in the artist list"
+msgstr "Sanatçı listesindeki bir sanatçıya sağ tıkla"
+
+msgid "Right-click empty space in the gallery"
+msgstr "Galerideki boş alana sağ tıkla"
+
+msgid "Right-click empty space in the playlist list"
+msgstr "Çalma listesi bölümündeki boş alana sağ tıkla"
+
+msgid "Right-click empty space in the showcase view"
+msgstr "Vitrin görünümündeki boş alana sağ tıkla"
+
+msgid "Right-click empty space in the tracklist"
+msgstr "Parça listesindeki boş alana sağ tıkla"
+
+msgid "Right-click the MilkDrop visualiser"
+msgstr "MilkDrop görselleştiricisine sağ tıkla"
+
+msgid "Right-click the album flow widget"
+msgstr "Albüm akışı bileşenine sağ tıkla"
+
+msgid "Right-click the artist info panel"
+msgstr "Sanatçı bilgi paneline sağ tıkla"
+
+msgid "Right-click the bottom panel"
+msgstr "Alt panele sağ tıkla"
+
+msgid "Right-click the compact gallery widget"
+msgstr "Kompakt galeri bileşenine sağ tıkla"
+
+msgid "Right-click the gallery"
+msgstr "Galeriye sağ tıkla"
+
+msgid "Right-click the lyrics"
+msgstr "Şarkı sözlerine sağ tıkla"
+
+msgid "Right-click the repeat button"
+msgstr "Tekrarla düğmesine sağ tıkla"
+
+msgid "Right-click the scroll bar"
+msgstr "Kaydırma çubuğuna sağ tıkla"
+
+msgid "Right-click the seek bar"
+msgstr "İlerleme çubuğuna sağ tıkla"
+
+msgid "Right-click the showcase view"
+msgstr "Vitrin görünümüne sağ tıkla"
+
+msgid "Right-click the shuffle button"
+msgstr "Karıştır düğmesine sağ tıkla"
+
+msgid "Right-click the side-panel album art"
+msgstr "Yan paneldeki albüm kapağına sağ tıkla"
+
+msgid "Right-click the side-panel art"
+msgstr "Yan paneldeki kapak görseline sağ tıkla"
+
+msgid "Right-click the spectrogram widget"
+msgstr "Spektrogram bileşenine sağ tıkla"
+
+msgid "Right-click the stop button"
+msgstr "Durdur düğmesine sağ tıkla"
+
+msgid "Right-click the top edge of the tracklist"
+msgstr "Parça listesinin üst kenarına sağ tıkla"
+
+msgid "Right-click the top panel"
+msgstr "Üst panele sağ tıkla"
+
+msgid "Right-click the track info in the side panel"
+msgstr "Yan paneldeki parça bilgisine sağ tıkla"
+
+msgid "Right-click the track title in the bottom panel"
+msgstr "Alt paneldeki parça başlığına sağ tıkla"
+
+msgid "Right-click their buttons"
+msgstr "Düğmelerine sağ tıkla"
+
+msgid "Romaji"
+msgstr "Romaji"
+
+msgid "Rounded window corners"
+msgstr "Yuvarlatılmış pencere köşeleri"
+
+msgid "Row height"
+msgstr "Satır yüksekliği"
+
+msgid "Row spacing"
+msgstr "Satır aralığı"
+
+msgid "Rows"
+msgstr "Satırlar"
+
+msgid "Runs during Database… › \"Reload All Folders\" only."
+msgstr "Yalnızca Veritabanı… › \"Tüm Klasörleri Yeniden Yükle\" sırasında çalışır."
+
+msgid "S"
+msgstr "S"
+
+msgid "Safety interrupt! The source folder seems to have many files."
+msgstr "Güvenlik durdurması! Kaynak klasörde çok fazla dosya var gibi görünüyor."
+
+msgid "Safety interrupt! The source path seems oddly short."
+msgstr "Güvenlik durdurması! Kaynak yolu olağan dışı derecede kısa görünüyor."
+
+msgid "Same folder"
+msgstr "Aynı klasör"
+
+msgid "Same name as another file"
+msgstr "Başka bir dosyayla aynı ad"
+
+msgid "Sample rate"
+msgstr "Örnekleme hızı"
+
+msgid "Samplerate"
+msgstr "Örnekleme hızı"
+
+msgid "Satellite playlist"
+msgstr "Uydu çalma listesi"
+
+msgid "Save"
+msgstr "Kaydet"
+
+msgid "Save Synced to .lrc"
+msgstr "Eşzamanlı Sözleri .lrc Olarak Kaydet"
+
+msgid "Save and overwrite files in place"
+msgstr "Dosyaları yerinde kaydet ve üzerine yaz"
+
+msgid "Save every rated track's rating into its file."
+msgstr "Puanlanmış her parçanın puanını kendi dosyasına kaydet."
+
+msgid "Save lyrics"
+msgstr "Şarkı sözlerini kaydet"
+
+msgid "Save lyrics edits to tags"
+msgstr "Şarkı sözü düzenlemelerini etiketlere kaydet"
+
+msgid "Save opus as .ogg"
+msgstr "OPUS dosyalarını .ogg olarak kaydet"
+
+msgid "Save synced to .lrc"
+msgstr "Eşzamanlı sözleri .lrc olarak kaydet"
+
+msgid "Save the album cover as cover.jpg in the output folder."
+msgstr "Albüm kapağını çıktı klasörüne cover.jpg olarak kaydet."
+
+msgid "Save the fields and every pending file, including tracks outside this view."
+msgstr "Bu görünümün dışındaki parçalar dahil alanları ve bekleyen tüm dosyaları kaydet."
+
+msgid "Save to output folder"
+msgstr "Çıktı klasörüne kaydet"
+
+msgid "Saved"
+msgstr "Kaydedildi"
+
+msgid "Saved as: "
+msgstr "Şu adla kaydedildi: "
+
+msgid "Saved theme"
+msgstr "Tema kaydedildi"
+
+msgid "Saved to .lrc"
+msgstr ".lrc dosyasına kaydedildi"
+
+msgid "Saved to .lrc and tags"
+msgstr ".lrc dosyasına ve etiketlere kaydedildi"
+
+msgid "Saves FMPS_RATING, plus POPM in MP3s."
+msgstr "FMPS_RATING ve MP3'lerde ek olarak POPM kaydeder."
+
+msgid "Saving Static Lyrics"
+msgstr "Statik Şarkı Sözleri Kaydediliyor"
+
+msgid "Saving Synced Lyrics"
+msgstr "Eşzamanlı Şarkı Sözleri Kaydediliyor"
+
+msgid "Saving network images not implemented"
+msgstr "Ağ görsellerini kaydetme henüz uygulanmadı"
+
+msgid "Saving one type will now OVERWRITE the other in the files. (Tauon itself doesn't care.)"
+msgstr "Bir türü kaydetmek artık dosyalardaki diğerinin ÜZERİNE YAZACAKTIR. (Tauon'un kendisi bunu önemsemez.)"
+
+msgid "Scanning Scrobbles…"
+msgstr "Scrobble'lar Taranıyor…"
+
+msgid "Scanning Tags…"
+msgstr "Etiketler Taranıyor…"
+
+msgid "Scanning failed. Try again?"
+msgstr "Tarama başarısız oldu. Yeniden denensin mi?"
+
+msgid "Scanning for Chromecasts…"
+msgstr "Chromecast cihazları taranıyor…"
+
+msgid "Scanning friends' loves…"
+msgstr "Arkadaşların beğenileri taranıyor…"
+
+msgid "Scanning scrobbles complete"
+msgstr "Scrobble taraması tamamlandı"
+
+msgid "Scraping source"
+msgstr "Kaynak taranıyor"
+
+msgid "Scrobble Count"
+msgstr "Scrobble Sayısı"
+
+msgid "Scrobble Radios"
+msgstr "Radyoları Scrobble Et"
+
+msgid "Scrobble playback and sync loves."
+msgstr "Çalınanları scrobble et ve beğenileri eşitle."
+
+msgid "Scrobble scan cancelled"
+msgstr "Scrobble taraması iptal edildi"
+
+msgid "Scrobbling"
+msgstr "Scrobble"
+
+msgid "Scrobbling is Active"
+msgstr "Scrobble Etkin"
+
+msgid "Scrobbling is Paused"
+msgstr "Scrobble Duraklatıldı"
+
+msgid "Scroll bar"
+msgstr "Kaydırma çubuğu"
+
+msgid "Scroll by row"
+msgstr "Satır satır kaydır"
+
+msgid "Scroll over the seek bar"
+msgstr "İlerleme çubuğu üzerinde kaydır"
+
+msgid "Scroll over the tabs"
+msgstr "Sekmeler üzerinde kaydır"
+
+msgid "Search"
+msgstr "Ara"
+
+msgid "Search (exact text)…"
+msgstr "Ara (tam metin)…"
+
+msgid "Search Artist on Bandcamp"
+msgstr "Sanatçıyı Bandcamp'te Ara"
+
+msgid "Search Artist on RYM"
+msgstr "Sanatçıyı RYM'de Ara"
+
+msgid "Search Artist on Wikipedia"
+msgstr "Sanatçıyı Wikipedia'da Ara"
+
+msgid "Search Country Code"
+msgstr "Ülke Kodu Ara"
+
+msgid "Search GuitarParty"
+msgstr "GuitarParty'de Ara"
+
+msgid "Search Results"
+msgstr "Arama Sonuçları"
+
+msgid "Search TIDAL:"
+msgstr "TIDAL'da Ara:"
+
+msgid "Search Tag"
+msgstr "Etiket Ara"
+
+msgid "Search Title"
+msgstr "Başlık Ara"
+
+msgid "Search Track on Genius"
+msgstr "Parçayı Genius'ta Ara"
+
+msgid "Search countries…"
+msgstr "Ülke ara…"
+
+msgid "Search for Lyrics"
+msgstr "Şarkı Sözü Ara"
+
+msgid "Search lyrics for the selected track"
+msgstr "Seçili parça için şarkı sözü ara"
+
+msgid "Search settings"
+msgstr "Ayarlarda ara"
+
+msgid "Search stations or genres, filter by country, or start with our picks"
+msgstr "İstasyon veya tür arayın, ülkeye göre filtreleyin ya da seçtiklerimizle başlayın"
+
+msgid "Search stations or genres…"
+msgstr "İstasyon veya tür ara…"
+
+msgid "Search stopped early"
+msgstr "Arama erken durduruldu"
+
+msgid "Search text…"
+msgstr "Metin ara…"
+
+msgid "Search the library"
+msgstr "Kitaplıkta ara"
+
+msgid "Search unavailable"
+msgstr "Arama kullanılamıyor"
+
+msgid "Search within lyrics"
+msgstr "Şarkı sözlerinde ara"
+
+msgid "Searching MusicBrainz for cover art…"
+msgstr "Albüm kapağı için MusicBrainz aranıyor…"
+
+msgid "Searching TIDAL. Press Tab to search the library."
+msgstr "TIDAL aranıyor. Kitaplıkta aramak için Tab tuşuna basın."
+
+msgid "Searching fanart.tv for cover art…"
+msgstr "Albüm kapağı için fanart.tv aranıyor…"
+
+msgid "Searching for Chromecasts…"
+msgstr "Chromecast cihazları aranıyor…"
+
+msgid "Searching stations…"
+msgstr "İstasyonlar aranıyor…"
+
+msgid "Searching…"
+msgstr "Aranıyor…"
+
+msgid "Searching… {N} files"
+msgstr "Aranıyor… {N} dosya"
+
+msgid "Search…"
+msgstr "Ara…"
+
+msgid "See the log for details."
+msgstr "Ayrıntılar için günlüğe bakın."
+
+msgid "Seek"
+msgstr "Sar"
+
+msgid "Seek back / forward"
+msgstr "Geri / ileri sar"
+
+msgid "Seek/volume: BG"
+msgstr "İlerleme/ses: Arka plan"
+
+msgid "Seek/volume: fill"
+msgstr "İlerleme/ses: Dolgu"
+
+msgid "Select a source playlist"
+msgstr "Bir kaynak çalma listesi seçin"
+
+msgid "Select a tag to edit; add custom text by name."
+msgstr "Düzenlemek için bir etiket seçin; adıyla özel metin ekleyin."
+
+msgid "Select all"
+msgstr "Tümünü seç"
+
+msgid "Select an album to compare tags."
+msgstr "Etiketleri karşılaştırmak için bir albüm seçin."
+
+msgid "Select theme"
+msgstr "Tema seç"
+
+msgid "Self-hosted scrobble server."
+msgstr "Kendi barındırdığınız scrobble sunucusu."
+
+msgid "Send Edits to Server"
+msgstr "Düzenlemeleri Sunucuya Gönder"
+
+msgid "Send artist and album names to Apple to find art"
+msgstr "Kapak görseli bulmak için sanatçı ve albüm adlarını Apple'a gönder"
+
+msgid "Send artist and album names to Deezer to find art"
+msgstr "Kapak görseli bulmak için sanatçı ve albüm adlarını Deezer'a gönder"
+
+msgid "Send artist and album names to MusicBrainz and use art from Cover Art Archive"
+msgstr "Sanatçı ve albüm adlarını MusicBrainz'e gönder ve Cover Art Archive'dan kapak görseli kullan"
+
+msgid "Send them when the service is back, even after a restart."
+msgstr "Hizmet tekrar erişilebilir olduğunda, yeniden başlatmadan sonra bile gönder."
+
+msgid "Server URL"
+msgstr "Sunucu URL'si"
+
+msgid "Server address and API key."
+msgstr "Sunucu adresi ve API anahtarı."
+
+msgid "Server name"
+msgstr "Sunucu adı"
+
+msgid "Service"
+msgstr "Hizmet"
+
+msgid "Services"
+msgstr "Hizmetler"
+
+msgid "Set B Marker"
+msgstr "B İşaretleyicisini Ayarla"
+
+msgid "Set Use Persistent Time"
+msgstr "Kalıcı Süre Kullanımını Ayarla"
+
+msgid "Set as Downloads Playlist"
+msgstr "İndirilenler Çalma Listesi Olarak Ayarla"
+
+msgid "Set as Sync Playlist"
+msgstr "Eşitleme Çalma Listesi Olarak Ayarla"
+
+msgid "Set podcast mode"
+msgstr "Podcast modunu ayarla"
+
+msgid "Set up…"
+msgstr "Kur…"
+
+msgid "Settings"
+msgstr "Ayarlar"
+
+msgid "Share a layout by copying its .tlayout file"
+msgstr "Bir düzeni .tlayout dosyasını kopyalayarak paylaşın"
+
+msgid "Sharing"
+msgstr "Paylaşım"
+
+msgid "Shift + right-click"
+msgstr "Shift + sağ tık"
+
+msgid "Shift-drag a tab onto another"
+msgstr "Bir sekmeyi Shift tuşuyla diğerinin üzerine sürükle"
+
+msgid "Shift-drag the side-panel edge"
+msgstr "Yan panel kenarını Shift tuşuyla sürükle"
+
+msgid "Shortcuts reset to defaults. The old file is input.txt.bak"
+msgstr "Kısayollar varsayılanlara sıfırlandı. Eski dosya: input.txt.bak"
+
+msgid "Show / reveal:"
+msgstr "Göster / ortaya çıkar:"
+
+msgid "Show Album Art"
+msgstr "Albüm Kapağını Göster"
+
+msgid "Show Lyrics"
+msgstr "Şarkı Sözlerini Göster"
+
+msgid "Show Metadata Panel"
+msgstr "Üst Veri Panelini Göster"
+
+msgid "Show Showcase Visualiser"
+msgstr "Vitrin Görselleştiricisini Göster"
+
+msgid "Show Tabs"
+msgstr "Sekmeleri Göster"
+
+msgid "Show Titles"
+msgstr "Başlıkları Göster"
+
+msgid "Show Waveform"
+msgstr "Ses Dalgasını Göster"
+
+msgid "Show a button linking to Last.fm"
+msgstr "Last.fm bağlantısı düğmesini göster"
+
+msgid "Show a button linking to Tauon's website"
+msgstr "Tauon'un web sitesi bağlantısı düğmesini göster"
+
+msgid "Show bar"
+msgstr "Çubuğu göster"
+
+msgid "Show icon in system tray"
+msgstr "Sistem tepsisinde simge göster"
+
+msgid "Show in Gallery"
+msgstr "Galeride Göster"
+
+msgid "Show in Playlist"
+msgstr "Çalma Listesinde Göster"
+
+msgid "Show playing in titlebar"
+msgstr "Çalan parçayı başlık çubuğunda göster"
+
+msgid "Show release year"
+msgstr "Yayın yılını göster"
+
+msgid "Show the paused track or \"Idle\" instead of clearing after 30s"
+msgstr "30 sn sonra temizlemek yerine duraklatılan parçayı veya \"Boşta\" yazısını göster"
+
+msgid "Show the playing track"
+msgstr "Çalan parçayı göster"
+
+msgid "Show the previous track"
+msgstr "Önceki parçayı göster"
+
+msgid "Show this every time"
+msgstr "Bunu her seferinde göster"
+
+msgid "Show threshold marker"
+msgstr "Eşik işaretçisini göster"
+
+msgid "Show title text"
+msgstr "Başlık metnini göster"
+
+msgid "Show titles"
+msgstr "Başlıkları göster"
+
+msgid "Showcase + Lyrics"
+msgstr "Vitrin + Şarkı Sözleri"
+
+msgid "Showcase visualiser and wide mode"
+msgstr "Vitrin görselleştiricisi ve geniş mod"
+
+msgid "Shuffle"
+msgstr "Karıştır"
+
+msgid "Shuffle Lockdown"
+msgstr "Karıştırma Kilidi"
+
+msgid "Shuffle Lockdown Albums"
+msgstr "Karıştırma Kilidi: Albümler"
+
+msgid "Shuffle OFF"
+msgstr "Karıştırma KAPALI"
+
+msgid "Shuffle Off"
+msgstr "Karıştırma Kapalı"
+
+msgid "Shuffle On"
+msgstr "Karıştırma Açık"
+
+msgid "Shuffle Tracks"
+msgstr "Parçaları Karıştır"
+
+msgid "Shuffle albums"
+msgstr "Albümleri karıştır"
+
+msgid "Shuffle tracks"
+msgstr "Parçaları karıştır"
+
+msgid "Shuffled Albums"
+msgstr "Karışık Albümler"
+
+msgid "Shuffled Tracks"
+msgstr "Karışık Parçalar"
+
+msgid "Side panel"
+msgstr "Yan panel"
+
+msgid "Side panel art"
+msgstr "Yan panel kapak görseli"
+
+msgid "Side panel spectrum"
+msgstr "Yan panel spektrumu"
+
+msgid "Side panel, Right-click: Choose panel"
+msgstr "Yan panel, Sağ tık: Panel seç"
+
+msgid "Sign in to TIDAL."
+msgstr "TIDAL'a giriş yapın."
+
+msgid "Signal"
+msgstr "Sinyal"
+
+msgid "Signed in"
+msgstr "Giriş yapıldı"
+
+msgid "Signed in as"
+msgstr "Giriş yapan"
+
+msgid "Signed in."
+msgstr "Giriş yapıldı."
+
+msgid "Single click to play"
+msgstr "Çalmak için tek tıkla"
+
+msgid "Skin"
+msgstr "Kaplama"
+
+msgid "Skip bans in normal playback"
+msgstr "Normal çalmada engellenenleri atla"
+
+msgid "Skip bans in shuffle"
+msgstr "Karıştırmada engellenenleri atla"
+
+msgid "Skip duplicates"
+msgstr "Yinelenenleri atla"
+
+msgid "Skipping oversize zip file (>4GB)"
+msgstr "Çok büyük zip dosyası atlanıyor (>4GB)"
+
+msgid "Skips"
+msgstr "Atlamalar"
+
+msgid "Skips…"
+msgstr "Atlamalar…"
+
+msgid "Slate"
+msgstr "Arduvaz"
+
+msgid "Smart"
+msgstr "Akıllı"
+
+msgid "Smart Playlist…"
+msgstr "Akıllı Çalma Listesi…"
+
+msgid "Smart playlist"
+msgstr "Akıllı çalma listesi"
+
+msgid "Smooth Progress"
+msgstr "Akıcı İlerleme"
+
+msgid "Smooth scroll speed"
+msgstr "Akıcı kaydırma hızı"
+
+msgid "Smooth scrolling"
+msgstr "Akıcı kaydırma"
+
+msgid "Software rendering"
+msgstr "Yazılımsal işleme"
+
+msgid "Some albums could not be read from the server"
+msgstr "Bazı albümler sunucudan okunamadı"
+
+msgid "Some albums couldn't be loaded from TIDAL"
+msgstr "Bazı albümler TIDAL'dan yüklenemedi"
+
+msgid "Some codes could not run"
+msgstr "Bazı kodlar çalıştırılamadı"
+
+msgid "Some files may have been written."
+msgstr "Bazı dosyalar yazılmış olabilir."
+
+msgid "Some tracks could not be rescanned"
+msgstr "Bazı parçalar yeniden taranamadı"
+
+msgid "Something has gone horribly wrong!"
+msgstr "Bir şeyler çok fena ters gitti!"
+
+msgid "Something went wrong"
+msgstr "Bir şeyler ters gitti"
+
+msgid "Something went wrong checking that path"
+msgstr "Bu yol kontrol edilirken bir şeyler ters gitti"
+
+msgid "Something went wrong, sorry."
+msgstr "Bir şeyler ters gitti, üzgünüz."
+
+msgid "Song"
+msgstr "Şarkı"
+
+msgid "Song first"
+msgstr "Önce şarkı"
+
+msgid "Sorry about that."
+msgstr "Bu durum için üzgünüz."
+
+msgid "Sorry!"
+msgstr "Üzgünüz!"
+
+msgid "Sorry, this feature is unavailable with snap"
+msgstr "Üzgünüz, bu özellik snap sürümünde kullanılamıyor"
+
+msgid "Sort"
+msgstr "Sırala"
+
+msgid "Sort Alphabetically"
+msgstr "Alfabetik Sırala"
+
+msgid "Sort Track Numbers"
+msgstr "Parça Numaralarına Göre Sırala"
+
+msgid "Sort Year per Artist"
+msgstr "Sanatçıya Göre Yıl Sıralaması"
+
+msgid "Sort by Album Artist | Album A-Z"
+msgstr "Albüm Sanatçısı | Albüm A-Z'ye Göre Sırala"
+
+msgid "Sort by Artist | Album A-Z"
+msgstr "Sanatçı | Albüm A-Z'ye Göre Sırala"
+
+msgid "Sort by Filepath"
+msgstr "Dosya Yoluna Göre Sırala"
+
+msgid "Sort by Imported Folders"
+msgstr "İçe Aktarılan Klasörlere Göre Sırala"
+
+msgid "Sort by Imported Tracks"
+msgstr "İçe Aktarılan Parçalara Göre Sırala"
+
+msgid "Sort by Playtime"
+msgstr "Çalma Süresine Göre Sırala"
+
+msgid "Sort by Popularity"
+msgstr "Popülerliğe Göre Sırala"
+
+msgid "Sort by top played"
+msgstr "En çok çalınanlara göre sırala"
+
+msgid "Sort order"
+msgstr "Sıralama düzeni"
+
+msgid "Sort tracks on import"
+msgstr "İçe aktarırken parçaları sırala"
+
+msgid "Sort…"
+msgstr "Sırala…"
+
+msgid "Source"
+msgstr "Kaynak"
+
+msgid "Source code"
+msgstr "Kaynak kodu"
+
+msgid "Source playlist"
+msgstr "Kaynak çalma listesi"
+
+msgid "Sources"
+msgstr "Kaynaklar"
+
+msgid "Spacing"
+msgstr "Aralık"
+
+msgid "Spectrum Visualizer"
+msgstr "Spektrum Görselleştirici"
+
+msgid "Speed"
+msgstr "Hız"
+
+msgid "Split into Columns…"
+msgstr "Sütunlara Böl…"
+
+msgid "Split into Rows…"
+msgstr "Satırlara Böl…"
+
+msgid "Split into Tabs…"
+msgstr "Sekmelere Böl…"
+
+msgid "Split on bullet"
+msgstr "Madde işaretine göre böl"
+
+msgid "Split on middle dot"
+msgstr "Orta noktaya göre böl"
+
+msgid "Split on semicolon"
+msgstr "Noktalı virgüle göre böl"
+
+msgid "Splits single-value tags like \"A · B\""
+msgstr "\"A · B\" gibi tek değerli etiketleri böler"
+
+msgid "Splits single-value tags like \"A • B\""
+msgstr "\"A • B\" gibi tek değerli etiketleri böler"
+
+msgid "Splits single-value tags like \"A; B\""
+msgstr "\"A; B\" gibi tek değerli etiketleri böler"
+
+msgid "Square"
+msgstr "Kare"
+
+msgid "Square Large"
+msgstr "Büyük Kare"
+
+msgid "Square Max"
+msgstr "Maksimum Kare"
+
+msgid "Square Max: %d px"
+msgstr "Maksimum Kare: %d px"
+
+msgid "Stacks"
+msgstr "Yığınlar"
+
+msgid "Standard"
+msgstr "Standart"
+
+msgid "Standard view only"
+msgstr "Yalnızca standart görünüm"
+
+msgid "Star hints"
+msgstr "Yıldız ipuçları"
+
+msgid "Starline"
+msgstr "Yıldız Çizgisi"
+
+msgid "Start Sync"
+msgstr "Eşitlemeyi Başlat"
+
+msgid "Start Transcode and Sync"
+msgstr "Dönüştürme ve Eşitlemeyi Başlat"
+
+msgid "Start in tray"
+msgstr "Sistem tepsisinde başlat"
+
+msgid "Start of location 1 of {N} ({Nb} albums)"
+msgstr "Konum başlangıcı: 1 / {N} ({Nb} albüm)"
+
+msgid "Start of location {N} of {T} ({Nb} albums)"
+msgstr "Konum başlangıcı: {N} / {T} ({Nb} albüm)"
+
+msgid "Start the TIDAL login again"
+msgstr "TIDAL girişini yeniden başlat"
+
+msgid "Start the web server for remote playback."
+msgstr "Uzaktan çalma için web sunucusunu başlat."
+
+msgid "Start typing"
+msgstr "Yazmaya başlayın"
+
+msgid "Starting download…"
+msgstr "İndirme başlatılıyor…"
+
+msgid "Starting fingerprint scan…"
+msgstr "Parmak izi taraması başlatılıyor…"
+
+msgid "Startup only, watchdog isn't installed"
+msgstr "Yalnızca başlangıçta, watchdog kurulu değil"
+
+msgid "Station Browser"
+msgstr "İstasyon Tarayıcısı"
+
+msgid "Station image override"
+msgstr "İstasyon görselini geçersiz kıl"
+
+msgid "Station is already in: "
+msgstr "İstasyon zaten şurada: "
+
+msgid "Stats"
+msgstr "İstatistikler"
+
+msgid "Status"
+msgstr "Durum"
+
+msgid "Stop"
+msgstr "Durdur"
+
+msgid "Stop Cast"
+msgstr "Yayınlamayı Durdur"
+
+msgid "Stop after album"
+msgstr "Albümden sonra durdur"
+
+msgid "Stop after track"
+msgstr "Parçadan sonra durdur"
+
+msgid "Stop after track or album"
+msgstr "Parça veya albümden sonra durdur"
+
+msgid "Stop immediately"
+msgstr "Hemen durdur"
+
+msgid "Stop requesting lyrics AAAAAA."
+msgstr "Şarkı sözü istemeyi durdur AAAAAA."
+
+msgid "Stop the sync before exiting!"
+msgstr "Çıkmadan önce eşitlemeyi durdurun!"
+
+msgid "Stopped."
+msgstr "Durduruldu."
+
+msgid "Stopping friend loves scan…"
+msgstr "Arkadaş beğenileri taraması durduruluyor…"
+
+msgid "Stopping import…"
+msgstr "İçe aktarma durduruluyor…"
+
+msgid "Stopping loved tracks scan…"
+msgstr "Beğenilen parçalar taraması durduruluyor…"
+
+msgid "Stopping scrobble scan…"
+msgstr "Scrobble taraması durduruluyor…"
+
+msgid "Stopping tag scan…"
+msgstr "Etiket taraması durduruluyor…"
+
+msgid "Stopping transcode…"
+msgstr "Dönüştürme durduruluyor…"
+
+msgid "Stopping…"
+msgstr "Durduruluyor…"
+
+msgid "Straight to {device}"
+msgstr "Doğrudan {device} cihazına"
+
+msgid "Stream bitrate"
+msgstr "Akış bit hızı"
+
+msgid "Stream format"
+msgstr "Akış biçimi"
+
+msgid "Stream playlists from another Tauon instance."
+msgstr "Başka bir Tauon oturumundan çalma listesi akışı al."
+
+msgid "Subsonic Collection"
+msgstr "Subsonic Koleksiyonu"
+
+msgid "Subsonic favourite albums"
+msgstr "Subsonic favori albümleri"
+
+msgid "Subsonic favourite tracks"
+msgstr "Subsonic favori parçaları"
+
+msgid "Subsonic library"
+msgstr "Subsonic kitaplığı"
+
+msgid "Subsonic playlist"
+msgstr "Subsonic çalma listesi"
+
+msgid "Subsonic playlist…"
+msgstr "Subsonic çalma listesi…"
+
+msgid "Substitute"
+msgstr "Alternatif"
+
+msgid "Substitute Lyric Search"
+msgstr "Alternatif Şarkı Sözü Araması"
+
+msgid "Substitute Search…"
+msgstr "Alternatif Arama…"
+
+msgid "Subtitle"
+msgstr "Alt başlık"
+
+msgid "Switch playlist"
+msgstr "Çalma listesini değiştir"
+
+msgid "Switch playlists"
+msgstr "Çalma listelerini değiştir"
+
+msgid "Switch to Compact Panel"
+msgstr "Kompakt Panele Geç"
+
+msgid "Switch to Full Panel"
+msgstr "Tam Panele Geç"
+
+msgid "Sync aborted! Low disk space on target device"
+msgstr "Eşitleme iptal edildi! Hedef cihazda disk alanı yetersiz"
+
+msgid "Sync canceled"
+msgstr "Eşitleme iptal edildi"
+
+msgid "Sync completed"
+msgstr "Eşitleme tamamlandı"
+
+msgid "Sync failed"
+msgstr "Eşitleme başarısız"
+
+msgid "Sync finished with errors"
+msgstr "Eşitleme hatalarla tamamlandı"
+
+msgid "Sync to device"
+msgstr "Cihazla eşitle"
+
+msgid "Sync warning"
+msgstr "Eşitleme uyarısı"
+
+msgid "Sync with Server"
+msgstr "Sunucuyla Eşitle"
+
+msgid "Synced"
+msgstr "Eşitlendi"
+
+msgid "Synced lyrics"
+msgstr "Eşzamanlı şarkı sözleri"
+
+msgid "Synced lyrics saved in Tauon only"
+msgstr "Eşzamanlı şarkı sözleri yalnızca Tauon'a kaydedildi"
+
+msgid "Synced lyrics saved successfully"
+msgstr "Eşzamanlı şarkı sözleri başarıyla kaydedildi"
+
+msgid "Synced lyrics saved to tags"
+msgstr "Eşzamanlı şarkı sözleri etiketlere kaydedildi"
+
+msgid "Synced lyrics will save…"
+msgstr "Eşzamanlı şarkı sözleri kaydedilecek…"
+
+msgid "Syncing to device"
+msgstr "Cihazla eşitleniyor"
+
+msgid "System"
+msgstr "Sistem"
+
+msgid "System Error!"
+msgstr "Sistem Hatası!"
+
+msgid "T"
+msgstr "T"
+
+msgid "TIDAL login failed"
+msgstr "TIDAL girişi başarısız"
+
+msgid "TIME+"
+msgstr "ZAMAN+"
+
+msgid "TIME⇨"
+msgstr "ZAMAN⇨"
+
+msgid "TIME⏎"
+msgstr "ZAMAN⏎"
+
+msgid "TRACK"
+msgstr "PARÇA"
+
+msgid "Tab"
+msgstr "Sekme"
+
+msgid "Tab %d"
+msgstr "Sekme %d"
+
+msgid "Tab btn: BG active"
+msgstr "Sekme düğmesi: Aktif arka plan"
+
+msgid "Tab btn: text active"
+msgstr "Sekme düğmesi: Aktif metin"
+
+msgid "Tabs"
+msgstr "Sekmeler"
+
+msgid "Tabs and top-panel visualiser"
+msgstr "Sekmeler ve üst panel görselleştiricisi"
+
+msgid "Tag editor"
+msgstr "Etiket düzenleyici"
+
+msgid "Tags saved, but the library could not be refreshed"
+msgstr "Etiketler kaydedildi ancak kitaplık yenilenemedi"
+
+msgid "Take"
+msgstr "Al"
+
+msgid "Target bit-perfect"
+msgstr "Bit-perfect hedefle"
+
+msgid "Target folder"
+msgstr "Hedef klasör"
+
+msgid "Target folder could not be found"
+msgstr "Hedef klasör bulunamadı"
+
+msgid "Target folder or file"
+msgstr "Hedef klasör veya dosya"
+
+msgid "Tauon"
+msgstr "Tauon"
+
+msgid "Tauon SHUFFLE!"
+msgstr "Tauon KARIŞTIR!"
+
+msgid "Tauon Satellite playlist"
+msgstr "Tauon Satellite çalma listesi"
+
+msgid "Tauon website button"
+msgstr "Tauon web sitesi düğmesi"
+
+msgid "Teleport to timestamp"
+msgstr "Zaman damgasına atla"
+
+msgid "Tempo"
+msgstr "Tempo"
+
+msgid "Test connectivity"
+msgstr "Bağlantıyı sına"
+
+msgid "Text"
+msgstr "Metin"
+
+msgid "Text Size"
+msgstr "Metin Boyutu"
+
+msgid "Text btn: BG"
+msgstr "Metin düğmesi: Arka plan"
+
+msgid "Text btn: BG hover"
+msgstr "Metin düğmesi: Üzerinde arka plan"
+
+msgid "Text btn: text"
+msgstr "Metin düğmesi: Metin"
+
+msgid "Text btn: text hover"
+msgstr "Metin düğmesi: Üzerinde metin"
+
+msgid "Text value"
+msgstr "Metin değeri"
+
+msgid "That is not a valid token."
+msgstr "Bu geçerli bir belirteç değil."
+
+msgid "That isn't the redirect URL"
+msgstr "Bu yönlendirme URL'si değil"
+
+msgid "That path doesn't exist"
+msgstr "Bu yol mevcut değil"
+
+msgid "The .lrc file could not be deleted."
+msgstr ".lrc dosyası silinemedi."
+
+msgid "The .lrc file was kept because \"Save Synced to .lrc\" is off."
+msgstr "\"Eşzamanlıyı .lrc olarak kaydet\" kapalı olduğu için .lrc dosyası korundu."
+
+msgid "The .txt file could not be deleted."
+msgstr ".txt dosyası silinemedi."
+
+msgid "The .txt file was kept because \"Auto save lyrics to tags\" is off."
+msgstr "\"Şarkı sözlerini etiketlere otomatik kaydet\" kapalı olduğu için .txt dosyası korundu."
+
+msgid "The .txt file was kept because \"Save lyrics edits to tags\" is off."
+msgstr "\"Şarkı sözü düzenlemelerini etiketlere kaydet\" kapalı olduğu için .txt dosyası korundu."
+
+msgid "The Maloja server returned an error."
+msgstr "Maloja sunucusu bir hata döndürdü."
+
+msgid "The Subsonic server reported an error"
+msgstr "Subsonic sunucusu bir hata bildirdi"
+
+msgid "The archive is encrypted. You'll need to extract it manually with the password."
+msgstr "Arşiv şifreli. Parolayı kullanarak elle çıkarmanız gerekir."
+
+msgid "The connection may have dropped. Press play to try again."
+msgstr "Bağlantı kesilmiş olabilir. Yeniden denemek için çal tuşuna basın."
+
+msgid "The connection to the server was lost."
+msgstr "Sunucuyla bağlantı kesildi."
+
+msgid "The current view isn't a layout that can be set as default"
+msgstr "Geçerli görünüm varsayılan olarak ayarlanabilecek bir düzen değil"
+
+msgid "The destination and source folders are the same."
+msgstr "Hedef ve kaynak klasörler aynı."
+
+msgid "The destination folder does not exist."
+msgstr "Hedef klasör mevcut değil."
+
+msgid "The directory does not appear to exist"
+msgstr "Dizin mevcut değil gibi görünüyor"
+
+msgid "The folder already has that name."
+msgstr "Klasör zaten bu ada sahip."
+
+msgid "The folder copy has failed!"
+msgstr "Klasör kopyalama başarısız oldu!"
+
+msgid "The following file is missing:"
+msgstr "Şu dosya eksik:"
+
+msgid "The generated name is too short"
+msgstr "Oluşturulan ad çok kısa"
+
+msgid "The link does not appear to refer to an image file."
+msgstr "Bağlantı bir görsel dosyasına işaret etmiyor gibi görünüyor."
+
+msgid "The playlist changed, nothing was deleted"
+msgstr "Çalma listesi değişti, hiçbir şey silinmedi"
+
+msgid "The server could not transcode this track"
+msgstr "Sunucu bu parçayı dönüştüremedi"
+
+msgid "The server couldn't find it (404)."
+msgstr "Sunucu bulamadı (404)."
+
+msgid "The server had a problem ({code})."
+msgstr "Sunucuda bir sorun oluştu ({code})."
+
+msgid "The server is limiting requests. Try again shortly."
+msgstr "Sunucu istekleri sınırlandırıyor. Kısa süre sonra yeniden deneyin."
+
+msgid "The server no longer has this file."
+msgstr "Bu dosya artık sunucuda bulunmuyor."
+
+msgid "The server refused the connection. Is it running?"
+msgstr "Sunucu bağlantıyı reddetti. Çalışıyor mu?"
+
+msgid "The server refused the login. Check the username and password."
+msgstr "Sunucu girişi reddetti. Kullanıcı adını ve parolayı kontrol edin."
+
+msgid "The server refused the request (403)."
+msgstr "Sunucu isteği reddetti (403)."
+
+msgid "The server returned an error ({code})."
+msgstr "Sunucu bir hata döndürdü ({code})."
+
+msgid "The server returned an error."
+msgstr "Sunucu bir hata döndürdü."
+
+msgid "The server sent a reply that couldn't be read."
+msgstr "Sunucu okunamayan bir yanıt gönderdi."
+
+msgid "The server took too long to respond."
+msgstr "Sunucunun yanıt vermesi çok uzun sürdü."
+
+msgid "The source directory is missing!"
+msgstr "Kaynak dizin eksik!"
+
+msgid "The source folder does not exist."
+msgstr "Kaynak klasör mevcut değil."
+
+msgid "The station stopped streaming"
+msgstr "İstasyon yayını durdurdu"
+
+msgid "The tab switcher owns the border"
+msgstr "Kenarlık sekme değiştiriciye ait"
+
+msgid "The target and source are the same."
+msgstr "Hedef ve kaynak aynı."
+
+msgid "The target directory is missing!"
+msgstr "Hedef dizin eksik!"
+
+msgid "The target may be lost on reboot without necessary Flatpak permissions."
+msgstr "Gerekli Flatpak izinleri olmadan yeniden başlatmada hedef kaybolabilir."
+
+msgid "The track needs to have an artist name."
+msgstr "Parçanın bir sanatçı adı olması gerekiyor."
+
+msgid "The transcode was canceled before completion."
+msgstr "Dönüştürme tamamlanmadan iptal edildi."
+
+msgid "The uploads below send your album art to third-party file hosts. Turn them on at your own discretion."
+msgstr "Aşağıdaki yüklemeler albüm kapağınızı üçüncü taraf dosya barındırma servislerine gönderir. Kendi takdirinize bağlı olarak etkinleştirin."
+
+msgid "Theme"
+msgstr "Tema"
+
+msgid "Theme title"
+msgstr "Tema başlığı"
+
+msgid "Theme title cannot be empty"
+msgstr "Tema başlığı boş olamaz"
+
+msgid "Then"
+msgstr "Ardından"
+
+msgid "There are no lyric sources enabled."
+msgstr "Etkin şarkı sözü kaynağı yok."
+
+msgid "There are no more steps to undo."
+msgstr "Geri alınacak başka adım yok."
+
+msgid "There are no tracks in this playlist. Nothing to export"
+msgstr "Bu çalma listesinde parça yok. Dışa aktarılacak bir şey yok"
+
+msgid "There is no colour in the clipboard"
+msgstr "Panoda renk yok"
+
+msgid "There is no text in the clipboard"
+msgstr "Panoda metin yok"
+
+msgid "There was an error generating the chart"
+msgstr "Grafik oluşturulurken bir hata oluştu"
+
+msgid "There was an error getting friends loves"
+msgstr "Arkadaşların beğendiği parçalar alınırken bir hata oluştu"
+
+msgid "There was an error parsing the data"
+msgstr "Veri ayrıştırılırken bir hata oluştu"
+
+msgid "There was an error reaching the Maloja server"
+msgstr "Maloja sunucusuna ulaşılırken bir hata oluştu"
+
+msgid "There was an error submitting data to ListenBrainz"
+msgstr "ListenBrainz'e veri gönderilirken bir hata oluştu"
+
+msgid "There was an error submitting data to Maloja server"
+msgstr "Maloja sunucusuna veri gönderilirken bir hata oluştu"
+
+msgid "There was an error with the Maloja server"
+msgstr "Maloja sunucusunda bir hata oluştu"
+
+msgid "There was an error, try re-log in"
+msgstr "Bir hata oluştu, yeniden giriş yapmayı deneyin"
+
+msgid "These files have different album names. Analyse them as one album?"
+msgstr "Bu dosyaların farklı albüm adları var. Tek bir albüm olarak analiz edilsin mi?"
+
+msgid "They encourage you to contribute at {link}"
+msgstr "{link} adresinden katkıda bulunmanızı teşvik ediyorlar"
+
+msgid "They will not be sent."
+msgstr "Gönderilmeyecekler."
+
+msgid "Thick"
+msgstr "Kalın"
+
+msgid "Thin"
+msgstr "İnce"
+
+msgid "This CUE track shares its file with other tracks"
+msgstr "Bu CUE parçası dosyasını diğer parçalarla paylaşıyor"
+
+msgid "This action would add a duplicate track."
+msgstr "Bu işlem yinelenen bir parça ekleyecek."
+
+msgid "This action would add {N} duplicate tracks."
+msgstr "Bu işlem {N} yinelenen parça ekleyecek."
+
+msgid "This can't be undone."
+msgstr "Bu işlem geri alınamaz."
+
+msgid "This device does not accept direct DSD"
+msgstr "Bu aygıt doğrudan DSD kabul etmiyor"
+
+msgid "This device has no native DSD input."
+msgstr "Bu aygıtın yerel DSD girişi yok."
+
+msgid "This doesn't seem to be working :("
+msgstr "Bu pek çalışmıyor gibi görünüyor :("
+
+msgid "This feature requires FFmpeg. Should I download it for you? (~100 MB)"
+msgstr "Bu özellik FFmpeg gerektirir. Sizin için indirilsin mi? (~100 MB)"
+
+msgid "This folder doesn't exist."
+msgstr "Bu klasör mevcut değil."
+
+msgid "This folder path seems short, I don't wanna try delete that"
+msgstr "Bu klasör yolu çok kısa görünüyor, silmeyi denemek istemiyorum"
+
+msgid "This folder path seems short, I don't wanna try rename that"
+msgstr "Bu klasör yolu çok kısa görünüyor, yeniden adlandırmayı denemek istemiyorum"
+
+msgid "This function can only move one folder at a time."
+msgstr "Bu işlev aynı anda yalnızca bir klasör taşıyabilir."
+
+msgid "This generator has several stages, so it's shown as one list."
+msgstr "Bu oluşturucunun birkaç aşaması olduğundan tek bir liste olarak gösteriliyor."
+
+msgid "This includes the conversion of a lossy codec to a lossless one!"
+msgstr "Bu, kayıplı bir kodekin kayıpsız bir kodeke dönüştürülmesini de içerir!"
+
+msgid "This layout has no playback panel"
+msgstr "Bu düzende çalma paneli yok"
+
+msgid "This menu entry appears after selecting 'copy'. See manual (github wiki) for more info."
+msgstr "Bu menü öğesi 'kopyala' seçildikten sonra görünür. Daha fazla bilgi için kılavuza (github wiki) bakın."
+
+msgid "This playlist"
+msgstr "Bu çalma listesi"
+
+msgid "This playlist has no generator"
+msgstr "Bu çalma listesinin oluşturucusu yok"
+
+msgid "This playlist was deleted on {service}"
+msgstr "Bu çalma listesi {service} üzerinde silindi"
+
+msgid "This program comes with absolutely no warranty."
+msgstr "Bu program hiçbir garanti olmadan sunulmaktadır."
+
+msgid "This removes them from Tauon's database. Ratings saved in your music files are not changed."
+msgstr "Bu işlem onları Tauon veritabanından kaldırır. Müzik dosyalarınıza kaydedilen puanlar değiştirilmez."
+
+msgid "This service view is not available right now."
+msgstr "Bu servis görünümü şu anda kullanılamıyor."
+
+msgid "This station can't be recorded"
+msgstr "Bu istasyon kaydedilemiyor"
+
+msgid "This tab is removed"
+msgstr "Bu sekme kaldırıldı"
+
+msgid "This tag has a structured value; edit it as a whole."
+msgstr "Bu etiket yapılandırılmış bir değere sahip; bir bütün olarak düzenleyin."
+
+msgid "This tag stores one value; use a distinct description or language for another entry."
+msgstr "Bu etiket tek bir değer saklar; başka bir giriş için farklı bir açıklama veya dil kullanın."
+
+msgid "This track is a networked track."
+msgstr "Bu parça bir ağ parçasıdır."
+
+msgid "This will erase any embedded image in {N} files. Are you sure?"
+msgstr "Bu işlem {N} dosyadaki tüm gömülü görselleri silecek. Emin misiniz?"
+
+msgid "This will mark all tracks in local database as unloved!"
+msgstr "Bu işlem yerel veritabanındaki tüm parçaları beğenilmemiş olarak işaretleyecek!"
+
+msgid "This will overwrite local love state when it differs from last.fm."
+msgstr "Bu işlem, Last.fm ile farklılık gösterdiğinde yerel beğenme durumunun üzerine yazacaktır."
+
+msgid "Through a filter"
+msgstr "Bir filtre üzerinden"
+
+msgid "Through {name}"
+msgstr "{name} üzerinden"
+
+msgid "Thumbnail size"
+msgstr "Küçük resim boyutu"
+
+msgid "Tidal albums"
+msgstr "TIDAL albümleri"
+
+msgid "Tidal artist"
+msgstr "TIDAL sanatçısı"
+
+msgid "Tidal artist…"
+msgstr "TIDAL sanatçısı…"
+
+msgid "Tidal favourite albums"
+msgstr "TIDAL favori albümleri"
+
+msgid "Tidal favourite tracks"
+msgstr "TIDAL favori parçaları"
+
+msgid "Tidal mix"
+msgstr "TIDAL mix"
+
+msgid "Tidal mix…"
+msgstr "TIDAL mix…"
+
+msgid "Tidal playlist"
+msgstr "TIDAL çalma listesi"
+
+msgid "Tidal playlist…"
+msgstr "TIDAL çalma listesi…"
+
+msgid "Tidal tracks"
+msgstr "TIDAL parçaları"
+
+msgid "Tidalapi package not loaded"
+msgstr "Tidalapi paketi yüklenmedi"
+
+msgid "Time"
+msgstr "Süre"
+
+msgid "Time cursor"
+msgstr "Zaman imleci"
+
+msgid "Timestamp unknown"
+msgstr "Zaman damgası bilinmiyor"
+
+msgid "Timestamps"
+msgstr "Zaman damgaları"
+
+msgid "Tip: You can also toggle this from a right-click context menu"
+msgstr "İpucu: Bunu sağ tık içerik menüsünden de açıp kapatabilirsiniz"
+
+msgid "Tip: You can press F9 to view the output folder."
+msgstr "İpucu: Çıktı klasörünü görüntülemek için F9 tuşuna basabilirsiniz."
+
+msgid "Title"
+msgstr "Başlık"
+
+msgid "To exit this mode, click \"Disengage\" from main MENU"
+msgstr "Bu moddan çıkmak için ana MENÜ'den \"Devre Dışı Bırak\"a tıklayın"
+
+msgid "Toggle Console"
+msgstr "Konsolu Aç/Kapat"
+
+msgid "Toggle Filter"
+msgstr "Filtreyi Aç/Kapat"
+
+msgid "Toggle Grouping"
+msgstr "Gruplamayı Aç/Kapat"
+
+msgid "Toggle Thumbnails"
+msgstr "Küçük Resimleri Aç/Kapat"
+
+msgid "Toggle album headings"
+msgstr "Albüm başlıklarını aç/kapat"
+
+msgid "Toggle art panel"
+msgstr "Kapak panelini aç/kapat"
+
+msgid "Toggle art position"
+msgstr "Kapak konumunu değiştir"
+
+msgid "Toggle repeat"
+msgstr "Tekrarlamayı aç/kapat"
+
+msgid "Toggle shuffle"
+msgstr "Karıştırmayı aç/kapat"
+
+msgid "Token saved"
+msgstr "Belirteç kaydedildi"
+
+msgid "Token saved."
+msgstr "Belirteç kaydedildi."
+
+msgid "Token-based scrobbling."
+msgstr "Belirteç tabanlı scrobbling."
+
+msgid "Tools"
+msgstr "Araçlar"
+
+msgid "Top"
+msgstr "Üst"
+
+msgid "Top Albums"
+msgstr "En İyi Albümler"
+
+msgid "Top Artists"
+msgstr "En İyi Sanatçılar"
+
+msgid "Top Genres"
+msgstr "En İyi Türler"
+
+msgid "Top Played Albums"
+msgstr "En Çok Çalınan Albümler"
+
+msgid "Top Played Tracks"
+msgstr "En Çok Çalınan Parçalar"
+
+msgid "Top Rated Albums"
+msgstr "En Yüksek Puanlı Albümler"
+
+msgid "Top Rated Tracks"
+msgstr "En Yüksek Puanlı Parçalar"
+
+msgid "Top panel BG"
+msgstr "Üst panel arka planı"
+
+msgid "Top panel › Layout button"
+msgstr "Üst panel › Düzen düğmesi"
+
+msgid "Top panel › Side panel button"
+msgstr "Üst panel › Yan panel düğmesi"
+
+msgid "Top rated albums"
+msgstr "En yüksek puanlı albümler"
+
+msgid "Total local size:"
+msgstr "Toplam yerel boyut:"
+
+msgid "Total playtime"
+msgstr "Toplam çalma süresi"
+
+msgid "Total playtime:"
+msgstr "Toplam çalma süresi:"
+
+msgid "Total time…"
+msgstr "Toplam süre…"
+
+msgid "Track"
+msgstr "Parça"
+
+msgid "Track Info…"
+msgstr "Parça Bilgisi…"
+
+msgid "Track Number"
+msgstr "Parça Numarası"
+
+msgid "Track ReplayGain measured for 1 file; review, then Write tags to save."
+msgstr "1 dosya için parça ReplayGain değeri ölçüldü; gözden geçirin, ardından kaydetmek için etiketleri yazın."
+
+msgid "Track ReplayGain measured for {N} files; review, then Write tags to save."
+msgstr "{N} dosya için parça ReplayGain değeri ölçüldü; gözden geçirin, ardından kaydetmek için etiketleri yazın."
+
+msgid "Track already has lyrics"
+msgstr "Parçada zaten şarkı sözü var"
+
+msgid "Track gain"
+msgstr "Parça ses kazancı"
+
+msgid "Track gain only"
+msgstr "Yalnızca parça ses kazancı"
+
+msgid "Track info"
+msgstr "Parça bilgisi"
+
+msgid "Track menu search links"
+msgstr "Parça menüsü arama bağlantıları"
+
+msgid "Track not found on GuitarParty"
+msgstr "Parça GuitarParty'de bulunamadı"
+
+msgid "Track number"
+msgstr "Parça numarası"
+
+msgid "Track number / total"
+msgstr "Parça numarası / toplam"
+
+msgid "Track rating"
+msgstr "Parça puanı"
+
+msgid "Track ratings"
+msgstr "Parça puanları"
+
+msgid "Track ratings cleared"
+msgstr "Parça puanları temizlendi"
+
+msgid "Track rows"
+msgstr "Parça satırları"
+
+msgid "Track title"
+msgstr "Parça başlığı"
+
+msgid "Track types:"
+msgstr "Parça türleri:"
+
+msgid "Track: Details"
+msgstr "Parça: Ayrıntılar"
+
+msgid "Track: Titles"
+msgstr "Parça: Başlıklar"
+
+msgid "Track: Titles (Centred)"
+msgstr "Parça: Başlıklar (Ortalı)"
+
+msgid "Tracklist"
+msgstr "Parça Listesi"
+
+msgid "Tracklist columns, font size and row height"
+msgstr "Parça listesi sütunları, yazı tipi boyutu ve satır yüksekliği"
+
+msgid "Tracks"
+msgstr "Parçalar"
+
+msgid "Tracks & playlists"
+msgstr "Parçalar ve çalma listeleri"
+
+msgid "Tracks + Art"
+msgstr "Parçalar + Kapak"
+
+msgid "Tracks + Art (Reversed)"
+msgstr "Parçalar + Kapak (Ters)"
+
+msgid "Tracks + Gallery"
+msgstr "Parçalar + Galeri"
+
+msgid "Tracks in playlist:"
+msgstr "Çalma listesindeki parçalar:"
+
+msgid "Tracks only"
+msgstr "Yalnızca parçalar"
+
+msgid "Tracks will be saved to \"Saved Radio Tracks\" playlist."
+msgstr "Parçalar \"Kaydedilen Radyo Parçaları\" çalma listesine kaydedilecek."
+
+msgid "Tracks will now be recorded."
+msgstr "Parçalar artık kaydedilecek."
+
+msgid "Tracks will now be recorded. Restart any playback for change to take effect."
+msgstr "Parçalar artık kaydedilecek. Değişikliğin geçerli olması için çalmayı yeniden başlatın."
+
+msgid "Tracks with lyrics"
+msgstr "Şarkı sözlü parçalar"
+
+msgid "Transcode"
+msgstr "Dönüştür"
+
+msgid "Transcode All"
+msgstr "Tümünü Dönüştür"
+
+msgid "Transcode Folder"
+msgstr "Klasörü Dönüştür"
+
+msgid "Transcode Single"
+msgstr "Tek Parça Dönüştür"
+
+msgid "Transcode failed."
+msgstr "Dönüştürme başarısız oldu."
+
+msgid "Transcode files"
+msgstr "Dosyaları dönüştür"
+
+msgid "Transcode skipped. The output folder contains source audio."
+msgstr "Dönüştürme atlandı. Çıktı klasörü kaynak ses dosyaları içeriyor."
+
+msgid "Transcoding"
+msgstr "Dönüştürme"
+
+msgid "Transcoding this network track type is not possible"
+msgstr "Bu ağ parçası türünü dönüştürmek mümkün değil"
+
+msgid "Transcoding tracks from network locations is not supported"
+msgstr "Ağ konumlarındaki parçaların dönüştürülmesi desteklenmiyor"
+
+msgid "Transcoding…"
+msgstr "Dönüştürülüyor…"
+
+msgid "Transfer play counts"
+msgstr "Çalma sayılarını aktar"
+
+msgid "Trash"
+msgstr "Çöp Kutusu"
+
+msgid "Trash archive after extraction"
+msgstr "Çıkardıktan sonra arşivi çöpe taşı"
+
+msgid "Tray"
+msgstr "Sistem Tepsisi"
+
+msgid "Trusted networks only: port 7814 is not hardened."
+msgstr "Yalnızca güvenilir ağlar için: 7814 numaralı bağlantı noktası güçlendirilmemiştir."
+
+msgid "Try \"fade\", \"scale\" or \"scrobble\"."
+msgstr "\"fade\", \"scale\" veya \"scrobble\" aramayı deneyin."
+
+msgid "Try a broader search or remove the country filter"
+msgstr "Daha geniş bir arama deneyin veya ülke filtresini kaldırın"
+
+msgid "Try again while holding shift to force delete."
+msgstr "Zorla silmek için Shift tuşunu basılı tutarak yeniden deneyin."
+
+msgid "Try checking login credentials and that the server is accessible."
+msgstr "Giriş bilgilerinizi ve sunucunun erişilebilir olduğunu kontrol etmeyi deneyin."
+
+msgid "Try logging in again."
+msgstr "Yeniden giriş yapmayı deneyin."
+
+msgid "Try setting Stream format to Original in this server's settings."
+msgstr "Bu sunucunun ayarlarında Akış biçimini Orijinal olarak ayarlamayı deneyin."
+
+msgid "Turn one on in Settings › Library › Lyrics."
+msgstr "Ayarlar › Kitaplık › Şarkı Sözleri bölümünden birini etkinleştirin."
+
+msgid "Two-factor authentication required"
+msgstr "İki faktörlü kimlik doğrulama gerekli"
+
+msgid "Two-factor code"
+msgstr "İki faktörlü kod"
+
+msgid "UNALTERED"
+msgstr "DEĞİŞTİRİLMEMİŞ"
+
+msgid "UP / DOWN to navigate. SHIFT + RETURN for new playlist."
+msgstr "Gezinmek için YUKARI / AŞAĞI. Yeni çalma listesi için SHIFT + ENTER."
+
+msgid "Un-Ban Folder"
+msgstr "Klasör Engelini Kaldır"
+
+msgid "Un-Ban Track"
+msgstr "Parça Engelini Kaldır"
+
+msgid "Un-Ban Tracks"
+msgstr "Parçaların Engelini Kaldır"
+
+msgid "Un-Love Track"
+msgstr "Parça Beğenisini Kaldır"
+
+msgid "Un-Love Tracks"
+msgstr "Parçaların Beğenisini Kaldır"
+
+msgid "Un-Loved track"
+msgstr "Beğenisi kaldırılan parça"
+
+msgid "Un-mark Playlist as Private"
+msgstr "Çalma Listesinin Gizli İşaretini Kaldır"
+
+msgid "Un-mark as Private"
+msgstr "Gizli İşaretini Kaldır"
+
+msgid "Un-set Use Persistent Time"
+msgstr "Kalıcı Süre Kullanımını Kaldır"
+
+msgid "Un-set as Downloads Playlist"
+msgstr "İndirilenler Çalma Listesi Ayarını Kaldır"
+
+msgid "Un-set as Sync Playlist"
+msgstr "Eşitleme Çalma Listesi Ayarını Kaldır"
+
+msgid "Unable to cast this audio format"
+msgstr "Bu ses biçimi yayınlanamıyor"
+
+msgid "Unable to comply."
+msgstr "İşlem gerçekleştirilemiyor."
+
+msgid "Unable to convert audio for Chromecast"
+msgstr "Chromecast için ses dönüştürülemiyor"
+
+msgid "Undo"
+msgstr "Geri Al"
+
+msgid "Unexpected lookup failure; check the application log."
+msgstr "Beklenmeyen arama hatası; uygulama günlüğünü kontrol edin."
+
+msgid "Unknown"
+msgstr "Bilinmeyen"
+
+msgid "Unknown Album"
+msgstr "Bilinmeyen Albüm"
+
+msgid "Unknown Artist"
+msgstr "Bilinmeyen Sanatçı"
+
+msgid "Unknown Track"
+msgstr "Bilinmeyen Parça"
+
+msgid "Unknown code"
+msgstr "Bilinmeyen kod"
+
+msgid "Unknown code: {C}"
+msgstr "Bilinmeyen kod: {C}"
+
+msgid "Unknown error."
+msgstr "Bilinmeyen hata."
+
+msgid "Unknown exception trying to parse playlist"
+msgstr "Çalma listesi ayrıştırılmaya çalışılırken bilinmeyen hata"
+
+msgid "Unlock"
+msgstr "Kilidi Aç"
+
+msgid "Unlock Horizontal"
+msgstr "Yatay Kilidi Aç"
+
+msgid "Unlock Panel"
+msgstr "Panel Kilidini Aç"
+
+msgid "Unlock Vertical"
+msgstr "Dikey Kilidi Aç"
+
+msgid "Unmatched"
+msgstr "Eşleşmeyen"
+
+msgid "Unpin"
+msgstr "Sabitlemeyi Kaldır"
+
+msgid "Unpin from Top Panel"
+msgstr "Üst Panelden Sabitlemeyi Kaldır"
+
+msgid "Unplayed"
+msgstr "Çalınmamış"
+
+msgid "Unrated"
+msgstr "Puanlanmamış"
+
+msgid "Unrated tracks take the rating saved in their file."
+msgstr "Puanlanmamış parçalar dosyalarında kayıtlı puanı kullanır."
+
+msgid "Unsaved changes!"
+msgstr "Kaydedilmemiş değişiklikler var!"
+
+msgid "Unset Default Layout"
+msgstr "Varsayılan Düzen Ayarını Kaldır"
+
+msgid "Unsupported Widget"
+msgstr "Desteklenmeyen Bileşen"
+
+msgid "Unsupported widget: %s"
+msgstr "Desteklenmeyen bileşen: %s"
+
+msgid "Unsynced"
+msgstr "Eşzamanlı Olmayan"
+
+msgid "Unsynced lyrics"
+msgstr "Eşzamanlı olmayan şarkı sözleri"
+
+msgid "Unsynced lyrics saved in Tauon only"
+msgstr "Eşzamanlı olmayan şarkı sözleri yalnızca Tauon'a kaydedildi"
+
+msgid "Unsynced lyrics saved successfully"
+msgstr "Eşzamanlı olmayan şarkı sözleri başarıyla kaydedildi"
+
+msgid "Untitled"
+msgstr "Adsız"
+
+msgid "Up Next:"
+msgstr "Sıradaki:"
+
+msgid "Updated {count} playlists"
+msgstr "{count} çalma listesi güncellendi"
+
+msgid "Updating JELLYFIN library…"
+msgstr "JELLYFIN kitaplığı güncelleniyor…"
+
+msgid "Updating PLEX library…"
+msgstr "PLEX kitaplığı güncelleniyor…"
+
+msgid "Updating Subsonic library…"
+msgstr "Subsonic kitaplığı güncelleniyor…"
+
+msgid "Updating TIDAL library…"
+msgstr "TIDAL kitaplığı güncelleniyor…"
+
+msgid "Upgrade ID3 tags to v2.4"
+msgstr "ID3 etiketlerini v2.4 sürümüne yükselt"
+
+msgid "Upload"
+msgstr "Yükle"
+
+msgid "Upload To LRCLIB"
+msgstr "LRCLIB'e Yükle"
+
+msgid "Upload lyrics for {artist} - {title}?"
+msgstr "{artist} - {title} için şarkı sözleri yüklensin mi?"
+
+msgid "Upload to Server"
+msgstr "Sunucuya Yükle"
+
+msgid "Upload to atm.rip"
+msgstr "atm.rip'e yükle"
+
+msgid "Upload to catbox.moe"
+msgstr "catbox.moe'ye yükle"
+
+msgid "Upload to {service}"
+msgstr "{service} servisine yükle"
+
+msgid "Uploaded a copy to {service}"
+msgstr "{service} servisine bir kopya yüklendi"
+
+msgid "Uploaded to {service}"
+msgstr "{service} servisine yüklendi"
+
+msgid "Uploading lyrics to LRCLIB…"
+msgstr "Şarkı sözleri LRCLIB'e yükleniyor…"
+
+msgid "Use Centered Style"
+msgstr "Ortalı Stili Kullan"
+
+msgid "Use Current Layout as Default"
+msgstr "Geçerli Düzeni Varsayılan Olarak Kullan"
+
+msgid "Use Login, finish the browser step, then click Done."
+msgstr "Giriş Yap seçeneğini kullanın, tarayıcı adımını tamamlayın ve ardından Bitti'ye tıklayın."
+
+msgid "Use fanart.tv for artist images and manual cover art lookup."
+msgstr "Sanatçı görselleri ve elle kapak görseli araması için fanart.tv kullan."
+
+msgid "Use padding"
+msgstr "İç boşluk kullan"
+
+msgid "Use persistent network cache"
+msgstr "Kalıcı ağ önbelleği kullan"
+
+msgid "Use plain text authentication"
+msgstr "Düz metin kimlik doğrulaması kullan"
+
+msgid "Use relative paths"
+msgstr "Göreli yollar kullan"
+
+msgid "Use this album"
+msgstr "Bu albümü kullan"
+
+msgid "User has no loved tracks."
+msgstr "Kullanıcının beğendiği parça yok."
+
+msgid "Username"
+msgstr "Kullanıcı Adı"
+
+msgid "Username / Email"
+msgstr "Kullanıcı Adı / E-posta"
+
+msgid "Using the default ListenBrainz endpoint."
+msgstr "Varsayılan ListenBrainz uç noktası kullanılıyor."
+
+msgid "Vacuum Playtimes"
+msgstr "Çalma Sürelerini Sıkıştır"
+
+msgid "Value / type"
+msgstr "Değer / tür"
+
+msgid "Various Artists"
+msgstr "Çeşitli Sanatçılar"
+
+msgid "Verifying download…"
+msgstr "İndirme doğrulanıyor…"
+
+msgid "View"
+msgstr "Görünüm"
+
+msgid "View…"
+msgstr "Görüntüle…"
+
+msgid "Vinyl"
+msgstr "Plak"
+
+msgid "Visit Current Backup"
+msgstr "Geçerli Yedeğe Git"
+
+msgid "Visit Website"
+msgstr "Web Sitesini Ziyaret Et"
+
+msgid "Visualiser requires the Phazor backend"
+msgstr "Görselleştirici Phazor arka ucunu gerektirir"
+
+msgid "Visualiser: Bars"
+msgstr "Görselleştirici: Çubuklar"
+
+msgid "Visualiser: Glass Spectrum"
+msgstr "Görselleştirici: Cam Spektrum"
+
+msgid "Visualiser: Milkdrop"
+msgstr "Görselleştirici: MilkDrop"
+
+msgid "Visualiser: Spectrogram"
+msgstr "Görselleştirici: Spektrogram"
+
+msgid "Volume down / up"
+msgstr "Sesi azalt / artır"
+
+msgid "Volume {percent}%"
+msgstr "Ses %{percent}"
+
+msgid "Wait for DAC resynchronization."
+msgstr "DAC yeniden eşitlemesini bekle."
+
+msgid "Wait for entire file"
+msgstr "Tüm dosyayı bekle"
+
+msgid "Wait for the music import to finish"
+msgstr "Müzik içe aktarımının bitmesini bekleyin"
+
+msgid "Waiting for Discord rate limit…"
+msgstr "Discord istek sınırı bekleniyor…"
+
+msgid "Waiting for FFmpeg to report the source"
+msgstr "FFmpeg'in kaynağı bildirmesi bekleniyor"
+
+msgid "Waiting for redirect."
+msgstr "Yönlendirme bekleniyor."
+
+msgid "Waiting for track information…"
+msgstr "Parça bilgileri bekleniyor…"
+
+msgid "Warning! Using this function moves physical folders."
+msgstr "Uyarı! Bu işlev fiziksel klasörleri taşır."
+
+msgid "Warning: The filename might not be unique"
+msgstr "Uyarı: Dosya adı benzersiz olmayabilir"
+
+msgid "Warning: This may change the file extension"
+msgstr "Uyarı: Bu işlem dosya uzantısını değiştirebilir"
+
+msgid "Watch Downloads for one-click imports."
+msgstr "Tek tıkla içe aktarım için İndirilenler klasörünü izle."
+
+msgid "We can't import the file {path} and we're not sure why."
+msgstr "{path} dosyası içe aktarılamadı ve nedeni bilinmiyor."
+
+msgid "We can't upload your lyrics because we can't connect to the server."
+msgstr "Sunucuya bağlanılamadığı için şarkı sözleriniz yüklenemedi."
+
+msgid "We can't upload your lyrics, and we don't know why."
+msgstr "Şarkı sözleriniz yüklenemedi ve nedeni bilinmiyor."
+
+msgid "We cannot upload broken lyrics to LRCLIB."
+msgstr "Hatalı şarkı sözleri LRCLIB'e yüklenemez."
+
+msgid "We don't have permissions to access {file}"
+msgstr "{file} dosyasına erişim iznimiz yok"
+
+msgid "We don't have the proper permissions to run the file:"
+msgstr "Dosyayı çalıştırmak için gerekli izinlere sahip değiliz:"
+
+msgid "We don't know how to write lyrics to the filetype: "
+msgstr "Şu dosya türüne şarkı sözü yazılamıyor: "
+
+msgid "Web auth page opened"
+msgstr "Web kimlik doğrulama sayfası açıldı"
+
+msgid "Web server starting"
+msgstr "Web sunucusu başlatılıyor"
+
+msgid "Web server stopped."
+msgstr "Web sunucusu durduruldu."
+
+msgid "Website"
+msgstr "Web Sitesi"
+
+msgid "Welcome to Tauon"
+msgstr "Tauon'a Hoş Geldiniz"
+
+msgid "When track ends…"
+msgstr "Parça bittiğinde…"
+
+msgid "Whole stars only"
+msgstr "Yalnızca tam yıldızlar"
+
+msgid "Widen past the art"
+msgstr "Kapağın dışına genişlet"
+
+msgid "Width lock"
+msgstr "Genişlik kilidi"
+
+msgid "Width lock applies to this whole stack"
+msgstr "Genişlik kilidi tüm bu yığına uygulanır"
+
+msgid "Will create directory"
+msgstr "Dizin oluşturulacak"
+
+msgid "Will overwrite existing file: "
+msgstr "Mevcut dosyanın üzerine yazılacak: "
+
+msgid "Will save with playlist name:"
+msgstr "Şu çalma listesi adıyla kaydedilecek:"
+
+msgid "Window"
+msgstr "Pencere"
+
+msgid "Window borders"
+msgstr "Pencere kenarlıkları"
+
+msgid "Window opacity up / down"
+msgstr "Pencere opaklığını artır / azalt"
+
+msgid "Woah, careful there!"
+msgstr "Hey, dikkatli ol!"
+
+msgid "Word Step"
+msgstr "Kelime Adımı"
+
+msgid "Word Sweep"
+msgstr "Kelime Süpürme"
+
+msgid "Word Sync…"
+msgstr "Kelime Eşitleme…"
+
+msgid "Write"
+msgstr "Yaz"
+
+msgid "Write all ratings"
+msgstr "Tüm puanları yaz"
+
+msgid "Write ratings to tags"
+msgstr "Puanları etiketlere yaz"
+
+msgid "Write tags"
+msgstr "Etiketleri yaz"
+
+msgid "Write the tag changes on the Main or Misc tab, or discard them, before renaming."
+msgstr "Yeniden adlandırmadan önce Ana veya Çeşitli sekmesindeki etiket değişikliklerini yazın ya da geri alın."
+
+msgid "Writing ratings to files"
+msgstr "Puanlar dosyalara yazılıyor"
+
+msgid "Writing tags…"
+msgstr "Etiketler yazılıyor…"
+
+msgid "Wrote {N} ratings to files"
+msgstr "Dosyalara {N} puan yazıldı"
+
+msgid "YYYY-MM-DD"
+msgstr "YYYY-AA-GG"
+
+msgid "Yay! Thank you!! 🎉 ✨"
+msgstr "Yaşasın! Teşekkürler!! 🎉 ✨"
+
+msgid "Year"
+msgstr "Yıl"
+
+msgid "Year / date"
+msgstr "Yıl / tarih"
+
+msgid "Year Sorted"
+msgstr "Yıla Göre Sıralı"
+
+msgid "Year by Latest"
+msgstr "Yıla Göre (En Yeni)"
+
+msgid "Year by Oldest"
+msgstr "Yıla Göre (En Eski)"
+
+msgid "Year per artist"
+msgstr "Sanatçı başına yıl"
+
+msgid "Year: "
+msgstr "Yıl: "
+
+msgid "Year…"
+msgstr "Yıl…"
+
+msgid "Yellow"
+msgstr "Sarı"
+
+msgid "You"
+msgstr "Siz"
+
+msgid "You added tracks to a generator playlist. Do you want to clear the generator?"
+msgstr "Bir oluşturucu çalma listesine parça eklediniz. Oluşturucuyu temizlemek istiyor musunuz?"
+
+msgid "You attempted to drop an archive."
+msgstr "Bir arşiv dosyası bırakmayı denediniz."
+
+msgid "You can now add/remove albums to this playlist by right clicking in gallery of any playlist"
+msgstr "Artık herhangi bir çalma listesinin galerisinde sağ tıklayarak bu çalma listesine albüm ekleyebilir veya kaldırabilirsiniz"
+
+msgid "You can remove or edit this behavior with \"Smart Playlist…\" in the playlist tab menu"
+msgstr "Çalma listesi sekme menüsündeki \"Akıllı Çalma Listesi…\" seçeneğiyle bu davranışı kaldırabilir veya düzenleyebilirsiniz"
+
+msgid "You can time all of them or none of them, either will work."
+msgstr "Tümüne zamanlama ekleyebilir ya da hiçbirine eklemeyebilirsiniz; ikisi de çalışır."
+
+msgid ""
+"You don't yet have any static lyrics for this song. To start, you can either replace this text immediately, or you can right-click and select \"copy from synced\" if you already have synced lyrics.\n"
+"\n"
+"The right-click menu will also let you search and download lyrics from your selected lyrics sources, if you think they may be available online."
+msgstr ""
+"Bu şarkı için henüz düz şarkı sözünüz yok. Başlamak için bu metni doğrudan değiştirebilir veya zaten eşzamanlı şarkı sözünüz varsa sağ tıklayıp \"eşzamanlıdan kopyala\" seçeneğini belirleyebilirsiniz.\n"
+"\n"
+"Şarkı sözlerinin çevrimiçi olarak bulunabileceğini düşünüyorsanız, sağ tık menüsünden seçili kaynaklarınızda arama yapıp indirebilirsiniz."
+
+msgid "You need to log in first"
+msgstr "Önce giriş yapmanız gerekiyor"
+
+msgid "You put a folder in the lyrics-editor directory. Don't do that."
+msgstr "lyrics-editor dizinine bir klasör koydunuz. Bunu yapmayın."
+
+msgid "Your synced lyrics are either out of order or not fully timed."
+msgstr "Eşzamanlı şarkı sözleriniz ya sırasız ya da tamamen zamanlanmamış."
+
+msgid "Z-A"
+msgstr "Z-A"
+
+msgid "Zoom Art to Fit"
+msgstr "Kapağı Sığdırmak İçin Yakınlaştır"
+
+msgid "after"
+msgstr "sonra"
+
+msgid "all playlists"
+msgstr "tüm çalma listeleri"
+
+msgid "at least"
+msgstr "en az"
+
+msgid "at most"
+msgstr "en fazla"
+
+msgid "at most {N} per artist"
+msgstr "sanatçı başına en fazla {N}"
+
+msgid "auto"
+msgstr "otomatik"
+
+msgid "before"
+msgstr "önce"
+
+msgid "before {D}"
+msgstr "{D} öncesi"
+
+msgid "clear the sources"
+msgstr "kaynakları temizle"
+
+msgid "date contains"
+msgstr "tarih şunu içerir"
+
+msgid "day"
+msgstr "gün"
+
+msgid "days"
+msgstr "gün"
+
+msgid "drop matches for"
+msgstr "şu eşleşmeleri çıkar"
+
+msgid "drop tracks by"
+msgstr "şu sanatçının parçalarını çıkar"
+
+msgid "dy"
+msgstr "gün"
+
+msgid "exactly"
+msgstr "tam olarak"
+
+msgid "from"
+msgstr "kaynak"
+
+msgid "from playlist"
+msgstr "çalma listesinden"
+
+msgid "from this playlist"
+msgstr "bu çalma listesinden"
+
+msgid "hi-res files"
+msgstr "yüksek çözünürlüklü dosyalar"
+
+msgid "highest"
+msgstr "en yüksek"
+
+msgid "hr"
+msgstr "sa"
+
+msgid "iTunes Store"
+msgstr "iTunes Store"
+
+msgid "in the last {N} days"
+msgstr "son {N} günde"
+
+msgid "keep comments containing"
+msgstr "şunu içeren yorumları tut"
+
+msgid "keep only matches for"
+msgstr "yalnızca şu eşleşmeleri tut"
+
+msgid "keep the first {N} tracks"
+msgstr "ilk {N} parçayı tut"
+
+msgid "last {N} days"
+msgstr "son {N} gün"
+
+msgid "least"
+msgstr "en az"
+
+msgid "left-click or press Enter."
+msgstr "sol tıklayın veya Enter'a basın."
+
+msgid "less than"
+msgstr "daha az"
+
+msgid "lock"
+msgstr "kilitle"
+
+msgid "longest"
+msgstr "en uzun"
+
+msgid "loved tracks"
+msgstr "beğenilen parçalar"
+
+msgid "lowest"
+msgstr "en düşük"
+
+msgid "middle-click (track or album)."
+msgstr "orta tıklayın (parça veya albüm)."
+
+msgid "min"
+msgstr "dk"
+
+msgid "minus anything in"
+msgstr "şunlardaki her şeyi çıkar"
+
+msgid "minutes"
+msgstr "dakika"
+
+msgid "mnth"
+msgstr "ay"
+
+msgid "modified"
+msgstr "değiştirilme"
+
+msgid "more than"
+msgstr "daha fazla"
+
+msgid "most"
+msgstr "en fazla"
+
+msgid "newest"
+msgstr "en yeni"
+
+msgid "oldest"
+msgstr "en eski"
+
+msgid "only"
+msgstr "yalnızca"
+
+msgid "only {N} in the playlist"
+msgstr "çalma listesinde yalnızca {N}"
+
+msgid "or type the path below"
+msgstr "veya yolu aşağıya yazın"
+
+msgid "over {N} days ago"
+msgstr "{N} günden uzun süre önce"
+
+msgid "press Tab."
+msgstr "Tab'a basın."
+
+msgid "pychromecast not found"
+msgstr "pychromecast bulunamadı"
+
+msgid "rated tracks"
+msgstr "puanlanmış parçalar"
+
+msgid "resizable in view mode"
+msgstr "görünüm modunda yeniden boyutlandırılabilir"
+
+msgid "restart"
+msgstr "yeniden başlat"
+
+msgid "reverse album order"
+msgstr "albüm sırasını ters çevir"
+
+msgid "reverse the order"
+msgstr "sırayı ters çevir"
+
+msgid "right-click or press Shift+Enter."
+msgstr "sağ tıklayın veya Shift+Enter'a basın."
+
+msgid "seconds"
+msgstr "saniye"
+
+msgid "shortest"
+msgstr "en kısa"
+
+msgid "shuffle albums"
+msgstr "albümleri karıştır"
+
+msgid "shuffle tracks"
+msgstr "parçaları karıştır"
+
+msgid "since {D}"
+msgstr "{D} tarihinden beri"
+
+msgid "sort by"
+msgstr "şuna göre sırala"
+
+msgid "sort by album rating, highest first"
+msgstr "albüm puanına göre sırala (en yüksek önce)"
+
+msgid "sort by column"
+msgstr "sütuna göre sırala"
+
+msgid "sort by file path"
+msgstr "dosya yoluna göre sırala"
+
+msgid "sort by track number"
+msgstr "parça numarasına göre sırala"
+
+msgid "sort by year per artist"
+msgstr "sanatçı başına yıla göre sırala"
+
+msgid "stop at {N} minutes"
+msgstr "{N} dakikada durdur"
+
+msgid "straight to {device}"
+msgstr "doğrudan: {device}"
+
+msgid "take Jellyfin favourite albums"
+msgstr "Jellyfin favori albümlerini al"
+
+msgid "take Jellyfin favourite tracks"
+msgstr "Jellyfin favori parçalarını al"
+
+msgid "take Jellyfin library"
+msgstr "Jellyfin kitaplığını al"
+
+msgid "take Jellyfin playlist"
+msgstr "Jellyfin çalma listesini al"
+
+msgid "take Plex library"
+msgstr "Plex kitaplığını al"
+
+msgid "take Plex playlist"
+msgstr "Plex çalma listesini al"
+
+msgid "take Satellite playlist"
+msgstr "Satellite çalma listesini al"
+
+msgid "take Subsonic favourite albums"
+msgstr "Subsonic favori albümlerini al"
+
+msgid "take Subsonic favourite tracks"
+msgstr "Subsonic favori parçalarını al"
+
+msgid "take Subsonic library"
+msgstr "Subsonic kitaplığını al"
+
+msgid "take Subsonic playlist"
+msgstr "Subsonic çalma listesini al"
+
+msgid "take Tidal artist"
+msgstr "TIDAL sanatçısını al"
+
+msgid "take Tidal favourite albums"
+msgstr "TIDAL favori albümlerini al"
+
+msgid "take Tidal favourite tracks"
+msgstr "TIDAL favori parçalarını al"
+
+msgid "take Tidal mix"
+msgstr "TIDAL mix'ini al"
+
+msgid "take Tidal playlist"
+msgstr "TIDAL çalma listesini al"
+
+msgid "take all tracks"
+msgstr "tüm parçaları al"
+
+msgid "take files of type"
+msgstr "şu türdeki dosyaları al"
+
+msgid "take the Jellyfin library"
+msgstr "Jellyfin kitaplığını al"
+
+msgid "take the Plex library"
+msgstr "Plex kitaplığını al"
+
+msgid "take the Satellite playlist"
+msgstr "Satellite çalma listesini al"
+
+msgid "take the Subsonic library"
+msgstr "Subsonic kitaplığını al"
+
+msgid "take the folder matching"
+msgstr "şu ifadeyle eşleşen klasörü al"
+
+msgid "take tracks by"
+msgstr "şu sanatçının parçalarını al"
+
+msgid "take tracks in genre"
+msgstr "şu türdeki parçaları al"
+
+msgid "take tracks matching"
+msgstr "şu ifadeyle eşleşen parçaları al"
+
+msgid "take tracks on label"
+msgstr "şu plak şirketinin parçalarını al"
+
+msgid "the device"
+msgstr "cihaz"
+
+msgid "tracks"
+msgstr "parça"
+
+msgid "tracks released on this day"
+msgstr "bu tarihte yayımlanan parçalar"
+
+msgid "tracks with lyrics"
+msgstr "şarkı sözlü parçalar"
+
+msgid "unknown code"
+msgstr "bilinmeyen kod"
+
+msgid "unrated tracks"
+msgstr "puanlanmamış parçalar"
+
+msgid "with"
+msgstr "şununla"
+
+msgid "wk"
+msgstr "hf"
+
+msgid "{A}–{B} of {N}"
+msgstr "{A}–{B} / {N}"
+
+msgid "{H} h {M} m"
+msgstr "{H} sa {M} dk"
+
+msgid "{N} / {T} filenames were written."
+msgstr "{N} / {T} dosya adı yazıldı."
+
+msgid "{N} Folder Remaining"
+msgstr "{N} Klasör Kaldı"
+
+msgid "{N} Folders Remaining"
+msgstr "{N} Klasör Kaldı"
+
+msgid "{N} ID3 files will upgrade to v2.4 on Write tags; {S} other formats kept."
+msgstr "Etiketleri yazarken {N} ID3 dosyası v2.4 sürümüne yükseltilecek; {S} diğer biçim korunacak."
+
+msgid "{N} Track"
+msgstr "{N} Parça"
+
+msgid "{N} Tracks"
+msgstr "{N} Parça"
+
+msgid "{N} across"
+msgstr "toplam {N}"
+
+msgid "{N} active"
+msgstr "{N} etkin"
+
+msgid "{N} active file"
+msgstr "{N} etkin dosya"
+
+msgid "{N} active files"
+msgstr "{N} etkin dosya"
+
+msgid "{N} album"
+msgstr "{N} albüm"
+
+msgid "{N} albums"
+msgstr "{N} albüm"
+
+msgid "{N} albums remaining"
+msgstr "{N} albüm kaldı"
+
+msgid "{N} duplicates removed"
+msgstr "{N} kopya kaldırıldı"
+
+msgid "{N} embedded image(s)"
+msgstr "{N} gömülü görsel"
+
+msgid "{N} fields fixed in {F} files; review before writing tags."
+msgstr "{F} dosyada {N} alan düzeltildi; etiketleri yazmadan önce gözden geçirin."
+
+msgid "{N} files couldn't be processed. See the log for details."
+msgstr "{N} dosya işlenemedi. Ayrıntılar için günlüğe bakın."
+
+msgid "{N} files found"
+msgstr "{N} dosya bulundu"
+
+msgid "{N} files processed"
+msgstr "{N} dosya işlendi"
+
+msgid "{N} files rewritten"
+msgstr "{N} dosya yeniden yazıldı"
+
+msgid "{N} files will be skipped"
+msgstr "{N} dosya atlanacak"
+
+msgid "{N} items were removed from the database."
+msgstr "{N} öğe veritabanından kaldırıldı."
+
+msgid "{N} listening along"
+msgstr "{N} kişi birlikte dinliyor"
+
+msgid "{N} matched files loaded into the editor."
+msgstr "Eşleşen {N} dosya düzenleyiciye yüklendi."
+
+msgid "{N} matched tracks are up to date."
+msgstr "Eşleşen {N} parça güncel."
+
+msgid "{N} matches"
+msgstr "{N} eşleşme"
+
+msgid "{N} min"
+msgstr "{N} dk"
+
+msgid "{N} more tracks of “{A}” are in this folder; album gain will only reflect this track."
+msgstr "Bu klasörde “{A}” albümüne ait {N} parça daha var; albüm ses kazancı yalnızca bu parçayı yansıtacaktır."
+
+msgid "{N} of {total} albums"
+msgstr "{N} / {total} albüm"
+
+msgid "{N} of {total} changed tracks"
+msgstr "değişen {N} / {total} parça"
+
+msgid "{N} of {total} tracks"
+msgstr "{N} / {total} parça"
+
+msgid "{N} of {total} were left out. They may no longer be available."
+msgstr "{total} öğeden {N} tanesi hariç tutuldu. Artık kullanılamıyor olabilirler."
+
+msgid "{N} re-imported copies merged"
+msgstr "yeniden içe aktarılan {N} kopya birleştirildi"
+
+msgid "{N} remaining"
+msgstr "{N} kaldı"
+
+msgid "{N} rows"
+msgstr "{N} satır"
+
+msgid "{N} s"
+msgstr "{N} sn"
+
+msgid "{N} scrobbles waiting"
+msgstr "bekleyen {N} scrobble"
+
+msgid "{N} selected file(s)"
+msgstr "seçili {N} dosya"
+
+msgid "{N} silent files skipped."
+msgstr "{N} sessiz dosya atlandı."
+
+msgid "{N} still missing"
+msgstr "{N} hâlâ eksik"
+
+msgid "{N} track"
+msgstr "{N} parça"
+
+msgid "{N} tracks"
+msgstr "{N} parça"
+
+msgid "{N} tracks from elsewhere were left out"
+msgstr "başka yerden gelen {N} parça hariç tutuldu"
+
+msgid "{N} tracks imported"
+msgstr "{N} parça içe aktarıldı"
+
+msgid "{N} tracks in your library are loved by friends"
+msgstr "kitaplığınızdaki {N} parça arkadaşlarınız tarafından beğeniliyor"
+
+msgid "{N} tracks matched. {T} were updated."
+msgstr "{N} parça eşleşti. {T} parça güncellendi."
+
+msgid "{N} tracks scanned"
+msgstr "{N} parça tarandı"
+
+msgid "{N} tracks will be relocated"
+msgstr "{N} parça yeniden konumlandırılacak"
+
+msgid "{N}/{T} files"
+msgstr "{N}/{T} dosya"
+
+msgid "{N}/{T} matched"
+msgstr "{N}/{T} eşleşti"
+
+msgid "{count} of {total}"
+msgstr "{count} / {total}"
+
+msgid "{count} track(s) failed"
+msgstr "{count} parça başarısız oldu"
+
+msgid "{done} / {total} files"
+msgstr "{done} / {total} dosya"
+
+msgid "{done} / {total} folders"
+msgstr "{done} / {total} klasör"
+
+msgid "{done} / {total} friends"
+msgstr "{done} / {total} arkadaş"
+
+msgid "{done} / {total} loved tracks"
+msgstr "{done} / {total} beğenilen parça"
+
+msgid "{done} / {total} scrobbles"
+msgstr "{done} / {total} scrobble"
+
+msgid "{done} / {total} tracks"
+msgstr "{done} / {total} parça"
+
+msgid "{name}  ·  {count} stations"
+msgstr "{name}  ·  {count} istasyon"
+
+msgid "{name}, {order} first"
+msgstr "{name}, önce {order}"
+
+msgid "{order} first"
+msgstr "önce {order}"
+
+msgid "{rate} fps"
+msgstr "{rate} fps"
+
+msgid "…also to file metadata"
+msgstr "…dosya üst verisine de"
+
+msgid "…to a separate .lrc file"
+msgstr "…ayrı bir .lrc dosyasına"
+
+msgid "↳ Except for This"
+msgstr "↳ Bu Hariç"
+
+msgid "● Connected"
+msgstr "● Bağlandı"
+
+msgid "⚠️ Overwriting"
+msgstr "⚠️ Üzerine Yazılıyor"
